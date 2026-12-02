@@ -1,7 +1,7 @@
 # Why DigitalWorker?
 DigitalWorker is an AI coding agent and PR reviewer — GitHub issues in, tested Clean-Architecture pull requests out, with architectural review on every PR.
 
-<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for: developers and engineering teams who already use Copilot or Claude Code — and are tired of babysitting them and cleaning up their slop.</strong></small></p>
+<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for: developers and engineering teams who already use Copilot or Claude Code — and are tired of babysitting them and cleaning up their slop. Or skip all the reading — ask DigitalWorker directly:</strong> open an issue mentioning <code>@digitalworker</code> in the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="ask_question" data-location="header">public demo repo</a> (free GitHub account), or <a href="https://trello.com/invite/b/6a03d01d53cf7bb95f8325dd/ATTI3f3561b96a9f5663247cbafaa06b71b7DBE19FF1/digital-worker-demo" target="_blank" data-cta="ask_question" data-location="header">join the public Trello board</a> to post a card (free Trello account). Uses free trial credit (no card required; prepaid after) — <a href="https://agiledigitalworker.com/user-guide/#can-i-ask-digital-worker-questions-about-how-it-works" target="_blank">details</a>.</small></p>
 
 <!--CTA bar:-->
 <div class="d-flex flex-wrap flex-items-start mb-0">
@@ -10,8 +10,6 @@ DigitalWorker is an AI coding agent and PR reviewer — GitHub issues in, tested
   <div class="mr-3 mb-1"><a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" class="d-inline-block border border-blue text-blue bg-white text-bold px-2 py-1 rounded-2 no-underline f5" data-cta="install_app" data-location="header"><strong>Install DW Reviewer</strong></a><br><sub>~1 min · free trial · read-only</sub></div>
   <div class="mb-1 lh-condensed"><sub><a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" class="link-gray" data-cta="view_example" data-location="header">See Agent's work in our repo</a></sub><br><sub><a href="#done-for-you-delivery" class="link-gray" data-cta="view_services" data-location="header">Done-for-you delivery</a></sub></div>
 </div>
-
-<p class="f5 mt-2"><small><strong>Questions? Skip the reading — ask DigitalWorker directly:</strong> open an issue mentioning <code>@digitalworker</code> in the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="ask_question" data-location="header">public demo repo</a> (free GitHub account), or <a href="https://trello.com/invite/b/6a03d01d53cf7bb95f8325dd/ATTI3f3561b96a9f5663247cbafaa06b71b7DBE19FF1/digital-worker-demo" target="_blank" data-cta="ask_question" data-location="header">join the public Trello board</a> to post a card (free Trello account). Uses free trial credit (no card required; prepaid after) — <a href="https://agiledigitalworker.com/user-guide/#can-i-ask-digital-worker-questions-about-how-it-works" target="_blank">details</a>.</small></p>
 
 ---
 *Saving the world from spaghetti code.*

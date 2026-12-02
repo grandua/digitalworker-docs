@@ -482,27 +482,131 @@ One payment link covers every purchase: <a href="https://buy.stripe.com/6oUaEPcA
 
 ### Quick answers
 
-- **What makes DigitalWorker Agent unique?** DigitalWorker Agent solves bad code problem by generating clean object-oriented code, reuses your existing classes instead of defaulting to creating new ones and uses Agile testable and reusable architecture
-- **Why should a person choose DigitalWorker Agent over its competitors?** Because quality doesn't decay as the codebase grows. Free-running coding agents produce code that slows you down and makes every later change riskier; DigitalWorker's enforced TDD, architecture, and self-review gates keep the code maintainable past the point where competitors' output turns into legacy.
-- **How would you describe the primary audience of DigitalWorker Agent?** Developers and teams working on software codebases larger than ~2,000 lines who use AI for coding and have — or can create — a GitHub account.
-- **What's the story behind DigitalWorker Agent?** We've used the enforced engineering instructions behind DigitalWorker every day for 2 years. With that process, we've completed several production projects, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting, and we wrote only a few lines of code by hand. All of them run smoothly in production today. In our own production work, we delivered a greenfield system with approximately 53,000 lines of code and 4,000 automated tests to production in 5 months. In parallel, we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.
-- **Does DigitalWorker modify my code directly?** No. The Reviewer is read-only — it has no write access. The Agent works in its own Git worktree and delivers every change as a pull request — **you decide what merges; uninstall in one click.**
-- **What if it produces slop or misses the task?** You see the plan and pivotal decisions before implementation, and its ~100-item checklist review runs before the PR reaches you. The public demo even shows a real miss and the autonomous fix — [judge it there](#2-verify-our-claims--no-account-or-setup-needed).
-- **What does it cost after the free trial or the &#36;15 credit?** Usage beyond that is prepaid at model cost plus 20%, with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing — fill in the business-name field at checkout for a business purchase, leave it blank for personal; see [payment options](#payment-options) for balance top-ups. **Work pauses at zero, nothing is ever charged automatically.**
-- **Do I need local setup, tokens, API key or Trello?** No — a GitHub App install and an issue are enough; Trello is optional.
-- **What's the smallest way to try it?** Get a <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="view_example" data-location="quick_answers">free review of any public PR</a> — nothing to install. Or run a task on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="view_example" data-location="quick_answers">public demo repo</a> — the Agent is already installed.
-- **No GitHub account — can I still see it work?** Yes — [email us a public-safe task](mailto:info@agiledigitalworker.com) or [book a live walkthrough](mailto:info@agiledigitalworker.com) — we drive our private 50K+ line codebase on the video call.
-- **What does DigitalWorker replace or augment?** Any AI coding agents and copilots at any autonomy level; code review tools — local, CI, AI-driven or not; and operational procedures or checklists where AI automation kept skipping instructions. **Not replaced:** light human oversight on large or prompt-heavy work, and deterministic quality tools — static analysis, linters, security checks, NDepend/SonarQube.
-- **Engineers don't read code anymore — why does code quality still matter?** **Your AI is the reader now.** Clean, encapsulated code is what lets the agent navigate, reuse, and extend without breaking things — slop confuses AI even faster than it confuses humans.
-- **What if our code has domain objects that hold data while "service" classes hold the logic (an Anemic Domain Model)?** That's a domain model in name only. Splitting data into passive objects while procedures in services do all the work — what Fowler calls the *Anemic Domain Model* (a *Transaction Script / Table Module* in OOP clothing) — still rides the steep rising curves on his chart, not the flat Domain Model line. Fowler himself lists it as an <a href="https://martinfowler.com/bliki/AnemicDomainModel.html" target="_blank">anti-pattern</a>.
-- **AI cheats on my tests and instructions — how do your guardrails stop that?** LLMs are inventive at bypassing static rules: a rules file (`CLAUDE.md`, `AGENTS.md`) is read once and dropped mid-task, tests get weakened to pass, and steps get skipped. Instead of relying on a rules file, our Instruction Engine runs lots of targeted prompts across multiple SDLC stages to enforce test-first TDD and Clean Architecture before publishing a pull request — coupled with compiler, test-runner, code quality tools, and coverage gates at each stage, plus built-in anti-gaming checks. You can inspect the upfront architecture and class-design Markdown docs before code is written, or <a href="https://github.com/grandua/dw-public-reviews/issues/" target="_blank" data-cta="view_example" data-location="quick_answers">see the review stage on any public PR with zero install</a>. <!-- TODO(founders): possible oversharing of engine internals ("lots of targeted prompts ... coupled with compiler, test-runner, code quality tools, and coverage gates at each stage"). Founder confirmed accurate 2026-11-04; revisit trimming once we have ~20-30 users. -->
-- **Won't running lots of prompts across multiple SDLC stages burn way more tokens and cost a fortune?** In our 2 years of production use, it actually costs *significantly less* than raw AI coding — we generated >100K lines of production code in a year on three &#36;20/month plans without overages. Four reasons: (1) our adaptive engine adjusts how much work each prompt carries based on change size and complexity; (2) cost-effective models handle routine steps while frontier models are used sparingly and strategically; (3) upfront design and test-first TDD eliminate the expensive rework and re-prompting loops that burn most tokens; and (4) keeping duplication under 5% with small, cohesive classes avoids the massive code bloat that blows up context windows on every subsequent prompt.
-- **What if my existing codebase is already legacy or anemic — does it copy our bad patterns?** It integrates with your existing modules and boundaries rather than duplicating them, while holding new and touched domain logic to clean encapsulation and test-first standards — or to your own custom rules if you replace the preset. **You control the blast radius** — leave untouchable legacy alone while building clean modules alongside it, or point a ticket straight at old code; **every file a ticket touches is brought up to the same enforced standard**, whether a human wrote it years ago or a model wrote it last week.
-- **Afraid to touch your legacy code?** DigitalWorker modernizes it piece by piece — **200–500 lines a day at AI token cost, shipped as clean, tested PRs** with minimal involvement on your side. Point the [free trial](#get-digitalworker-agent) at one file nobody wants to touch, or see <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#working-inside-inherited-and-legacy-code" target="_blank" data-cta="view_example" data-location="quick_answers">how legacy rescue works</a>.
-- **Don't want to run it yourself?** Every engagement — greenfield build, **AI-generated slop cleanup**, or incremental legacy modernization — runs two ways: **self-serve** on your repo (a ticket in, a tested reviewed PR out) or **done-for-you**, where an engineer scopes the tickets, steers the agent, and signs off on delivery. Same enforced engineering standards either way — <a href="mailto:info@agiledigitalworker.com?subject=Done-for-you%20delivery" data-cta="email_services" data-location="quick_answers"><strong>contact us to scope an engagement</strong></a>.
-- **Our process is custom — does this fit?** DigitalWorker isn't a prescribed process; the Instruction Engine carries your own checklists and engineering rules with the same precision.
-- **What testing is covered?** Out of the box: test-first development, pre-merge evidence, and run-time verification in DigitalWorker Agent's own local environment for most stacks. Production or environment-specific verification is available — describe your environment and we'll scope it.
-- **Do you cover in-prod diagnostics and feedback loops?** Not out of the box — but the DigitalWorker Instruction Engine can carry your custom operational instructions out of the box, and Agile Design llc can be engaged for stubborn cases in *your own* instruction sets — AI ignoring or gaming instructions it was never engineered to follow.
+<details markdown="1"><summary><strong>What makes DigitalWorker Agent unique?</strong></summary>
+
+DigitalWorker Agent solves bad code problem by generating clean object-oriented code, reuses your existing classes instead of defaulting to creating new ones and uses Agile testable and reusable architecture
+
+</details>
+
+<details markdown="1"><summary><strong>Why should a person choose DigitalWorker Agent over its competitors?</strong></summary>
+
+Because quality doesn't decay as the codebase grows. Free-running coding agents produce code that slows you down and makes every later change riskier; DigitalWorker's enforced TDD, architecture, and self-review gates keep the code maintainable past the point where competitors' output turns into legacy.
+
+</details>
+
+<details markdown="1"><summary><strong>How would you describe the primary audience of DigitalWorker Agent?</strong></summary>
+
+Developers and teams working on software codebases larger than ~2,000 lines who use AI for coding and have — or can create — a GitHub account.
+
+</details>
+
+<details markdown="1"><summary><strong>What's the story behind DigitalWorker Agent?</strong></summary>
+
+We've used the enforced engineering instructions behind DigitalWorker every day for 2 years. With that process, we've completed several production projects, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting, and we wrote only a few lines of code by hand. All of them run smoothly in production today. In our own production work, we delivered a greenfield system with approximately 53,000 lines of code and 4,000 automated tests to production in 5 months. In parallel, we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.
+
+</details>
+
+<details markdown="1"><summary><strong>Does DigitalWorker modify my code directly?</strong></summary>
+
+No. The Reviewer is read-only — it has no write access. The Agent works in its own Git worktree and delivers every change as a pull request — **you decide what merges; uninstall in one click.**
+
+</details>
+
+<details markdown="1"><summary><strong>What if it produces slop or misses the task?</strong></summary>
+
+You see the plan and pivotal decisions before implementation, and its ~100-item checklist review runs before the PR reaches you. The public demo even shows a real miss and the autonomous fix — [judge it there](#2-verify-our-claims--no-account-or-setup-needed).
+
+</details>
+
+<details markdown="1"><summary><strong>What does it cost after the free trial or the &#36;15 credit?</strong></summary>
+
+Usage beyond that is prepaid at model cost plus 20%, with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing — fill in the business-name field at checkout for a business purchase, leave it blank for personal; see [payment options](#payment-options) for balance top-ups. **Work pauses at zero, nothing is ever charged automatically.**
+
+</details>
+
+<details markdown="1"><summary><strong>Do I need local setup, tokens, API key or Trello?</strong></summary>
+
+No — a GitHub App install and an issue are enough; Trello is optional.
+
+</details>
+
+<details markdown="1"><summary><strong>What's the smallest way to try it?</strong></summary>
+
+Get a <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="view_example" data-location="quick_answers">free review of any public PR</a> — nothing to install. Or run a task on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="view_example" data-location="quick_answers">public demo repo</a> — the Agent is already installed.
+
+</details>
+
+<details markdown="1"><summary><strong>No GitHub account — can I still see it work?</strong></summary>
+
+Yes — [email us a public-safe task](mailto:info@agiledigitalworker.com) or [book a live walkthrough](mailto:info@agiledigitalworker.com) — we drive our private 50K+ line codebase on the video call.
+
+</details>
+
+<details markdown="1"><summary><strong>What does DigitalWorker replace or augment?</strong></summary>
+
+Any AI coding agents and copilots at any autonomy level; code review tools — local, CI, AI-driven or not; and operational procedures or checklists where AI automation kept skipping instructions. **Not replaced:** light human oversight on large or prompt-heavy work, and deterministic quality tools — static analysis, linters, security checks, NDepend/SonarQube.
+
+</details>
+
+<details markdown="1"><summary><strong>Engineers don't read code anymore — why does code quality still matter?</strong></summary>
+
+**Your AI is the reader now.** Clean, encapsulated code is what lets the agent navigate, reuse, and extend without breaking things — slop confuses AI even faster than it confuses humans.
+
+</details>
+
+<details markdown="1"><summary><strong>What if our code has domain objects that hold data while "service" classes hold the logic (an Anemic Domain Model)?</strong></summary>
+
+That's a domain model in name only. Splitting data into passive objects while procedures in services do all the work — what Fowler calls the *Anemic Domain Model* (a *Transaction Script / Table Module* in OOP clothing) — still rides the steep rising curves on his chart, not the flat Domain Model line. Fowler himself lists it as an <a href="https://martinfowler.com/bliki/AnemicDomainModel.html" target="_blank">anti-pattern</a>.
+
+</details>
+
+<details markdown="1"><summary><strong>AI cheats on my tests and instructions — how do your guardrails stop that?</strong></summary>
+
+LLMs are inventive at bypassing static rules: a rules file (`CLAUDE.md`, `AGENTS.md`) is read once and dropped mid-task, tests get weakened to pass, and steps get skipped. Instead of relying on a rules file, our Instruction Engine runs lots of targeted prompts across multiple SDLC stages to enforce test-first TDD and Clean Architecture before publishing a pull request — coupled with compiler, test-runner, code quality tools, and coverage gates at each stage, plus built-in anti-gaming checks. You can inspect the upfront architecture and class-design Markdown docs before code is written, or <a href="https://github.com/grandua/dw-public-reviews/issues/" target="_blank" data-cta="view_example" data-location="quick_answers">see the review stage on any public PR with zero install</a>. <!-- TODO(founders): possible oversharing of engine internals ("lots of targeted prompts ... coupled with compiler, test-runner, code quality tools, and coverage gates at each stage"). Founder confirmed accurate 2026-11-04; revisit trimming once we have ~20-30 users. -->
+
+</details>
+
+<details markdown="1"><summary><strong>Won't running lots of prompts across multiple SDLC stages burn way more tokens and cost a fortune?</strong></summary>
+
+In our 2 years of production use, it actually costs *significantly less* than raw AI coding — we generated >100K lines of production code in a year on three &#36;20/month plans without overages. Four reasons: (1) our adaptive engine adjusts how much work each prompt carries based on change size and complexity; (2) cost-effective models handle routine steps while frontier models are used sparingly and strategically; (3) upfront design and test-first TDD eliminate the expensive rework and re-prompting loops that burn most tokens; and (4) keeping duplication under 5% with small, cohesive classes avoids the massive code bloat that blows up context windows on every subsequent prompt.
+
+</details>
+
+<details markdown="1"><summary><strong>What if my existing codebase is already legacy or anemic — does it copy our bad patterns?</strong></summary>
+
+It integrates with your existing modules and boundaries rather than duplicating them, while holding new and touched domain logic to clean encapsulation and test-first standards — or to your own custom rules if you replace the preset. **You control the blast radius** — leave untouchable legacy alone while building clean modules alongside it, or point a ticket straight at old code; **every file a ticket touches is brought up to the same enforced standard**, whether a human wrote it years ago or a model wrote it last week.
+
+</details>
+
+<details markdown="1"><summary><strong>Afraid to touch your legacy code?</strong></summary>
+
+DigitalWorker modernizes it piece by piece — **200–500 lines a day at AI token cost, shipped as clean, tested PRs** with minimal involvement on your side. Point the [free trial](#get-digitalworker-agent) at one file nobody wants to touch, or see <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#working-inside-inherited-and-legacy-code" target="_blank" data-cta="view_example" data-location="quick_answers">how legacy rescue works</a>.
+
+</details>
+
+<details markdown="1"><summary><strong>Don't want to run it yourself?</strong></summary>
+
+Every engagement — greenfield build, **AI-generated slop cleanup**, or incremental legacy modernization — runs two ways: **self-serve** on your repo (a ticket in, a tested reviewed PR out) or **done-for-you**, where an engineer scopes the tickets, steers the agent, and signs off on delivery. Same enforced engineering standards either way — <a href="mailto:info@agiledigitalworker.com?subject=Done-for-you%20delivery" data-cta="email_services" data-location="quick_answers"><strong>contact us to scope an engagement</strong></a>.
+
+</details>
+
+<details markdown="1"><summary><strong>Our process is custom — does this fit?</strong></summary>
+
+DigitalWorker isn't a prescribed process; the Instruction Engine carries your own checklists and engineering rules with the same precision.
+
+</details>
+
+<details markdown="1"><summary><strong>What testing is covered?</strong></summary>
+
+Out of the box: test-first development, pre-merge evidence, and run-time verification in DigitalWorker Agent's own local environment for most stacks. Production or environment-specific verification is available — describe your environment and we'll scope it.
+
+</details>
+
+<details markdown="1"><summary><strong>Do you cover in-prod diagnostics and feedback loops?</strong></summary>
+
+Not out of the box — but the DigitalWorker Instruction Engine can carry your custom operational instructions out of the box, and Agile Design llc can be engaged for stubborn cases in *your own* instruction sets — AI ignoring or gaming instructions it was never engineered to follow.
+
+</details>
 
 ---
 

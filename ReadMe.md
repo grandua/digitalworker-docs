@@ -490,7 +490,13 @@ DigitalWorker Agent solves bad code problem by generating clean object-oriented 
 
 <details markdown="1"><summary><strong>Why should a person choose DigitalWorker Agent over its competitors?</strong></summary>
 
-Because quality doesn't decay as the codebase grows. Free-running coding agents produce code that slows you down and makes every later change riskier; DigitalWorker's enforced TDD, architecture, and self-review gates keep the code maintainable past the point where competitors' output turns into legacy.
+Because quality doesn't decay as the codebase grows. Free-running coding agents produce code that slows you down and makes every later change riskier; DigitalWorker's enforced TDD, architecture, and self-review gates keep the code maintainable past the point where competitors' output turns into legacy — <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#five-symptoms-at-month-12" target="_blank" data-cta="view_example" data-location="quick_answers">the month-12 evidence</a>.
+
+</details>
+
+<details markdown="1"><summary><strong>Why does AI-written code slow down and fill with defects after a few months?</strong></summary>
+
+It's not the model getting worse — it's the codebase compounding. Raw AI output piles up duplicated blocks and tangled dependencies, so every later change risks breaking three others, and by month three your team is debugging the AI's month-one decisions. **DigitalWorker's enforced structure keeps each change inside small, tested blocks, so pace and quality don't decay** — the <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#five-symptoms-at-month-12" target="_blank" data-cta="view_example" data-location="quick_answers">five month-12 symptoms</a> show what unmanaged AI code does instead.
 
 </details>
 
@@ -502,7 +508,7 @@ Developers and teams working on software codebases larger than ~2,000 lines who 
 
 <details markdown="1"><summary><strong>What's the story behind DigitalWorker Agent?</strong></summary>
 
-We've used the enforced engineering instructions behind DigitalWorker every day for 2 years. With that process, we've completed several production projects, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting, and we wrote only a few lines of code by hand. All of them run smoothly in production today. In our own production work, we delivered a greenfield system with approximately 53,000 lines of code and 4,000 automated tests to production in 5 months. In parallel, we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.
+We've used the enforced engineering instructions behind DigitalWorker every day for 2 years. With that process, we've completed several production projects, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting, and we wrote only a few lines of code by hand. All of them run smoothly in production today. In our own production work, we delivered a greenfield system with approximately 53,000 lines of code and 4,000 automated tests to production in 5 months. In parallel, we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort — <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#4-production-velocity--inspectable-receipts" target="_blank" data-cta="view_example" data-location="quick_answers">inspect the receipts</a>.
 
 </details>
 
@@ -554,9 +560,15 @@ Any AI coding agents and copilots at any autonomy level; code review tools — l
 
 </details>
 
+<details markdown="1"><summary><strong>Isn't software inherently complex — aren't bugs just inevitable?</strong></summary>
+
+Less than 5% of typical business software is genuinely hard math — the rest is everyday rules that only become hard when tangled together. Brooks called the split *essential* vs. *accidental* complexity back in 1987: the business problem stays simple, the wiring gets messy. Clean structure removes the accidental part — which is why <a href="https://agiledigitalworker.com/blog/2026/11/26/clean-code-almost-fixes-itself/#most-business-software-is-a-code-organization-problem-not-rocket-science" target="_blank" data-cta="view_example" data-location="quick_answers">industry studies</a> show most "complexity" is organizational, not mathematical.
+
+</details>
+
 <details markdown="1"><summary><strong>What if our code has domain objects that hold data while "service" classes hold the logic (an Anemic Domain Model)?</strong></summary>
 
-That's a domain model in name only. Splitting data into passive objects while procedures in services do all the work — what Fowler calls the *Anemic Domain Model* (a *Transaction Script / Table Module* in OOP clothing) — still rides the steep rising curves on his chart, not the flat Domain Model line. Fowler himself lists it as an <a href="https://martinfowler.com/bliki/AnemicDomainModel.html" target="_blank">anti-pattern</a>.
+That's a domain model in name only. Splitting data into passive objects while procedures in services do all the work — what Fowler calls the *Anemic Domain Model* (a *Transaction Script / Table Module* in OOP clothing) — still rides the steep rising curves on his chart, not the flat Domain Model line. Fowler himself lists it as an <a href="https://martinfowler.com/bliki/AnemicDomainModel.html" target="_blank">anti-pattern</a>, and <a href="https://agiledigitalworker.com/blog/2026/11/26/clean-code-almost-fixes-itself/#why-clean-structure-leaves-bugs-nowhere-to-hide" target="_blank" data-cta="view_example" data-location="quick_answers">the industry data</a> shows why it rides the rising curves.
 
 </details>
 

@@ -168,7 +168,7 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 
 <details markdown="1"><summary>Jump to section</summary>
 
-[Self-filter](#self-filter-do-not-use-digitalworker-if) · [Imagine](#imagine) · [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [Why it's different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Getting Started](#getting-started) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
+[Self-filter](#self-filter-do-not-use-digitalworker-if) · [Imagine](#imagine) · [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Getting Started](#getting-started) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
 
 </details>
 
@@ -189,7 +189,8 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 
 **Prefer done-for-you delivery?** An engineer can run DigitalWorker end-to-end on your greenfield roadmap, AI-code cleanup, or legacy modernization — <a href="#done-for-you-delivery" data-cta="view_services" data-location="mid_page"><strong>see diagnostic &amp; delivery options</strong></a> or <a href="mailto:info@agiledigitalworker.com?subject=Done-for-you%20delivery" data-cta="email_services" data-location="mid_page"><strong>scope a pilot slice</strong></a>.
 
-### Why it's different
+<a id="why-its-different"></a>
+### How DigitalWorker is different from any other AI coding agent or PR reviewer
 
 - **A combination found nowhere else that we know of** — the AI follows a rigorous engineering process precisely instead of improvising, and applies the discipline a senior engineer would.
   <details markdown="1"><summary>Show details</summary>
@@ -528,7 +529,7 @@ One payment link covers every purchase: <a href="https://buy.stripe.com/6oUaEPcA
 [^agent]: **These benefits describe the full DigitalWorker Agent. The Reviewer reviews existing pull requests; it does not implement changes.**
 
 
-**<big>Index</big>:** [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Imagine](#imagine) · [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [Why it's different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Getting Started](#getting-started) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
+**<big>Index</big>:** [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Imagine](#imagine) · [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Getting Started](#getting-started) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
 
 ---
 

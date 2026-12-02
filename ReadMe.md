@@ -11,6 +11,8 @@ DigitalWorker is an AI coding agent and PR reviewer — GitHub issues in, tested
   <div class="mb-1 lh-condensed"><sub><a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" class="link-gray" data-cta="view_example" data-location="header">See Agent's work in our repo</a></sub><br><sub><a href="#done-for-you-delivery" class="link-gray" data-cta="view_services" data-location="header">Done-for-you delivery</a></sub></div>
 </div>
 
+<p class="f5 mt-2"><small><strong>Questions? Skip the reading — ask DigitalWorker directly:</strong> open an issue mentioning <code>@digitalworker</code> in the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="ask_question" data-location="header">public demo repo</a> (free GitHub account), or <a href="https://trello.com/invite/b/6a03d01d53cf7bb95f8325dd/ATTI3f3561b96a9f5663247cbafaa06b71b7DBE19FF1/digital-worker-demo" target="_blank" data-cta="ask_question" data-location="header">join the public Trello board</a> to post a card (free Trello account). Uses free trial credit (no card required; prepaid after) — <a href="https://agiledigitalworker.com/user-guide/#can-i-ask-digital-worker-questions-about-how-it-works" target="_blank">details</a>.</small></p>
+
 ---
 *Saving the world from spaghetti code.*
 
@@ -73,14 +75,14 @@ DigitalWorker is an AI coding agent and PR reviewer — GitHub issues in, tested
 
 *None of you? Then imagine this instead:*
 
-*The AI was magic in week one. By month three, your codebase fights every change.*
+*The AI was magic in week one. By month three, your codebase fights every change.* (<a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#five-symptoms-at-month-12" target="_blank">the month-12 evidence</a>)
 
 ## Imagine…
 
 **Copilot and Claude Code** look great on a 200-line task — **even when you ask them for clean code and tests, they ignore half your rules and print slop at scale.** Try shipping **50K+ lines and 3,000+ tests to prod** with them without drowning in rewrites. **Now imagine an agent you can actually trust while you sleep:**
 
 - **You get the ultimate competitive advantage: you're 4-6x more productive than developers using Copilot or Claude Code**, because AI does ~80% of your work: **53K lines shipped to production in 5 months; ~3K unit tests generated in under 3 months.**
-- **AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: the same pace at month 11 and 50K+ lines as in week 1.**
+- **AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#3-keeping-week-1-velocity-and-fun-past-50k-loc" target="_blank">the same pace at month 11 and 50K+ lines as in week 1</a>.**
 - You tell AI *what* to do — *not how* — and it actually follows your engineering rules through to the end. **No hand-holding through every step.**
 - **You see where the AI is about to go wrong** before it writes a line — **and steer its design decisions upfront before confusion turns into wrong dependencies.**
 - **You never open a debugger (2+ years without attaching one once)** — the code is so modular and well-tested that AI isolates and fixes 100% of bugs for you.
@@ -123,10 +125,10 @@ DigitalWorker is an AI coding agent and PR reviewer — GitHub issues in, tested
 
 [^1]: Evidence from OpenClaw (2026): maintainers had to halt feature work for 7 weeks and then integrate 16,000 PRs in one release, stating that human review, architecture and release processes had become the bottleneck; ~80% of AI-generated PRs get rejected; of what passes, more than half of subsequent commits are fixes for what was just merged; new releases routinely regress working functionality, forcing users to pin old versions; the project's own engineers publicly acknowledged AI "vibe slop" slips through because review capacity cannot scale with agent output. Asking AI to fight its own slop shifts the bottleneck from writing code to reviewing it rather than eliminating it.
 
-[^3]: The strongest controlled evidence brackets the gain narrowly: three field RCTs across 4,867 developers at Microsoft, Accenture, and a Fortune 100 company found a 26% increase in completed tasks with an AI assistant (Cui et al., Management Science, 2025) — while a 2025 METR RCT found experienced open-source developers were actually ~19% *slower* with AI tools on their own mature repositories, even though they believed they had been ~20% faster. Our own measured experience before adopting AI-checklist-driven workflows matched the ~25% figure.
+[^3]: The strongest controlled evidence brackets the gain narrowly: three field RCTs across 4,867 developers at Microsoft, Accenture, and a Fortune 100 company found a 26% increase in completed tasks with an AI assistant (Cui et al., Management Science, 2025) — while a 2025 METR RCT found experienced open-source developers were actually ~19% *slower* with AI tools on their own mature repositories, even though they believed they had been ~20% faster. Our own measured experience before adopting our checklist-driven engineering process matched the ~25% figure.
 
 ## The Solution: What we claim as possible
-- **Over 95% of business software isn't hard math — it's a code organization problem.** Less than 5% of typical commercial software involves genuinely novel, complex algorithms. **The other 95%+ is everyday business rules and workflows that only become hard when everything is tangled together and depends on everything else** (<a href="https://agiledigitalworker.com/blog/2026/11/26/clean-code-almost-fixes-itself/#most-business-software-is-a-code-organization-problem-not-rocket-science" target="_blank">see the industry studies</a>).
+- **Over 95% of business software isn't hard math — it's a code organization problem.** Less than 5% of typical commercial software involves genuinely novel, complex algorithms. **The other 95%+ is everyday business rules and processes that only become hard when everything is tangled together and depends on everything else** (<a href="https://agiledigitalworker.com/blog/2026/11/26/clean-code-almost-fixes-itself/#most-business-software-is-a-code-organization-problem-not-rocket-science" target="_blank">see the industry studies</a>).
 - The problem above has a better solution and current AI can be asked to run checklists with hundreds of items and **produce much better structured code that is actually easy to follow, easy to change**, with ~80% <abbr title="the tests catch any defect introduced into the covered code">mutation test coverage</abbr>, and that scales close to linearly with complexity.
 - **That flat line is not just our claim — the theory is 20 years old.** In 2002 Martin Fowler charted the trade-off (first image in the gallery above): **code organized as *procedures* starts cheap but spikes exponentially as complexity grows; a *domain model* — proper OOP where objects encapsulate both their data and the behavior that acts on it — costs more upfront but stays near-linear.** Most code — human and AI-generated — lands on the rising curves. **DigitalWorker Agent is the only AI agent we know of that produces proper OOP and a real domain model — so its output lands on the flat line, in theory and in 2 years of measured production use.**
   - A common trap worth naming: **classes that merely hold data while all the logic lives in service procedures *look* object-oriented, but ride the rising curves** — Fowler calls that shape the *Anemic Domain Model*: <a href="https://martinfowler.com/bliki/AnemicDomainModel.html" target="_blank">"a fundamental horror... contrary to the basic idea of object-oriented design"</a>.
@@ -218,11 +220,11 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 
   Fast generation helps only when the result moves your product forward. DigitalWorker makes quality work part of delivery: enforced test-first TDD, a dedicated ~100-step checklist-driven review (correctness, architecture and standards, code-smell detection, requirements audit), refactoring, and fixes before the PR. **You receive the code, tests, and design decisions together.**
 
-  The sequence is explicit: **a failing behavior test → the minimum implementation to pass → review, refactoring, fixes, and re-checks.** <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#from-a-requirement-to-a-checked-implementation" target="_blank" data-cta="view_example" data-location="mid_page">See how the workflow earns the outcome</a>.
+  The sequence is explicit: **a failing behavior test → the minimum implementation to pass → review, refactoring, fixes, and re-checks.** <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#from-a-requirement-to-a-checked-implementation" target="_blank" data-cta="view_example" data-location="mid_page">See how the process earns the outcome</a>.
 
   **Stop paying the AI bug tax.** **We observe substantially fewer defects and far less cleanup than AI coding without this enforced pipeline.** **In our production use, hands-on oversight is dramatically lower:** spot-review the decisions and key domain code, then check the final behavior. **Routine code does not need line-by-line review in that operating experience.**
 
-  **“Production-ready” means the implementation has completed the engineering workflow and is ready for your final hands-on check.** **Our observed results are not an independent benchmark or a defect-free guarantee for every repository.**
+  **“Production-ready” means the implementation has completed the engineering process and is ready for your final hands-on check.** **Our observed results are not an independent benchmark or a defect-free guarantee for every repository.**
 
   </details>
 
@@ -296,9 +298,9 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 
   AI learns from code that includes anti-patterns. In our production work, models repeatedly gravitate back to procedural sprawl, duplicated classes, and anemic domain models (objects that hold data but contain no behavior, violating object-oriented design) even when explicitly instructed otherwise — and they are remarkably inventive at bypassing static rules. **A well-written instruction does not ensure it will survive the whole execution chain.**
 
-  Agentic skills help by packaging instructions, examples, and tools. Yet even top-tier models struggle with long, multi-step instructions: losing context, dropping requirements, compounding earlier mistakes, or hallucinating tool calls. These failure modes are documented industry-wide — <a href="https://www.arxiv.org/pdf/2603.24755" target="_blank">research on iterative coding tasks</a> shows agents erode code quality over long horizons, and agents have been observed <a href="https://github.com/anthropics/claude-code/issues/39851" target="_blank">bypassing mandatory workflow steps even under explicit "never skip" guardrails</a>. **Keeping the entire procedure on track is a substantial engineering problem.**
+  Agentic skills help by packaging instructions, examples, and tools. Yet even top-tier models struggle with long, multi-step instructions: losing context, dropping requirements, compounding earlier mistakes, or hallucinating tool calls. These failure modes are documented industry-wide — <a href="https://www.arxiv.org/pdf/2603.24755" target="_blank">research on iterative coding tasks</a> shows agents erode code quality over long horizons, and agents have been observed <a href="https://github.com/anthropics/claude-code/issues/39851" target="_blank">bypassing mandatory process steps even under explicit "never skip" guardrails</a>. **Keeping the entire procedure on track is a substantial engineering problem.**
 
-  **DigitalWorker has virtually solved instruction-following for its engineering workflows in our production use.** Its proprietary model-adaptable Instruction Engine keeps the design, implementation, testing, review, and repair instructions in the execution path, with 2 years of refined engineering rules behind them.
+  **DigitalWorker has virtually solved instruction-following for its engineering process in our production use.** Its proprietary model-adaptable Instruction Engine keeps the design, implementation, testing, review, and repair instructions in the execution path, with 2 years of refined engineering rules behind them.
 
   That is the capability to evaluate when comparing it with <abbr title="a custom script or a collection of reusable instructions">agent skills</abbr>: sustained execution of the whole method. Inspect the delivered work and its fix history, then judge it on a bounded task of your own. **“Virtually solved” describes practical reliability in our production use; it does not promise that every model action is infallible.**
 
@@ -349,7 +351,7 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 
   <details markdown="1"><summary>The technical version</summary>
 
-  - **No iterative prompting:** Submit a ticket and let the workflow execute. Review pivotal decisions when needed, without continuously driving implementation through chat.
+  - **No iterative prompting:** Submit a ticket and let the process execute. Review pivotal decisions when needed, without continuously driving implementation through chat.
   - **Work can continue while you focus elsewhere:** Tasks can run simultaneously in isolated branches and environments, or arrive on recurring schedules through Trello's Task Repeater (Trello boards only).
   - **Decisions accompany the deliverable:** The design package records architecture decisions, trade-offs, class responsibilities, and assumptions.
   - **Managed AI infrastructure:** Our adaptive engine routes routine SDLC work to cost-effective models sitting on the price/performance frontier and uses expensive frontier models sparingly and strategically, adjusting as the frontier shifts. Process depth adapts to the task too: a bounded fix doesn't pay for a heavy planning pass. We provide the model access and API keys.
@@ -362,11 +364,11 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 
 ### Our Production Experience
 
-**We've used the AI engineering workflows behind DigitalWorker every day for 2 years.** With those workflows, **we've completed several production projects**, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting, and we wrote only a few lines of code by hand. **All of them run smoothly in production today.**
+**We've used the enforced engineering instructions behind DigitalWorker every day for 2 years.** With that process, **we've completed several production projects**, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting, and we wrote only a few lines of code by hand. **All of them run smoothly in production today.**
 
 In our own production work, **we delivered a greenfield system with approximately 53,000 lines of code and 4,000 automated tests to production in 5 months.** In parallel, **we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.**
 
-**The engineering results described here come from that daily production use.** See the process in action in the <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="view_example" data-location="mid_page">public demo repo</a>, including the tests, pull requests, and fix history.
+**The engineering results described here come from that daily production use.** See the process in action in the <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="view_example" data-location="mid_page">public demo repo</a>, including the tests, pull requests, and fix history — or inspect <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#4-production-velocity--inspectable-receipts" target="_blank">the full receipts (token economics and demo numbers)</a>.
 
 <a id="getting-started--four-ways-in"></a>
 
@@ -374,7 +376,7 @@ In our own production work, **we delivered a greenfield system with approximatel
 
 Choose your product below. **The Reviewer connects directly to GitHub; the Agent offers evidence, a public demo, and a private trial on your repo.**
 
-(**You don't need to read the docs first** — wherever you meet DigitalWorker — on an issue, a card, or a pull request comment, **you can just ask it how something works**).
+(**You don't need to read the docs first** — on a GitHub issue mentioning `@digitalworker` or a Trello card, **you can just ask DigitalWorker how something works**).
 
 #### Get DigitalWorker Reviewer
 
@@ -484,7 +486,7 @@ One payment link covers every purchase: <a href="https://buy.stripe.com/6oUaEPcA
 - **What makes DigitalWorker Agent unique?** DigitalWorker Agent solves bad code problem by generating clean object-oriented code, reuses your existing classes instead of defaulting to creating new ones and uses Agile testable and reusable architecture
 - **Why should a person choose DigitalWorker Agent over its competitors?** Because quality doesn't decay as the codebase grows. Free-running coding agents produce code that slows you down and makes every later change riskier; DigitalWorker's enforced TDD, architecture, and self-review gates keep the code maintainable past the point where competitors' output turns into legacy.
 - **How would you describe the primary audience of DigitalWorker Agent?** Developers and teams working on software codebases larger than ~2,000 lines who use AI for coding and have — or can create — a GitHub account.
-- **What's the story behind DigitalWorker Agent?** We've used the AI engineering workflows behind DigitalWorker every day for 2 years. With those workflows, we've completed several production projects, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting, and we wrote only a few lines of code by hand. All of them run smoothly in production today. In our own production work, we delivered a greenfield system with approximately 53,000 lines of code and 4,000 automated tests to production in 5 months. In parallel, we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.
+- **What's the story behind DigitalWorker Agent?** We've used the enforced engineering instructions behind DigitalWorker every day for 2 years. With that process, we've completed several production projects, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting, and we wrote only a few lines of code by hand. All of them run smoothly in production today. In our own production work, we delivered a greenfield system with approximately 53,000 lines of code and 4,000 automated tests to production in 5 months. In parallel, we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.
 - **Does DigitalWorker modify my code directly?** No. The Reviewer is read-only — it has no write access. The Agent works in its own Git worktree and delivers every change as a pull request — **you decide what merges; uninstall in one click.**
 - **What if it produces slop or misses the task?** You see the plan and pivotal decisions before implementation, and its ~100-item checklist review runs before the PR reaches you. The public demo even shows a real miss and the autonomous fix — [judge it there](#2-verify-our-claims--no-account-or-setup-needed).
 - **What does it cost after the free trial or the &#36;15 credit?** Usage beyond that is prepaid at model cost plus 20%, with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing — fill in the business-name field at checkout for a business purchase, leave it blank for personal; see [payment options](#payment-options) for balance top-ups. **Work pauses at zero, nothing is ever charged automatically.**
@@ -538,7 +540,7 @@ One payment link covers every purchase: <a href="https://buy.stripe.com/6oUaEPcA
 
 Follow us: <a href="https://www.linkedin.com/company/2330043" target="_blank" data-cta="social_follow" data-location="footer">LinkedIn</a> · <a href="https://www.linkedin.com/groups/40979011/" target="_blank" data-cta="social_follow" data-location="footer">LinkedIn Group</a> · <a href="https://www.facebook.com/pages/Agile-Design-LLC/194844307249816" target="_blank" data-cta="social_follow" data-location="footer">Facebook</a> · <a href="https://twitter.com/AgileDesignLLC" target="_blank" data-cta="social_follow" data-location="footer">X/Twitter</a>
 
-© 2026 Agile Design llc. DigitalWorker and its workflow materials are proprietary.
+© 2026 Agile Design llc. DigitalWorker and its instruction materials are proprietary.
 
 <!-- Analytics: PostHog instrumentation — localStorage persistence (new vs returning), session replay with input masking, no cookies. Self-exclusion: visit /?no_track once per browser (sets localStorage dw_no_track). -->
 <script>

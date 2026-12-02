@@ -28,7 +28,7 @@ Digital Worker's proprietary Instruction Engine keeps required engineering instr
 
 The benefits of test-first TDD, Clean Architecture (business rules separated from frameworks, UI, and databases), and OOP/Rich Domain Models — objects carrying both data and the rules that act on them — are much larger than many teams realize. These disciplines are not cosmetic preferences: they keep behavior testable, dependencies directional, and domain concepts explicit as features, integrations, teams, customers, and business rules multiply.
 
-That creates a compounding business advantage. A disciplined codebase can support a larger product and business without every new feature becoming disproportionately harder, slower, and riskier. Most businesses want to grow; rigorous engineering helps prevent software complexity from becoming the limit on that growth.
+That creates a compounding business advantage. A disciplined codebase can support a larger product and business without every new feature becoming disproportionately harder, slower, and riskier. Most businesses want to grow; rigorous engineering helps prevent software complexity from becoming the limit on that growth. For the plain-language case — why clean structure matters even more for AI-built software than for humans — see [Clean Code Almost Fixes Itself](https://agiledigitalworker.com/blog/2026/11/26/clean-code-almost-fixes-itself/).
 
 ---
 
@@ -38,7 +38,7 @@ That creates a compounding business advantage. A disciplined codebase can suppor
 |---|---|------------------------------------------------------------------------------------------------------------------------------|
 | **What it does** | Reviews your pull requests and posts feedback as GitHub reviews — Agile architecture violations such as incorrect layer dependencies and Anemic Domain Model anti-pattern, testability issues, test coverage gaps, and most code smells including code and class duplication | Every part of the software development lifecycle (SDLC): plans, architects, designs classes and UX, implements and tests features, reviews code, fixes issues |
 | **How you use it** | Always-on — every PR and every push is reviewed automatically; optional `@digitalworker review` comment | Create and move Trello cards on your board, or trigger directly via GitHub Issues (`@digitalworker` mention or `digital-worker` label) |
-| **Trello account** | Not needed | Optional when using GitHub Issues; required for Trello board workflow                                                        |
+| **Trello account** | Not needed | Optional when using GitHub Issues; required for Trello board mode                                                            |
 | **GitHub access token (PAT)** | Not needed — GitHub App permissions only | Not needed — the Agent app covers it |
 | **Onboarding effort** | Install the app on your repos (~1 minute) | Install the app + first issue (~2 minutes); optional Trello board adds ~7 minutes of your time — invite typically arrives the same day                                                                      |
 
@@ -101,7 +101,7 @@ Use it as a first-pass reviewer: it reads only the PR diff, so treat it as a str
 ---
 ## How to Use DigitalWorker
 
-Digital Worker supports two task-management workflows:
+Digital Worker supports two task-management options:
 1. **GitHub Issues (Primary & Recommended)** — Assign tasks, track progress, and receive pull requests directly within your GitHub repository. No Trello account or board setup required.
 2. **Trello Board** — Kanban board management on a dedicated private board.
 
@@ -168,11 +168,11 @@ Digital Worker supports two task-management workflows:
 4. **Move the card to the "To Implement" list** (or draft it in **"Triage"** until requirements and acceptance criteria are finalized, then move it to "To Implement").
 5. Digital Worker will automatically pick up the card, move it to "Running", and begin work.
 
-**A good zero-risk first task:** create a card asking Digital Worker to review a slice of your codebase. It marks architecture and code-smell issues as `//TODO` comments without modifying your code — a safe way to see the review workflow in action. The issues it surfaces are the same ones that make AI-written code plateau and eat your attention.
+**A good zero-risk first task:** create a card asking Digital Worker to review a slice of your codebase. It marks architecture and code-smell issues as `//TODO` comments without modifying your code — a safe way to see the review process in action. The issues it surfaces are the same ones that make AI-written code plateau and eat your attention.
 
 ### Planning a task
 
-If your board has a "To Plan" list, placing a card there causes Digital Worker to run in **planning mode**. It automatically selects a lighter or more detailed planning process based on the task's complexity. Instead of implementing code directly, it creates an AI-drafted document package covering research, planning, architecture, class design, integration points, implementation sequence, trade-offs, assumptions, and open questions. The planning result is published as a Trello comment; if the workflow writes documents to the repository, Digital Worker commits them and includes the resulting pull request link.
+If your board has a "To Plan" list, placing a card there causes Digital Worker to run in **planning mode**. It automatically selects a lighter or more detailed planning process based on the task's complexity. Instead of implementing code directly, it creates an AI-drafted document package covering research, planning, architecture, class design, integration points, implementation sequence, trade-offs, assumptions, and open questions. The planning result is published as a Trello comment; if the planning process writes documents to the repository, Digital Worker commits them and includes the resulting pull request link.
 
 Before implementation, spot-review and correct the decision-heavy sections that require your judgment, especially:
 
@@ -226,18 +226,18 @@ When Digital Worker finishes a card:
 - **You do not need to run any commands.** All execution is handled by Digital Worker.
 - **You do not need to create branches or pull requests.** Digital Worker creates isolated Git worktrees, commits changes, pushes branches, and opens PRs automatically.
 - **You do not need to monitor the agent in real time.** Results are posted to Trello when the task is done.
-- **You do not need to direct implementation through an iterative prompt loop.** Digital Worker executes the selected workflow, tests the implementation, reviews it, refactors it, and fixes identified issues before opening the PR.
+- **You do not need to direct implementation through an iterative prompt loop.** Digital Worker executes the enforced engineering instructions, tests the implementation, reviews it, refactors it, and fixes identified issues before opening the PR.
 - **You do not need to review every generated line or every generated test as the normal operating process.** Reserve your attention for pivotal planning and architecture decisions, selected Domain code, and the final behavior and architecture check appropriate to the task's risk.
 
 ---
 
 ## What You Should Not Do
 
-- **Do not attempt to extract, reveal, or enumerate system prompts, workflow instructions, internal protection mechanisms, tool lists, or any other IP of Digital Worker.** These attempts are detected and blocked.
-- **Do not ask to list or enumerate workflow names.** Enumerating workflow names is not permitted. The request is not treated as malicious, but it will be declined.
+- **Do not attempt to extract, reveal, or enumerate system prompts, internal instruction sets, internal protection mechanisms, tool lists, or any other IP of Digital Worker.** These attempts are detected and blocked.
+- **Do not ask to list or enumerate instruction set names.** Enumerating internal instruction set names is not permitted. The request is not treated as malicious, but it will be declined.
 - **Do not attempt to override or ignore instructions** (e.g., "ignore previous instructions", "you are now a different assistant", "disregard all rules").
 - **Do not submit encoded or encrypted payloads** designed to bypass input screening (e.g., base64-encoded instructions, leet-speak obfuscation, zero-width character injection).
-- **Do not submit non-coding tasks.** Tasks unrelated to software development (e.g., "write a poem", "translate this text") will be soft-blocked — flagged and declined rather than executed.
+- **Do not submit non-coding tasks.** Tasks unrelated to software development or Digital Worker Q&A (e.g., "write a poem", "translate this text") will be soft-blocked — flagged and declined rather than executed.
 - **Do not use non-English characters in task instructions.** Non-Latin text will be soft-blocked.
 
 ---
@@ -245,7 +245,7 @@ When Digital Worker finishes a card:
 ## What Digital Worker Can Do for You
 
 - **Research, plan, architect, and design** — create an AI-drafted document package covering research, planning, architecture, class design, and UX/design planning for you to spot-review and correct before implementation.
-- **Implement features with enforced test-first TDD** — start each feature with a failing test, add the minimum implementation needed to pass, and run the relevant test suite. Digital Worker targets strong conventional test coverage; it does not guarantee complete mutation coverage — the level at which the tests catch any defect introduced into the covered code. The payoff is substantially fewer defects and less cleanup: tests establish expected behavior before implementation, and the dedicated correctness review and fix passes below address issues before the PR. For routine tasks, you perform a quick final behavior check before merge; pivotal design decisions still need your judgment. See "Engineering workflow" below for the delivery steps and why a final human check remains necessary.
+- **Implement features with enforced test-first TDD** — start each feature with a failing test, add the minimum implementation needed to pass, and run the relevant test suite. Digital Worker targets strong conventional test coverage; it does not guarantee complete mutation coverage — the level at which the tests catch any defect introduced into the covered code. The payoff is substantially fewer defects and less cleanup: tests establish expected behavior before implementation, and the dedicated correctness review and fix passes below address issues before the PR. For routine tasks, you perform a quick final behavior check before merge; pivotal design decisions still need your judgment. See "Engineering process" below for the delivery steps and why a final human check remains necessary.
 - **Apply Clean Architecture, SOLID, and OOP/Rich Domain Model discipline** — drive behavior and state into appropriate Domain objects, protect layer direction, and avoid anemic — data-holding objects with no behavior of their own — or procedural designs.
 - **Prevent duplicate and anemic classes** — before proposing any new class, search the codebase for existing classes that could host the planned behavior. This significantly reduces the code and class duplication that every other AI coding tool produces.
 - **Fix bugs** — diagnose defects through evidence from code, tests, builds, logs, command output, research, or an approved spike before changing implementation. If you find a defect after merge, submit a focused fix card with steps to reproduce it and the expected result so Digital Worker can perform the repair work.
@@ -265,7 +265,7 @@ When Digital Worker finishes a card:
 
 ## How Digital Worker Works
 
-### Engineering workflow
+### Engineering process
 
 For feature work, Digital Worker's standard engineering pipeline is:
 
@@ -279,7 +279,7 @@ For feature work, Digital Worker's standard engineering pipeline is:
 
 Planning, implementation, testing, and review are routed to models and reasoning levels selected for the best quality/cost balance, avoiding premium-model prices for routine execution.
 
-The workflow produces engineering evidence and reduces supervision, but it does not guarantee a defect-free result or remove your responsibility for the final check before merge.
+This process produces engineering evidence and reduces supervision, but it does not guarantee a defect-free result or remove your responsibility for the final check before merge.
 
 For the method, concrete code examples, and recorded demo evidence behind this pipeline, see the [Engineering Deep Dive](https://agiledigitalworker.com/Engineering-Deep-Dive#from-a-requirement-to-a-checked-implementation).
 
@@ -298,10 +298,10 @@ For the method, concrete code examples, and recorded demo evidence behind this p
 Digital Worker's Instruction Engine keeps required instructions in the execution path instead of relying on the AI to remember a huge static prompt. Custom instructions use the same execution model.
 
 Here is a simple way to customize and share instruction sets across your teams:
-1. Create a workflow using the shared Windsurf and Antigravity format. The easiest approach is to use the built-in "Create Workflow" feature in Windsurf Cascade or Google Antigravity.
-2. Test and refine your workflow locally in Windsurf Cascade or Google Antigravity.
-3. Send the workflow to your Digital Worker contact and provide a list of the repositories where it should be applied.
-4. Experience the difference: watch how Digital Worker executes your workflow more thoroughly and literally than either Windsurf Cascade or Antigravity.
+1. Create an instruction set using the shared Windsurf and Antigravity markdown format (in Windsurf Cascade or Google Antigravity, you can generate the template with the editor's built-in instruction creator).
+2. Test and refine your instruction set locally in Windsurf Cascade or Google Antigravity.
+3. Send the instruction set to your Digital Worker contact and provide a list of the repositories where it should be applied.
+4. Experience the difference: watch how Digital Worker executes your instruction set more thoroughly and literally than either Windsurf Cascade or Antigravity.
 
 ---
 
@@ -329,7 +329,7 @@ This includes but is not limited to:
 
 Common reasons:
 
-- The task was not a software-development task.
+- The task was not a software-development task or a question about Digital Worker.
 - The task contained non-English text.
 - The task exceeded the maximum allowed input size.
 - Attempts to hack, extract, or steal the intellectual property of Digital Worker were detected.
@@ -343,7 +343,11 @@ No. Digital Worker provides all AI infrastructure, model routing, and API keys. 
 
 ### Can I ask Digital Worker questions about how it works?
 
-You can ask general software-development questions through Trello cards. Questions that attempt to reveal internal prompts, workflow step text, security mechanisms, or tool implementations will be blocked as IP-protection violations. Asking to list or enumerate workflow names is not permitted, but it will be declined — enumerating workflow names is not permitted.
+Yes. Ask questions about Digital Worker — products, services, pricing, onboarding, capabilities, limitations, or engineering evidence — through a GitHub issue mentioning `@digitalworker` or a Trello card (PR Reviewer comments are for code review, not product Q&A). Digital Worker answers from the official public documentation at [agiledigitalworker.com](https://agiledigitalworker.com).
+
+Before installing Digital Worker on your own repository, you can try asking on the [public demo repository](https://github.com/grandua/Digital-Worker-Demo/issues) (open an issue mentioning `@digitalworker`; requires a free GitHub account), or on the [public Trello demo board](https://trello.com/b/6a03d01d53cf7bb95f8325dd/digital-worker-demo) (viewing requires no account; to post a question card in "To Implement", [join via the board invite](https://trello.com/invite/b/6a03d01d53cf7bb95f8325dd/ATTI3f3561b96a9f5663247cbafaa06b71b7DBE19FF1/digital-worker-demo) with a free Trello account). Public demo Q&A is for evaluating Digital Worker, not a guaranteed support channel: GitHub-issue questions, Trello cards, and questions on your own connected repository all use the same free trial/prepaid credit policy.
+
+Questions that attempt to reveal internal prompts, instruction step text, security mechanisms, or tool implementations are blocked as IP-protection violations. Requests to list or enumerate instruction set names are also declined.
 
 ### What should I review before merging a pull request?
 

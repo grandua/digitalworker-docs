@@ -27,9 +27,9 @@ _Auto-generated from Docs/docs-map.md, Docs/Sales/Sell-Sheet.md, and Docs/Sales/
 
 # Ship Software 4–6× Faster with AI — Keep Week-1 Speed Past 50,000 Lines
 
-**DigitalWorker** is an AI **software factory** (coding agent), **architectural reviewer**, and optional done-for-you delivery — plain tasks in, **clean, tested, scalable software out**. It **catches and prevents AI slop both upfront** (during planning and design) **and during review and refactoring** before anything merges.
+**DigitalWorker** is an **AI software factory** (coding agent), AI code review engine (**architectural reviewer**), and optional done-for-you delivery — plain tasks in, **clean, tested, scalable software out**. It **catches and prevents AI slop both upfront** (during planning and design) **and during review and refactoring** before anything merges.
 
-<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> founders, product leaders, engineers, and dev teams using AI coding agents such as Copilot, Claude Code, or Cursor — tired of babysitting them and cleaning up their slop. <strong>Or skip reading — ask DigitalWorker directly:</strong> mention <code>@digitalworker</code> in a <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="ask_dw_github" data-location="header">public demo repo issue</a> (free GitHub account) or post a card on the <a href="https://trello.com/invite/b/6a03d01d53cf7bb95f8325dd/ATTI3f3561b96a9f5663247cbafaa06b71b7DBE19FF1/digital-worker-demo" target="_blank" data-cta="ask_dw_trello" data-location="header">public Trello board</a> (free Trello account). Uses free trial credit, no card required (<a href="https://agiledigitalworker.com/user-guide/#can-i-ask-digital-worker-questions-about-how-it-works" target="_blank" data-cta="user_guide" data-location="header">details</a>).</small></p>
+<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> founders, product leaders, engineers, and dev teams using vibe coding or AI coding agents such as Copilot, Claude Code, or Cursor — tired of babysitting them and cleaning up their slop. <strong>Or skip reading — ask DigitalWorker directly:</strong> mention <code>@digitalworker</code> in a <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="ask_dw_github" data-location="header">public demo repo issue</a> (free GitHub account) or post a card on the <a href="https://trello.com/invite/b/6a03d01d53cf7bb95f8325dd/ATTI3f3561b96a9f5663247cbafaa06b71b7DBE19FF1/digital-worker-demo" target="_blank" data-cta="ask_dw_trello" data-location="header">public Trello board</a> (free Trello account). Uses free trial credit, no card required (<a href="https://agiledigitalworker.com/user-guide/#can-i-ask-digital-worker-questions-about-how-it-works" target="_blank" data-cta="user_guide" data-location="header">details</a>).</small></p>
 
 <!--CTA bar:-->
 <div class="d-flex flex-wrap flex-items-start mb-1">
@@ -49,8 +49,8 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 Three ways to use DigitalWorker:
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" data-cta="jump_to_agent_setup" data-location="elevator_pitch">DigitalWorker Agent</a> — delegate a full task and get back **clean, modular code you can actually read and explain — at week-1 speed past 50K+ lines** where regular AI agents collapse into slop. Plans and **self-reviews the design before coding** (with an optional quick human sign-off), then runs an enforced ~100-item code review and refactor pass before opening the PR. In **~8 of 10 runs**, nothing structural slips through; the rest takes a 2-minute upfront tweak, not a cleanup weekend. **Like assigning a top-10% engineer to a well-scoped task — at AI cost.**
-- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item architectural audit on your existing pull requests** (Copilot, Claude Code, Cursor, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
-- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, stalled AI/vibe-coded apps (Lovable, Bolt, Replit, Cursor, Claude Code), or legacy rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
+- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Claude Code, Cursor, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
+- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Cursor, Claude Code), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
 
 <!--Gallery:-->
 <table>
@@ -69,33 +69,33 @@ Three ways to use DigitalWorker:
 
 **AI types 200–500 lines of code in 10–30 seconds** — work that takes a human 1–3 hours (up to **~360× faster**). Yet controlled studies put **real-world AI delivery between 19% slower and 26% faster — not 360×.**
 
-**Typing first-draft code was never the bottleneck.** Once a real codebase grows, architecture, integration, review, debugging, and rework eat the schedule. Peer-reviewed production studies show **low-quality code carries 15× more defects** and takes **more than twice as long to resolve** (<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" data-cta="read_full_case" data-location="speed_paradox">see the controlled studies &amp; citations</a>).
+**Typing first-draft code was never the bottleneck.** Once a real codebase grows, software architecture, integration, review, debugging, and **technical debt** rework eat the schedule. Peer-reviewed production studies show **low-quality code carries 15× more defects** and takes **more than twice as long to resolve** (<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" data-cta="read_full_case" data-location="speed_paradox">see the controlled studies &amp; citations</a>).
 
-## Recognize Your Project?
+## When Vibe Coding Hits Technical Debt: Recognize Your Project?
 
-### The Whack-a-Mole Loop
+### The Whack-a-Mole Bug Loop
 - Repeating the **same fix in three places** across AI-written code?
 - **Fixing one bug quietly breaks** something that worked yesterday — draining tokens and hours on rework?
 - AI **rebuilds features from scratch** instead of reusing what already exists?
 
-### The Creeping Slowdown
+### Month-3 Technical Debt & The Creeping Slowdown
 - Fast in week 1, **fighting every change by month 3** as parts of your app drift apart and contradict each other?
 - Telling AI to **stop repeating itself** fails on the next prompt?
 - **Bugs pile up faster than your product grows** — and every month, small changes take longer?
 
-### The Babysitting Trap
+### The AI Code Review & Babysitting Trap
 - **Catching every mistake yourself — or rubber-stamping code you can no longer explain**?
 - Quietly **given up on getting AI to follow real engineering standards**?
 
 Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wall.**
 
-## Bigger Models Won't Fix This
+## Bigger Models Won't Fix This — Enforced AI Guardrails Will
 
 **The next frontier model won't fix this** — not the latest Fable or GPT Astra on max thinking.
 
-**Raw models learned from billions of lines of mostly messy code and were rewarded** for passing isolated tests — **not keeping a growing product clean over months**. In long-horizon benchmarks (<a href="https://arxiv.org/abs/2603.24755" target="_blank">SlopCodeBench</a>), agent code ended up **2.0× more structurally eroded** and **2.3× more verbose** than 473 human open-source repos. **Stuffing bigger rules files** (`AGENTS.md`/`CLAUDE.md`) into context **adds 20%+ token cost without improving task success** (<a href="https://arxiv.org/abs/2602.11988" target="_blank">ETH Zurich</a>).
+**Raw models learned from billions of lines of mostly messy code and were rewarded** for passing isolated tests — **not keeping a growing product clean over months**. In long-horizon benchmarks (<a href="https://arxiv.org/abs/2603.24755" target="_blank">SlopCodeBench</a>), agent code ended up **2.0× more structurally eroded** and **2.3× more verbose** than 473 human open-source repos. **Stuffing bigger rules files** (`AGENTS.md`/`CLAUDE.md`) into context isn't real **AI guardrails** — it **adds 20%+ token cost without improving task success** (<a href="https://arxiv.org/abs/2602.11988" target="_blank">ETH Zurich</a>).
 
-**Prompting harder won't stop decay. Enforced engineering structure will** — upfront before coding, and through deep architectural review and refactoring.
+**Prompting harder won't stop technical debt or decay. Enforced AI guardrails and software architecture will** — upfront before coding, and through deep architectural review and refactoring.
 
 Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a>
 
@@ -109,7 +109,7 @@ Copilot, Claude Code, and Cursor look great on a 200-line task — **even when y
 - **Tell AI *what* to build — not *how* — and it follows real engineering standards to the end.** With an **optional upfront check, you can spot where AI is about to go wrong before it writes a line** and steer key choices — with **zero step-by-step hand-holding.**
 - **2+ years without opening a debugger once** — in a DigitalWorker-built (or DigitalWorker-cleaned) codebase, the code stays so modular and well-tested that DigitalWorker **isolates and fixes 100% of those bugs for you.**
 - **Code clean enough that even AI won't break it** — high test coverage protects what works, and **you can actually explain the code you ship without reading it line-by-line.**
-- **Stop fearing the tangled codebase everyone's afraid to touch** — ticket by ticket, **messy vibe-coded or legacy software turns into clean, tested architecture without breaking what works** (**200–500 lines modernized a day at AI execution cost**).
+- **Stop fearing the tangled codebase everyone's afraid to touch** — ticket by ticket, **messy vibe-coded or legacy code turns into clean, tested software architecture without breaking what works** (**200–500 lines modernized a day at AI execution cost**).
 - **You work as an architect and product lead — never an AI babysitter.** Hand off a complex feature and get it back solved, tested, reviewed, and refactored — close enough to ship in a day or two.
 
 **It's not imagination anymore — it's reality. DigitalWorker itself was built this way** — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#2-verify-our-claims--no-account-or-setup-needed" data-cta="verify_claims" data-location="imagine_section">see the receipts and verify our claims →</a>

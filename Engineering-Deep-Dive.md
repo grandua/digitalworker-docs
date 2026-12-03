@@ -135,7 +135,7 @@ If you use an AI coding agent to inspect the result, give it a balanced task:
 
 Double-check the findings; your existing AI-agent costs may apply. For your own trial, define acceptance criteria first, then record the delivered behavior, quality of the design, human interventions, cost, and work still required.
 
-**Ready to see what it does for your work?** [Choose Verify, Try, or Start using](https://agiledigitalworker.com/#getting-started--four-ways-in), or [open a bounded-task issue on the public demo repo](https://github.com/grandua/Digital-Worker-Demo/issues) mentioning `@digitalworker`. The [User Guide](https://agiledigitalworker.com/user-guide/) owns operational setup instructions.
+**Ready to see what it does for your work?** [Choose Verify, Try, or Start using](https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in), or [open a bounded-task issue on the public demo repo](https://github.com/grandua/Digital-Worker-Demo/issues) mentioning `@digitalworker`. The [User Guide](https://agiledigitalworker.com/user-guide/) owns operational setup instructions.
 
 *Saving the world from instant legacy code.*
 

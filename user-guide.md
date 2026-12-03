@@ -11,8 +11,8 @@ redirect_from: /user-guide.html
 **TL;DR:** DigitalWorker turns a GitHub issue — or a card on your Trello board — into a tested, reviewed pull request on your GitHub repository. You decide what matters; it does the engineering work — implementation, tests, review, and fixes.
 
 > **This guide covers using DigitalWorker on your own GitHub repository — via GitHub Issues (simplest, recommended) or a private Trello board for a nicer Kanban view.** GitHub Issues needs only a GitHub account and a repository you can authorize; the Trello path also needs a Trello account. If you are not yet at this stage, there are two earlier ways to engage:
-> - **Verify our claims** — clone the public demo repo, run the tests, view the public Trello board. No accounts needed. See the [Sell Sheet](../../Docs/Sales/Sell-Sheet.md) § Getting Started.
-> - **Try it on the demo repo** — open an issue on the public demo repository mentioning `@digitalworker`, watch DigitalWorker produce a pull request. GitHub account only. See the [Sell Sheet](../../Docs/Sales/Sell-Sheet.md) § Getting Started.
+> - **Verify our claims** — clone the public demo repo, run the tests, view the public Trello board. No accounts needed. See the [Sell Sheet](https://agiledigitalworker.com/) ([§ Getting Started](https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in)).
+> - **Try it on the demo repo** — open an issue on the public demo repository mentioning `@digitalworker`, watch DigitalWorker produce a pull request. GitHub account only. See the [Sell Sheet](https://agiledigitalworker.com/) ([§ Getting Started](https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in)).
 
 ---
 

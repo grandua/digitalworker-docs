@@ -9,7 +9,7 @@ redirect_from: /Engineering-Deep-Dive.html
 
 You should be able to explain why the code deserves your confidence. DigitalWorker combines a high-precision Instruction Engine with an engineering method that carries a task through design, test-first implementation, review, and repair. The result is work you can inspect, understand, and extend—and less of the repeated prompting and cleanup that consumes your attention.
 
-[Back to the product overview](https://agiledigitalworker.com/) · [Inspect the public demo](https://github.com/grandua/Digital-Worker-Demo) · [User Guide](https://agiledigitalworker.com/user-guide/) · [Engineering Blog](https://agiledigitalworker.com/blog/)
+<a href="https://agiledigitalworker.com/" data-cta="back_to_overview" data-location="nav_top">Back to the product overview</a> · <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="demo_repo" data-location="nav_top">Inspect the public demo</a> · <a href="https://agiledigitalworker.com/user-guide/" data-cta="user_guide" data-location="nav_top">User Guide</a> · <a href="https://agiledigitalworker.com/blog/" data-cta="blog" data-location="nav_top">Engineering Blog</a>
 
 ## Why this combination matters
 
@@ -29,7 +29,7 @@ When comparing your alternatives, ask for evidence of the whole delivery sequenc
 
 ## Why skills alone do not establish reliable execution
 
-Skills make instructions and supporting resources reusable. The difficult part is carrying a multi-step method through a long execution chain without losing requirements or reverting to familiar anti-patterns. In our production use, models repeatedly gravitated toward procedural sprawl, [duplicated classes](https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#1-why-changing-one-feature-breaks-three-others) (reimplementing every slightly different use case from scratch because proper integration with an existing system is the harder task), and anemic domain models — objects that hold data but contain no behavior — even with contrary instructions, and proved inventive at bypassing static rules. That is unsurprising: most production code is procedural or anemic — it is the corpus the models trained on. Martin Fowler called the anemic domain model "a fundamental horror... so contrary to the basic idea of object-oriented design" — yet tutorials, ORM scaffolding, and deadline pressure made it the industry default. The models did not learn a bad habit; they learned the industry's habit.
+Skills make instructions and supporting resources reusable. The difficult part is carrying a multi-step method through a long execution chain without losing requirements or reverting to familiar anti-patterns. In our production use, models repeatedly gravitated toward procedural sprawl, <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#1-why-changing-one-feature-breaks-three-others" data-cta="blog" data-location="why_skills">duplicated classes</a> (reimplementing every slightly different use case from scratch because proper integration with an existing system is the harder task), and anemic domain models — objects that hold data but contain no behavior — even with contrary instructions, and proved inventive at bypassing static rules. That is unsurprising: most production code is procedural or anemic — it is the corpus the models trained on. Martin Fowler called the anemic domain model "a fundamental horror... so contrary to the basic idea of object-oriented design" — yet tutorials, ORM scaffolding, and deadline pressure made it the industry default. The models did not learn a bad habit; they learned the industry's habit.
 
 Instead of relying on a static rules file or skill text that gets dropped mid-task, DigitalWorker's proprietary model-adaptable Instruction Engine enforces guardrails across every SDLC stage — running lots of targeted prompts coupled with compiler, test-runner, code quality tools, and coverage gates at each stage to keep design, implementation, testing, review, and repair instructions in the execution path.
 
@@ -64,7 +64,7 @@ Both systems in our recorded demos were clean builds, not inherited rescues — 
 
 Beauty here is concrete: intent is legible, responsibilities are cohesive, and implementation details stay behind the concepts that own them. That makes future changes easier to reason about.
 
-The documented [Calculator domain](https://github.com/grandua/Digital-Worker-Demo/tree/main/Calculator/Domain/SciCalc.Domain) provides a useful example:
+The documented <a href="https://github.com/grandua/Digital-Worker-Demo/tree/main/Calculator/Domain/SciCalc.Domain" target="_blank" data-cta="demo_app_code" data-location="demo_code">Calculator domain</a> provides a useful example:
 
 - **An aggregate with behavior:** `Calculator` owns the input buffer, memory bank, history, angle mode, and error state. Mutation flows through `Press(InputKey)`, making the behavioral boundary easy to find.
 - **Encapsulated parsing:** The recursive-descent parser is a private nested class within `MathExpression`. The parsing implementation stays inside the concept that needs it.
@@ -87,16 +87,16 @@ Test count alone does not show whether the difficult behavior was checked. The r
 | Presentation conformance | Tests reject an incorrect base class | Structural requirements receive executable checks |
 | Packaging conformance | Tests inspect `.csproj` and `Package.appxmanifest` XML | Configuration mistakes can be found before device deployment |
 
-Inspect the [domain and unit tests](https://github.com/grandua/Digital-Worker-Demo/tree/main/Calculator/Domain) and the separate [presentation conformance tests](https://github.com/grandua/Digital-Worker-Demo/tree/main/Calculator/Presentation/SciCalc.Maui.UnitTests). The domain coverage figures below do not include every UI or packaging behavior. The original walkthrough also recorded `TODO(smell)` comments for known issues and test gaps; inspect the current code and fix history rather than assuming every observation is still unresolved.
+Inspect the <a href="https://github.com/grandua/Digital-Worker-Demo/tree/main/Calculator/Domain" target="_blank" data-cta="demo_app_code" data-location="demo_code">domain and unit tests</a> and the separate <a href="https://github.com/grandua/Digital-Worker-Demo/tree/main/Calculator/Presentation/SciCalc.Maui.UnitTests" target="_blank" data-cta="demo_app_code" data-location="demo_code">presentation conformance tests</a>. The domain coverage figures below do not include every UI or packaging behavior. The original walkthrough also recorded `TODO(smell)` comments for known issues and test gaps; inspect the current code and fix history rather than assuming every observation is still unresolved.
 
 ## Recorded demo results and recovery
 
-Both applications were generated by DigitalWorker from task cards. Human involvement was limited to fast spot-reviews and, for the Calculator, passing external review findings into a fix card for autonomous remediation. Compare the [source task cards](https://trello.com/b/6a03d01d53cf7bb95f8325dd/digital-worker-demo) with the [PR and fix history](https://github.com/grandua/Digital-Worker-Demo/pulls?q=is%3Apr+is%3Aclosed).
+Both applications were generated by DigitalWorker from task cards. Human involvement was limited to fast spot-reviews and, for the Calculator, passing external review findings into a fix card for autonomous remediation. Compare the <a href="https://trello.com/b/6a03d01d53cf7bb95f8325dd/digital-worker-demo" target="_blank" data-cta="demo_board" data-location="demo_code">source task cards</a> with the <a href="https://github.com/grandua/Digital-Worker-Demo/pulls?q=is%3Apr+is%3Aclosed" target="_blank" data-cta="demo_prs" data-location="demo_code">PR and fix history</a>.
 
 | Demonstration | Documented result | Scope and human involvement |
 |---|---|---|
 | Scientific Calculator | Approximately 2,000 lines across 46 files; 230 domain unit tests; 99.6% production-domain line coverage and 95.4% branch coverage, with 4 lines and 15 branches uncovered | Initial architecture/class-design spot-check; seven external PR-agent defect prompts passed into a fix card. Initial implementation ran about 3h 28m unattended; the automated defect-fix run about 2h 05m unattended. |
-| URL Shortener API | 40 unit tests; Domain/DataAccess/Presentation layers, Entity Framework data access, and requirements traceability | Ticket-driven generation with human spot-review; inspect the [source and tests](https://github.com/grandua/Digital-Worker-Demo/tree/main/UrlShortener) and PR history. |
+| URL Shortener API | 40 unit tests; Domain/DataAccess/Presentation layers, Entity Framework data access, and requirements traceability | Ticket-driven generation with human spot-review; inspect the <a href="https://github.com/grandua/Digital-Worker-Demo/tree/main/UrlShortener" target="_blank" data-cta="demo_app_code" data-location="demo_code">source and tests</a> and PR history. |
 
 These are recorded example results, not a forecast of every task's coverage, duration, or defect rate. Execution durations are not measured human attention or time saved. High coverage shows code exercised under tests; the assertions still need to check the intended behavior.
 
@@ -114,7 +114,7 @@ In our 2 years of production use, this disciplined pipeline has actually cost **
 
 The current usage model is actual model cost plus approximately **20% markup**. For illustration, $10 of model usage corresponds to about $12 under that formula. This is pricing arithmetic, not a quote for a particular task. Model selection, task scope, context, and repair work affect consumption. We provide the model access and infrastructure; customer API keys are not required. You pay from a prepaid credit balance. When it runs out, work pauses and you receive a comment with a payment link on the pull request or ticket. For the full agent, the card moves to **Blocked** until you add credit.
 
-The included **$15 credit** covers a typical bounded task — larger tasks are scoped before execution. Compare the total cost of reaching acceptance: inference charges, your hands-on decision/review time, and remaining corrective work. A fast generation run is not a saving if it leaves expensive cleanup behind.
+The included **free trial credit** covers a typical bounded task — larger tasks are scoped before execution. Compare the total cost of reaching acceptance: inference charges, your hands-on decision/review time, and remaining corrective work. A fast generation run is not a saving if it leaves expensive cleanup behind.
 
 ## Evaluate it against your own standard
 
@@ -127,7 +127,7 @@ dotnet test Calculator/SciCalc.slnx
 dotnet test UrlShortener/UrlShortener.slnx
 ```
 
-The Calculator domain/test solution needs no MAUI workloads. The [full app solution](https://github.com/grandua/Digital-Worker-Demo/blob/main/Calculator/SciCalc.App.slnx) requires them; the [SciCalc guide](https://github.com/grandua/Digital-Worker-Demo/blob/main/Calculator/Presentation/SciCalc.Maui/README.md) explains the setup. The commands above do not imply every presentation/device check has run.
+The Calculator domain/test solution needs no MAUI workloads. The <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Calculator/SciCalc.App.slnx" target="_blank" data-cta="demo_app_code" data-location="demo_code">full app solution</a> requires them; the <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Calculator/Presentation/SciCalc.Maui/README.md" target="_blank" data-cta="demo_app_code" data-location="demo_code">SciCalc guide</a> explains the setup. The commands above do not imply every presentation/device check has run.
 
 If you use an AI coding agent to inspect the result, give it a balanced task:
 
@@ -135,8 +135,12 @@ If you use an AI coding agent to inspect the result, give it a balanced task:
 
 Double-check the findings; your existing AI-agent costs may apply. For your own trial, define acceptance criteria first, then record the delivered behavior, quality of the design, human interventions, cost, and work still required.
 
-**Ready to see what it does for your work?** [Choose Verify, Try, or Start using](https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in), or [open a bounded-task issue on the public demo repo](https://github.com/grandua/Digital-Worker-Demo/issues) mentioning `@digitalworker`. The [User Guide](https://agiledigitalworker.com/user-guide/) owns operational setup instructions.
+**Ready to test it on real code?**
+- <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_cta"><strong>Install DW Reviewer</strong></a> (~1 min, read-only, free trial) — or <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="bottom_cta"><strong>get a free public PR review with zero install</strong></a> (paste any public PR URL).
+- <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="bottom_cta"><strong>Install DW Agent</strong></a> (~2 min, free trial, no card) — or <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_cta">open a bounded-task issue on the public demo repo</a> mentioning `@digitalworker`.
+- See <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="read_full_case" data-location="bottom_cta">all getting-started paths</a> or the <a href="https://agiledigitalworker.com/user-guide/" data-cta="user_guide" data-location="bottom_cta">User Guide</a> for operational setup details.
 
 *Saving the world from instant legacy code.*
 
 © 2026 Agile Design llc. DigitalWorker and its instruction materials are proprietary.
+

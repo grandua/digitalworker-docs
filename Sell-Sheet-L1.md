@@ -14,10 +14,10 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
 
 <!--CTA bar:-->
 <div class="d-flex flex-wrap flex-items-start mb-1">
-  <div class="mr-3 mb-1"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="d-inline-block bg-blue text-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="public_mirror_review" data-location="header"><strong>Get a free PR review — no install</strong></a><br><sub>Paste any public PR URL · free, no card · nothing auto-charged</sub></div>
+  <div class="mr-3 mb-1"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="d-inline-block bg-blue text-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="jump_to_mirror_review" data-location="header"><strong>Get a free PR review — no install</strong></a><br><sub>Paste any public PR URL · free, no card · nothing auto-charged</sub></div>
   <div class="mr-3 mb-1"><a href="#done-for-you-delivery" class="d-inline-block border border-blue text-blue bg-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="view_services_dfy" data-location="header"><strong>Get Done-for-You Delivery</strong></a><br><sub>New builds or AI-code rescue · bounded diagnostic · no blind rewrite</sub></div>
 </div>
-<p class="mb-2"><sub><a href="#get-digitalworker-agent" data-cta="install_agent" data-location="header"><strong>Install DW Agent</strong></a> (~2 min, $15 free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header"><strong>Install DW Reviewer</strong></a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a></sub></p>
+<p class="mb-2"><sub><a href="#get-digitalworker-agent" data-cta="jump_to_agent_setup" data-location="header"><strong>Install DW Agent</strong></a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header"><strong>Install DW Reviewer</strong></a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a></sub></p>
 
 ---
 *Saving the world from spaghetti code.*
@@ -113,7 +113,7 @@ Most AI developer tools either generate code fast without architectural discipli
 | **Rich Domain Model & Clean Architecture output** | Defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (no LLM / semantic domain reasoning) | **Yes — encapsulates data + behavior; reuses existing classes** |
 | **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No | Partial (syntax/hook checks only) | **Yes — Instruction Engine + compiler/test/coverage gates** |
 | **Deep architectural review & refactoring pass** | Minimal; repeats duplication across tasks | Downstream diff comments; queue volume still grows | Surface residue, file size, secrets only | **Yes — ~100-item checklist review + autonomous refactoring (Agent) or read-only PR audit (Reviewer)** |
-| **Zero-install public PR test & no-card trial** | Local IDE/CLI setup or repo indexing required | Repo install required | CLI install or public scan | **Yes — free zero-install PR mirror + $15 no-card trial** |
+| **Zero-install public PR test & no-card trial** | Local IDE/CLI setup or repo indexing required | Repo install required | CLI install or public scan | **Yes — free zero-install PR mirror + no-card free trial** |
 | **Optional Done-for-You delivery on same pipeline** | No | No | No | **Yes — bounded diagnostic + incremental tested PR slices** |
 
 ## You make the decisions that matter. Build software you're proud to put your name on.
@@ -157,7 +157,7 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 
 - **DigitalWorker Agent (end-to-end implementation + review):** Takes the ticket, builds and tests in its own Git worktree, runs the same architecture and code-smell review, and refactors before handing you the PR.
 
-  <a href="#4-start-using-it-on-your-repo--github-issues" data-cta="install_agent" data-location="mid_page"><strong>Install the Agent on your repo — ~2 minutes, private, free trial included, no card required.</strong></a> Or watch it work first on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="mid_page">public demo repo</a> — open an issue mentioning `@digitalworker`, no permissions needed on your repos.
+  <a href="#4-start-using-it-on-your-repo--github-issues" data-cta="jump_to_agent_setup" data-location="mid_page"><strong>Install the Agent on your repo — ~2 minutes, private, free trial included, no card required.</strong></a> Or watch it work first on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="mid_page">public demo repo</a> — open an issue mentioning `@digitalworker`, no permissions needed on your repos.
 
 - **DigitalWorker Reviewer (read-only PR audit):** Detects Agile architecture violations (incorrect layer dependencies, Anemic Domain Model anti-pattern), testability issues, test coverage gaps, and code or class duplication. **The Reviewer comments; it does not change your code.** No Trello required.
 
@@ -365,7 +365,7 @@ DigitalWorker is the first reviewer we know of that enforces full and proper Agi
 
 <a id="get-digitalworker-reviewer"></a>
 
-<a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="getting_started"><strong>Install the DigitalWorker PR Reviewer GitHub App</strong></a> — every pull request gets an automatic read-only review by `digitalworker-reviewer[bot]` (architecture issues, code smells, inline comments), or comment **`@digitalworker review`** *(exact text, no extra words)* on any existing PR for results in minutes. **Nothing to configure except installing the GitHub App — uninstalls in one click. Includes $15 free trial credit (no card required); usage beyond it is prepaid at model cost + 20% ($5 minimum top-up; work pauses at zero; nothing is ever charged automatically).**
+<a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="getting_started"><strong>Install the DigitalWorker PR Reviewer GitHub App</strong></a> — every pull request gets an automatic read-only review by `digitalworker-reviewer[bot]` (architecture issues, code smells, inline comments), or comment **`@digitalworker review`** *(exact text, no extra words)* on any existing PR for results in minutes. **Nothing to configure except installing the GitHub App — uninstalls in one click. Includes free trial credit (no card required); usage beyond it is prepaid at model cost + 20% ($5 minimum top-up; work pauses at zero; nothing is ever charged automatically).**
 
 **Zero-install preview (≤5 min to first findings):** see it review any public PR for free — open an issue at <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="getting_started">grandua/dw-public-reviews</a> with **only** one public PR URL (`https://github.com/{owner}/{repo}/pull/{N}`) in the body, or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="getting_started"><strong>try a 1-click prefilled sample PR</strong></a>. You can also browse <a href="https://github.com/grandua/dw-public-reviews/issues?q=is%3Aclosed" target="_blank" data-cta="public_mirror_examples" data-location="getting_started">completed public mirror reviews</a>.
 
@@ -383,11 +383,11 @@ Onboarding steps, org-wide install, and billing details: <a href="https://agiled
 
 <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="getting_started"><strong>Install the DigitalWorker Agent GitHub App</strong></a> on your repository (or test safely on a scratch repo or fork first), open an issue with your task and acceptance criteria, and mention `@digitalworker` — it works in its own isolated Git worktree, **never writes directly to `main`**, and delivers a tested, reviewed, refactored PR; **you decide what merges.**
 
-**Early in the run — before writing a line of code — it posts its plan and key design decisions for your review so you steer before it builds, not after.** **Includes $15 free trial credit (covers a typical task, no card required); usage beyond it is prepaid at model cost + 20% ($5 minimum top-up; work pauses at zero; nothing is ever charged automatically).** **No Trello account, no local install, terminal, or per-developer setup required.**
+**Early in the run — before writing a line of code — it posts its plan and key design decisions for your review so you steer before it builds, not after.** **Includes free trial credit (covers a typical task, no card required); usage beyond it is prepaid at model cost + 20% ($5 minimum top-up; work pauses at zero; nothing is ever charged automatically).** **No Trello account, no local install, terminal, or per-developer setup required.**
 
 Step-by-step onboarding, permissions, and trigger options: <a href="https://agiledigitalworker.com/user-guide/#option-a-using-digitalworker-via-github-issues-recommended" target="_blank" data-cta="user_guide" data-location="getting_started">User Guide</a>. Not ready to grant repo access? Watch it work on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="getting_started">public demo repo</a>.
 
-***Or start even smaller:** <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="getting_started">install the Reviewer</a> (~1 min, $15 free trial), then comment `@digitalworker review` *(exact text, no extra words)* on an existing PR — findings land as comments; it has no write access and never touches your code.*
+***Or start even smaller:** <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="getting_started">install the Reviewer</a> (~1 min, free trial), then comment `@digitalworker review` *(exact text, no extra words)* on an existing PR — findings land as comments; it has no write access and never touches your code.*
 
 <a id="5-start-using-it-on-your-repo--trello--github"></a>
 
@@ -416,7 +416,7 @@ Want an engineer running the DigitalWorker pipeline on your codebase instead of 
 <a id="payment-options"></a>
 ### Payment options (Self-Serve Agent & Reviewer)
 
-Both products include **$15 in free trial credit** (no card required). Beyond the trial, one payment link covers every self-serve purchase: <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="payment_section">top up your balance</a> ($5 minimum top-up). Usage costs **model cost plus 20%**, prepaid — **nothing is ever charged automatically; work pauses at zero.** One prepaid pool serves both Reviewer and Agent under the same GitHub customer account (Trello boards use a separate balance pool). Full mechanics — business fields, personalized links, Trello balance: <a href="https://agiledigitalworker.com/user-guide/#trial-credit-and-paid-conversion" target="_blank" data-cta="user_guide" data-location="payment_section">User Guide</a>.
+Both products include **free trial credit** (no card required). Beyond the trial, one payment link covers every self-serve purchase: <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="payment_section">top up your balance</a> ($5 minimum top-up). Usage costs **model cost plus 20%**, prepaid — **nothing is ever charged automatically; work pauses at zero.** One prepaid pool serves both Reviewer and Agent under the same GitHub customer account (Trello boards use a separate balance pool). Full mechanics — business fields, personalized links, Trello balance: <a href="https://agiledigitalworker.com/user-guide/#trial-credit-and-paid-conversion" target="_blank" data-cta="user_guide" data-location="payment_section">User Guide</a>.
 
 ### Quick answers
 
@@ -480,9 +480,9 @@ You see the plan and key design decisions before implementation, and its ~100-it
 
 </details>
 
-<details markdown="1"><summary><strong>What does it cost after the free trial or the &#36;15 credit?</strong></summary>
+<details markdown="1"><summary><strong>What does it cost after the free trial?</strong></summary>
 
-Usage beyond the $15 free trial credit is prepaid at model cost plus 20% ($5 minimum top-up), with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing under your GitHub customer account (Trello uses a separate pool) — fill in the business-name field at checkout for a business purchase, leave it blank for personal; see [payment options](#payment-options) for balance top-ups. **Work pauses at zero, nothing is ever charged automatically.**
+Usage beyond the free trial credit is prepaid at model cost plus 20% ($5 minimum top-up), with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing under your GitHub customer account (Trello uses a separate pool) — fill in the business-name field at checkout for a business purchase, leave it blank for personal; see [payment options](#payment-options) for balance top-ups. **Work pauses at zero, nothing is ever charged automatically.**
 
 </details>
 
@@ -494,7 +494,7 @@ No — a GitHub App install and an issue are enough (or zero install at all for 
 
 <details markdown="1"><summary><strong>What's the smallest way to try it?</strong></summary>
 
-Get a <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="public_mirror_review" data-location="quick_answers">free review of any public PR</a> — nothing to install (or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="quick_answers">try the 1-click demo PR</a>). Or run a task on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="quick_answers">public demo repo</a> — the Agent is already installed.
+Get a <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="quick_answers">free review of any public PR</a> — nothing to install (or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="quick_answers">try the 1-click demo PR</a>). Or run a task on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="quick_answers">public demo repo</a> — the Agent is already installed.
 
 </details>
 
@@ -583,10 +583,10 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
 **Ready when you are:**
 
 <div class="d-flex flex-wrap flex-items-start mt-2 mb-1">
-  <div class="mr-3 mb-1"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="d-inline-block bg-blue text-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="public_mirror_review" data-location="bottom_page"><strong>Get a free PR review — no install</strong></a><br><sub>Paste any public PR URL · free, no card · nothing auto-charged</sub></div>
+  <div class="mr-3 mb-1"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="d-inline-block bg-blue text-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="jump_to_mirror_review" data-location="bottom_page"><strong>Get a free PR review — no install</strong></a><br><sub>Paste any public PR URL · free, no card · nothing auto-charged</sub></div>
   <div class="mr-3 mb-1"><a href="#done-for-you-delivery" class="d-inline-block border border-blue text-blue bg-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="view_services_dfy" data-location="bottom_page"><strong>Get Done-for-You Delivery</strong></a><br><sub>New builds or AI-code rescue · bounded diagnostic · no blind rewrite</sub></div>
 </div>
-<p class="mb-2"><sub><a href="#get-digitalworker-agent" data-cta="install_agent" data-location="bottom_page"><strong>Install DW Agent</strong></a> (~2 min, $15 free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page"><strong>Install DW Reviewer</strong></a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a></sub></p>
+<p class="mb-2"><sub><a href="#get-digitalworker-agent" data-cta="jump_to_agent_setup" data-location="bottom_page"><strong>Install DW Agent</strong></a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page"><strong>Install DW Reviewer</strong></a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a></sub></p>
 
 
 [^2]: **Our expectation based on 20 years of development experience and production use — not an independently benchmarked ranking.**
@@ -612,100 +612,6 @@ Follow us: <a href="https://www.linkedin.com/company/2330043" target="_blank" da
 
 © 2026 Agile Design llc. DigitalWorker and its instruction materials are proprietary.
 
-<!-- Analytics: PostHog instrumentation — localStorage persistence (new vs returning), session replay with input masking, no cookies. Self-exclusion: visit /?no_track once per browser (sets localStorage dw_no_track). -->
-<script>
-!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]);t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+". (stub)"},o="init capture register register_once unregister identify reset get_distinct_id alias set_config".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-var __dwNoTrack = false;
-try {
-  if (new URLSearchParams(window.location.search).has('no_track')) localStorage.setItem('dw_no_track', '1');
-  __dwNoTrack = localStorage.getItem('dw_no_track') === '1';
-} catch (e) {}
-if (!__dwNoTrack) {
-window.posthog.init('phc_t38qtiviVF5hykpwcEWfMZrZiew4rfy688wjamNQ5mCt', {
-  api_host: 'https://us.i.posthog.com',
-  autocapture: true,
-  disable_session_recording: false,
-  session_recording: { maskAllInputs: true },
-  capture_pageview: true,
-  capture_pageleave: true,
-  persistence: 'localStorage',
-  person_profiles: 'identified_only'
-});
-}
-
-(function () {
-  function track(name, props) {
-    if (window.__dwNoTrack) return;
-    if (window.posthog && typeof window.posthog.capture === 'function') {
-      window.posthog.capture(name, props);
-    }
-  }
-
-  document.addEventListener('click', function (e) {
-    if (e.button !== 0 || e.shiftKey || e.altKey) return;
-    var el = e.target && e.target.closest ? e.target.closest('[data-cta]') : null;
-    if (!el) return;
-    var rawHref = el.getAttribute('href') || '';
-    if ((e.ctrlKey || e.metaKey) && rawHref.charAt(0) === '#') return;
-    track('cta_clicked', {
-      cta_name: el.getAttribute('data-cta'),
-      cta_location: el.getAttribute('data-location'),
-      target_url: el.href || rawHref
-    });
-  }, true);
-
-  var scrollThresholds = [25, 50, 75, 100];
-  var scrollFired = {};
-  window.addEventListener('scroll', function () {
-    var h = document.documentElement;
-    if (h.scrollHeight <= 0) return;
-    var pct = ((h.scrollTop + window.innerHeight) / h.scrollHeight) * 100;
-    scrollThresholds.forEach(function (t) {
-      if (pct >= t && !scrollFired[t]) {
-        scrollFired[t] = true;
-        track('scroll_milestone', { depth: t });
-      }
-    });
-  }, { passive: true });
-
-  function persistAndInjectUtms() {
-    var p = new URLSearchParams(window.location.search);
-    var campaign = p.get('utm_campaign');
-    var source = p.get('utm_source');
-    var medium = p.get('utm_medium');
-    try {
-      if (campaign) sessionStorage.setItem('dw_utm_campaign', campaign);
-      if (source) sessionStorage.setItem('dw_utm_source', source);
-      if (medium) sessionStorage.setItem('dw_utm_medium', medium);
-      campaign = campaign || sessionStorage.getItem('dw_utm_campaign');
-      source = source || sessionStorage.getItem('dw_utm_source');
-      medium = medium || sessionStorage.getItem('dw_utm_medium');
-    } catch (e) {}
-    if (!campaign && !source && !medium) return;
-    if (!window.__dwNoTrack && window.posthog && typeof window.posthog.register === 'function') {
-      window.posthog.register({
-        dw_utm_campaign: campaign || 'none',
-        dw_utm_source: source || 'none',
-        dw_utm_medium: medium || 'none'
-      });
-    }
-    var refLine = '\n\n---\nRef: campaign=' + (campaign || 'none') + ';source=' + (source || 'none');
-    document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
-      if (/[?&]body=/i.test(a.href)) {
-        a.href += encodeURIComponent(refLine);
-      } else {
-        a.href += (a.href.indexOf('?') === -1 ? '?' : '&') + 'body=' + encodeURIComponent(refLine);
-      }
-    });
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', persistAndInjectUtms);
-  } else {
-    persistAndInjectUtms();
-  }
-})();
-</script>
 
 <script type="application/ld+json">
 {

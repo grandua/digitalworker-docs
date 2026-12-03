@@ -11,8 +11,8 @@ redirect_from: /user-guide.html
 **TL;DR:** DigitalWorker turns a GitHub issue — or a card on your Trello board — into a tested, reviewed pull request on your GitHub repository. You decide what matters; it does the engineering work — implementation, tests, review, and fixes.
 
 > **This guide covers using DigitalWorker on your own GitHub repository — via GitHub Issues (simplest, recommended) or a private Trello board for a nicer Kanban view.** GitHub Issues needs only a GitHub account and a repository you can authorize; the Trello path also needs a Trello account. If you are not yet at this stage, there are two earlier ways to engage:
-> - **Verify our claims** — clone the public demo repo, run the tests, view the public Trello board. No accounts needed. See the [Sell Sheet](https://agiledigitalworker.com/) ([§ Getting Started](https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in)).
-> - **Try it on the demo repo** — open an issue on the public demo repository mentioning `@digitalworker`, watch DigitalWorker produce a pull request. GitHub account only. See the [Sell Sheet](https://agiledigitalworker.com/) ([§ Getting Started](https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in)).
+> - **Verify our claims** — clone the public demo repo, run the tests, view the public Trello board. No accounts needed. See the <a href="https://agiledigitalworker.com/" data-cta="back_to_overview" data-location="top_callout">Sell Sheet</a> (<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="read_full_case" data-location="top_callout">§ Getting Started</a>).
+> - **Try it on the demo repo** — open an issue on the public demo repository mentioning `@digitalworker`, watch DigitalWorker produce a pull request. GitHub account only. See the <a href="https://agiledigitalworker.com/" data-cta="back_to_overview" data-location="top_callout">Sell Sheet</a> (<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="read_full_case" data-location="top_callout">§ Getting Started</a>).
 
 ---
 
@@ -28,7 +28,7 @@ Digital Worker's proprietary Instruction Engine keeps required engineering instr
 
 The benefits of test-first TDD, Clean Architecture (business rules separated from frameworks, UI, and databases), and OOP/Rich Domain Models — objects carrying both data and the rules that act on them — are much larger than many teams realize. These disciplines are not cosmetic preferences: they keep behavior testable, dependencies directional, and domain concepts explicit as features, integrations, teams, customers, and business rules multiply.
 
-That creates a compounding business advantage. A disciplined codebase can support a larger product and business without every new feature becoming disproportionately harder, slower, and riskier. Most businesses want to grow; rigorous engineering helps prevent software complexity from becoming the limit on that growth. For the plain-language case — why clean structure matters even more for AI-built software than for humans — see [Clean Code Almost Fixes Itself](https://agiledigitalworker.com/blog/2026/11/26/clean-code-almost-fixes-itself/).
+That creates a compounding business advantage. A disciplined codebase can support a larger product and business without every new feature becoming disproportionately harder, slower, and riskier. Most businesses want to grow; rigorous engineering helps prevent software complexity from becoming the limit on that growth. For the plain-language case — why clean structure matters even more for AI-built software than for humans — see <a href="https://agiledigitalworker.com/blog/2026/11/26/clean-code-almost-fixes-itself/" data-cta="blog" data-location="why_discipline">Clean Code Almost Fixes Itself</a>.
 
 ---
 
@@ -53,8 +53,8 @@ Reviewer and Agent follow the same trial and prepaid pricing policy. Credit is a
 - **You pay from a prepaid credit balance.** Usage draws down your balance. When it runs out, work pauses until you add credit.
 - **Every new customer gets a bounded amount of free usage credit.** It makes no difference whether you installed the PR Reviewer GitHub App or onboarded a full DigitalWorker Trello board — the same credit policy applies to you as a customer.
 - **When the credit runs out, we tell you in place.** For PR Reviewer, DigitalWorker posts a comment on the pull request explaining the trial credit is exhausted and how to continue. For full DigitalWorker, the active card is moved to **Blocked** with a comment explaining the same, and new cards are held until credit is added.
-- **To add paid credit, use the personalized link in your exhaustion notice.** It already carries your billing reference (`?client_reference_id=`). The generic link is `https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602`. One link serves **Reviewer and Agent with the same pricing**: you choose your USD prepayment ($5.00 minimum), and usage is priced at model cost plus 20%. Applicable tax does not buy usage; for example, $60 before tax buys $50 of model usage. For **Business Use** (work, commercial or organizational purposes), fill in the business-name field at checkout — you can also add a tax ID; leave them blank for **Personal Use**. If you use the generic link, enter your DigitalWorker billing reference in the optional checkout field so the payment can be matched to your account.
-- **Your purchase tops up your balance automatically.** Once payment succeeds, credit is applied to the customer account identified by your billing reference — no email or manual step is needed for a personalized link. Then request a fresh Reviewer review or GitHub Issues Agent run; for Trello Agent, return the card to its work queue. Payment does not restart work automatically. No reinstall or new onboarding is needed. If a payment arrives without a usable reference, contact <a href="mailto:info@agiledigitalworker.com">info@agiledigitalworker.com</a> so we can credit it to your account.
+- **To add paid credit, use the personalized link in your exhaustion notice.** It already carries your billing reference (`?client_reference_id=`). The generic link is <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="billing">https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602</a>. One link serves **Reviewer and Agent with the same pricing**: you choose your USD prepayment ($5.00 minimum), and usage is priced at model cost plus 20%. Applicable tax does not buy usage; for example, $60 before tax buys $50 of model usage. For **Business Use** (work, commercial or organizational purposes), fill in the business-name field at checkout — you can also add a tax ID; leave them blank for **Personal Use**. If you use the generic link, enter your DigitalWorker billing reference in the optional checkout field so the payment can be matched to your account.
+- **Your purchase tops up your balance automatically.** Once payment succeeds, credit is applied to the customer account identified by your billing reference — no email or manual step is needed for a personalized link. Then request a fresh Reviewer review or GitHub Issues Agent run; for Trello Agent, return the card to its work queue. Payment does not restart work automatically. No reinstall or new onboarding is needed. If a payment arrives without a usable reference, contact <a href="mailto:info@agiledigitalworker.com" data-cta="email_billing" data-location="billing">info@agiledigitalworker.com</a> so we can credit it to your account.
 - **Using both products?** Reviewer and GitHub Issues Agent share the **same prepaid credit pool** when used under the same GitHub customer account: one top-up funds either product, with no separate product balances. Trello credit is allocated separately; GitHub and Trello balances are separate. Make sure the payment identifies the account you want to credit.
 
 ---
@@ -68,7 +68,7 @@ DigitalWorker PR Reviewer is a great way to start simple and in a risk-free way 
 
 ### Onboarding - Installing the PR Reviewer on your repository
 
-1. Open the install link: `https://github.com/apps/digitalworker-reviewer/installations/new`.
+1. Open the install link: <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="reviewer_setup">https://github.com/apps/digitalworker-reviewer/installations/new</a>.
 2. Choose your account or organization, select the repositories you want reviewed, and confirm.
 3. Done — there is no software to install, no tokens to paste, and no per-developer setup. GitHub App permissions replace the personal access token used by the Trello flow, so nothing sensitive is ever posted to a board.
 
@@ -82,9 +82,11 @@ DigitalWorker PR Reviewer is a great way to start simple and in a risk-free way 
 
 ### Free public review — no install (mirror review)
 
-You don't have to install anything to see a real review. Open an issue at `https://github.com/grandua/dw-public-reviews/issues/new` whose body contains exactly one public pull-request URL, nothing else:
+You don't have to install anything to see a real review. Open an issue at <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="mirror_review">https://github.com/grandua/dw-public-reviews/issues/new</a> whose body contains exactly one public pull-request URL, nothing else:
 
     https://github.com/{owner}/{repo}/pull/{N}
+
+Or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="mirror_review"><strong>try a 1-click prefilled sample PR</strong></a>, or browse <a href="https://github.com/grandua/dw-public-reviews/issues?q=is%3Aclosed" target="_blank" data-cta="public_mirror_examples" data-location="mirror_review">completed public mirror reviews</a>.
 
 The bot mirrors the PR into `grandua/dw-public-reviews` and posts the same full review there publicly under `digitalworker-reviewer[bot]`. Private repositories can't be mirrored (they need the app installed).
 
@@ -112,7 +114,7 @@ Digital Worker supports two task-management options:
 #### 1. Configuration & Setup (~2 minutes)
 
 1. **Install the Digital Worker Agent GitHub App:**
-   Open the public install link: `https://github.com/apps/digitalworker-agent/installations/new` and select your target repository.
+   Open the public install link: <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="agent_setup">https://github.com/apps/digitalworker-agent/installations/new</a> and select your target repository.
    Permissions requested:
    - `Contents`: Read & write (branch creation, commits, pull requests)
    - `Pull requests`: Read & write
@@ -148,10 +150,10 @@ Digital Worker supports two task-management options:
 
 #### 1. Onboarding DigitalWorker (Trello)
 
-1. **Email your preferred Trello board name** to <a href="mailto:info@agiledigitalworker.com">info@agiledigitalworker.com</a> (or message your contact). Digital Worker provisions your private board and sends you an invite (requests are usually addressed within 24 hours).
+1. **Email your preferred Trello board name** to <a href="mailto:info@agiledigitalworker.com" data-cta="email_trello_setup" data-location="trello_setup">info@agiledigitalworker.com</a> (or message your contact). Digital Worker provisions your private board and sends you an invite (requests are usually addressed within 24 hours).
 2. **Connect your repository (takes ~1 minute):** Onboarding is instant and does not run any AI coding agents. On your board's first card, answer the clone URL and default branch. When your operator has linked the **Digital Worker Agent** GitHub App to your Trello account, repository, and board, you are **not** asked for a personal access token. If linking is still pending, the card asks you to wait for the operator — it will not request a PAT.
 
-   Install the Agent app on your repository from its public install link: `https://github.com/apps/digitalworker-agent/installations/new` — select the repository you named in your onboarding answer. Installing the app on that repository plus your board's onboarding answers is the complete authorization act — no tokens, no approval step on our side.
+   Install the Agent app on your repository from its public install link: <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="trello_setup">https://github.com/apps/digitalworker-agent/installations/new</a> — select the repository you named in your onboarding answer. Installing the app on that repository plus your board's onboarding answers is the complete authorization act — no tokens, no approval step on our side.
 
    **Legacy PAT mode:** a personal-access-token flow still exists for rare cases where the Agent app cannot be installed; it is arranged directly with your operator, never part of standard onboarding — if a token was ever posted, delete that comment once confirmed.
 
@@ -281,7 +283,7 @@ Planning, implementation, testing, and review are routed to models and reasoning
 
 This process produces engineering evidence and reduces supervision, but it does not guarantee a defect-free result or remove your responsibility for the final check before merge.
 
-For the method, concrete code examples, and recorded demo evidence behind this pipeline, see the [Engineering Deep Dive](https://agiledigitalworker.com/Engineering-Deep-Dive#from-a-requirement-to-a-checked-implementation).
+For the method, concrete code examples, and recorded demo evidence behind this pipeline, see the <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#from-a-requirement-to-a-checked-implementation" target="_blank" data-cta="deep_dive" data-location="deep_dive_link">Engineering Deep Dive</a>.
 
 ### Trello and execution flow
 
@@ -343,9 +345,9 @@ No. Digital Worker provides all AI infrastructure, model routing, and API keys. 
 
 ### Can I ask Digital Worker questions about how it works?
 
-Yes. Ask questions about Digital Worker — products, services, pricing, onboarding, capabilities, limitations, or engineering evidence — through a GitHub issue mentioning `@digitalworker` or a Trello card (PR Reviewer comments are for code review, not product Q&A). Digital Worker answers from the official public documentation at [agiledigitalworker.com](https://agiledigitalworker.com).
+Yes. Ask questions about Digital Worker — products, services, pricing, onboarding, capabilities, limitations, or engineering evidence — through a GitHub issue mentioning `@digitalworker` or a Trello card (PR Reviewer comments are for code review, not product Q&A). Digital Worker answers from the official public documentation at <a href="https://agiledigitalworker.com" data-cta="back_to_overview" data-location="faq_qa">agiledigitalworker.com</a>.
 
-Before installing Digital Worker on your own repository, you can try asking on the [public demo repository](https://github.com/grandua/Digital-Worker-Demo/issues) (open an issue mentioning `@digitalworker`; requires a free GitHub account), or on the [public Trello demo board](https://trello.com/b/6a03d01d53cf7bb95f8325dd/digital-worker-demo) (viewing requires no account; to post a question card in "To Implement", [join via the board invite](https://trello.com/invite/b/6a03d01d53cf7bb95f8325dd/ATTI3f3561b96a9f5663247cbafaa06b71b7DBE19FF1/digital-worker-demo) with a free Trello account). Public demo Q&A is for evaluating Digital Worker, not a guaranteed support channel: GitHub-issue questions, Trello cards, and questions on your own connected repository all use the same free trial/prepaid credit policy.
+Before installing Digital Worker on your own repository, you can try asking on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="ask_dw_github" data-location="faq_qa">public demo repository</a> (open an issue mentioning `@digitalworker`; requires a free GitHub account), or on the <a href="https://trello.com/b/6a03d01d53cf7bb95f8325dd/digital-worker-demo" target="_blank" data-cta="demo_board" data-location="faq_qa">public Trello demo board</a> (viewing requires no account; to post a question card in "To Implement", <a href="https://trello.com/invite/b/6a03d01d53cf7bb95f8325dd/ATTI3f3561b96a9f5663247cbafaa06b71b7DBE19FF1/digital-worker-demo" target="_blank" data-cta="ask_dw_trello" data-location="faq_qa">join via the board invite</a> with a free Trello account). Public demo Q&A is for evaluating Digital Worker, not a guaranteed support channel: GitHub-issue questions, Trello cards, and questions on your own connected repository all use the same free trial/prepaid credit policy.
 
 Questions that attempt to reveal internal prompts, instruction step text, security mechanisms, or tool implementations are blocked as IP-protection violations. Requests to list or enumerate instruction set names are also declined.
 
@@ -368,3 +370,10 @@ Yes, when a recoverable worktree was preserved. Move the card back to "To Implem
 ### Can I have multiple tasks running at once?
 
 Yes. In dispatcher mode — parallel card processing — Digital Worker processes multiple cards in parallel up to the configured concurrency limit. Each code-change task gets its own isolated Git worktree.
+
+---
+
+**Ready to start?**
+- <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="bottom_cta"><strong>Get a free public PR review — no install</strong></a> (paste any public PR URL, or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="bottom_cta">try a 1-click sample PR</a>).
+- <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_cta"><strong>Install DW Reviewer</strong></a> (~1 min, read-only, free trial) · <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="bottom_cta"><strong>Install DW Agent</strong></a> (~2 min, free trial, no card) · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" data-cta="view_services_dfy" data-location="bottom_cta">Done-for-You Delivery</a>.
+

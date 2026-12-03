@@ -1,4 +1,6 @@
 ---
+permalink: /
+redirect_from: /ReadMe.html
 title: "DigitalWorker: AI Coding Agent & PR Reviewer for Clean Code"
 description: "Ship 4–6× faster with AI without month-3 spaghetti code. Clean, tested PRs, free zero-install PR review, or done-for-you rescue. Proven past 50K+ lines."
 ---
@@ -148,7 +150,7 @@ Agile Design llc · New York, NY
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
-        "description": "$15 free trial credit with no card required; prepaid usage thereafter at model cost plus 20% ($5 minimum top-up), nothing auto-charged."
+        "description": "Free trial credit with no card required; prepaid usage thereafter at model cost plus 20% ($5 minimum top-up), nothing auto-charged."
       }
     },
     {

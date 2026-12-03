@@ -695,10 +695,10 @@ Follow us: <a href="https://www.linkedin.com/company/2330043" target="_blank" da
         },
         {
           "@type": "Question",
-          "name": "What does it cost after the free trial or the $15 credit?",
+          "name": "What does it cost after the free trial?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usage beyond the $15 free trial credit is prepaid at model cost plus 20% ($5 minimum top-up), with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing under your GitHub customer account (Trello uses a separate pool). Work pauses at zero and nothing is ever charged automatically."
+            "text": "Usage beyond the free trial credit is prepaid at model cost plus 20% ($5 minimum top-up), with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing under your GitHub customer account (Trello uses a separate pool). Work pauses at zero and nothing is ever charged automatically."
           }
         }
       ]

@@ -1,0 +1,465 @@
+<!-- Progressive-enhancement user-controlled lightbox & story carousel for table[data-dw-gallery] -->
+<style>
+  table[data-dw-gallery] th {
+    position: relative;
+  }
+  .dw-gallery-header-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .dw-gallery-open-btn {
+    appearance: none;
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    color: #0969da;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+    padding: 3px 10px;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+  .dw-gallery-open-btn:hover {
+    background: #f3f4f6;
+    border-color: #0969da;
+  }
+  table[data-dw-gallery] td a img {
+    cursor: zoom-in;
+    border-radius: 4px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  table[data-dw-gallery] td a:hover img {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(31, 35, 40, 0.15);
+  }
+  .dw-carousel-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(15, 23, 42, 0.84);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .dw-carousel-backdrop.is-open {
+    display: flex;
+  }
+  .dw-carousel-dialog {
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 10px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    max-width: 1120px;
+    width: 100%;
+    max-height: 94vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    color: #1f2328;
+  }
+  .dw-carousel-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 16px;
+    background: #f6f8fa;
+    border-bottom: 1px solid #d0d7de;
+  }
+  .dw-carousel-title-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .dw-carousel-title {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .dw-carousel-counter {
+    background: #ddf4ff;
+    color: #0969da;
+    border: 1px solid rgba(9, 105, 218, 0.25);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 9px;
+    white-space: nowrap;
+  }
+  .dw-carousel-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+  .dw-carousel-raw-link {
+    font-size: 12px;
+    font-weight: 600;
+    color: #0969da;
+    text-decoration: none;
+  }
+  .dw-carousel-raw-link:hover {
+    text-decoration: underline;
+  }
+  .dw-carousel-close {
+    appearance: none;
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    color: #1f2328;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    padding: 6px 10px;
+  }
+  .dw-carousel-close:hover {
+    background: #eaeef2;
+  }
+  .dw-carousel-stage {
+    position: relative;
+    background: #f6f8fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    max-height: 58vh;
+    padding: 12px 54px;
+    overflow: hidden;
+  }
+  .dw-carousel-stage img {
+    max-width: 100%;
+    max-height: 54vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 6px;
+    border: 1px solid #d0d7de;
+    background: #ffffff;
+  }
+  .dw-carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    appearance: none;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #d0d7de;
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(31, 35, 40, 0.14);
+    color: #1f2328;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .dw-carousel-nav:hover {
+    background: #ffffff;
+    border-color: #0969da;
+    color: #0969da;
+  }
+  .dw-carousel-nav.is-prev { left: 10px; }
+  .dw-carousel-nav.is-next { right: 10px; }
+  .dw-carousel-caption {
+    padding: 12px 18px;
+    border-top: 1px solid #d0d7de;
+    font-size: 14px;
+    line-height: 1.45;
+    background: #ffffff;
+  }
+  .dw-carousel-caption sub {
+    font-size: 13px;
+    color: #57606a;
+    vertical-align: baseline;
+  }
+  .dw-carousel-thumbs {
+    display: flex;
+    gap: 8px;
+    padding: 10px 16px;
+    background: #f6f8fa;
+    border-top: 1px solid #d0d7de;
+    overflow-x: auto;
+  }
+  .dw-carousel-thumb-btn {
+    appearance: none;
+    background: #ffffff;
+    border: 2px solid #d0d7de;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 3px;
+    flex: 0 0 auto;
+    width: 92px;
+    text-align: left;
+    transition: border-color 0.15s ease;
+  }
+  .dw-carousel-thumb-btn.is-active {
+    border-color: #0969da;
+    box-shadow: 0 0 0 2px rgba(9, 105, 218, 0.18);
+  }
+  .dw-carousel-thumb-btn img {
+    display: block;
+    width: 100%;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 3px;
+  }
+  .dw-carousel-thumb-label {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    color: #57606a;
+    margin-top: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  @media (max-width: 640px) {
+    .dw-carousel-stage { padding: 8px 42px; }
+    .dw-carousel-nav { width: 30px; height: 30px; font-size: 14px; }
+  }
+</style>
+
+<div id="dw-gallery-modal" class="dw-carousel-backdrop" role="dialog" aria-modal="true" aria-labelledby="dw-carousel-title" hidden>
+  <div class="dw-carousel-dialog">
+    <div class="dw-carousel-topbar">
+      <div class="dw-carousel-title-group">
+        <span id="dw-carousel-title" class="dw-carousel-title"></span>
+        <span id="dw-carousel-counter" class="dw-carousel-counter"></span>
+      </div>
+      <div class="dw-carousel-actions">
+        <a id="dw-carousel-raw-link" class="dw-carousel-raw-link" href="#" target="_blank" rel="noopener">Open full image &nearr;</a>
+        <button id="dw-carousel-close" type="button" class="dw-carousel-close" aria-label="Close gallery">&times; Close</button>
+      </div>
+    </div>
+    <div class="dw-carousel-stage">
+      <button id="dw-carousel-prev" type="button" class="dw-carousel-nav is-prev" aria-label="Previous slide">&larr;</button>
+      <img id="dw-carousel-img" src="" alt="">
+      <button id="dw-carousel-next" type="button" class="dw-carousel-nav is-next" aria-label="Next slide">&rarr;</button>
+    </div>
+    <div id="dw-carousel-caption" class="dw-carousel-caption"></div>
+    <div id="dw-carousel-thumbs" class="dw-carousel-thumbs" role="tablist" aria-label="Gallery slides"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  if (window.__dwGalleryCarouselLoaded) return;
+  window.__dwGalleryCarouselLoaded = true;
+
+  var modal = document.getElementById('dw-gallery-modal');
+  if (!modal) return;
+
+  var titleEl = document.getElementById('dw-carousel-title');
+  var counterEl = document.getElementById('dw-carousel-counter');
+  var rawLinkEl = document.getElementById('dw-carousel-raw-link');
+  var imgEl = document.getElementById('dw-carousel-img');
+  var captionEl = document.getElementById('dw-carousel-caption');
+  var thumbsEl = document.getElementById('dw-carousel-thumbs');
+  var closeBtn = document.getElementById('dw-carousel-close');
+  var prevBtn = document.getElementById('dw-carousel-prev');
+  var nextBtn = document.getElementById('dw-carousel-next');
+
+  var activeSlides = [];
+  var activeGalleryName = '';
+  var activeIndex = 0;
+  var lastFocusedEl = null;
+
+  function trackCarousel(eventName, props) {
+    if (window.__dwNoTrack) return;
+    if (window.posthog && typeof window.posthog.capture === 'function') {
+      window.posthog.capture(eventName, props);
+    }
+  }
+
+  function extractSlides(table) {
+    var slides = [];
+    var rows = Array.prototype.slice.call(table.querySelectorAll('tr'));
+    for (var r = 0; r < rows.length; r++) {
+      var imgCells = rows[r].querySelectorAll('td');
+      if (!imgCells.length || !rows[r].querySelector('img')) continue;
+      var captionRow = (r + 1 < rows.length && !rows[r + 1].querySelector('img')) ? rows[r + 1] : null;
+      var capCells = captionRow ? captionRow.querySelectorAll('td') : [];
+      for (var c = 0; c < imgCells.length; c++) {
+        var anchor = imgCells[c].querySelector('a');
+        var img = imgCells[c].querySelector('img');
+        if (!img) continue;
+        var capHtml = capCells[c] ? capCells[c].innerHTML : (img.alt || '');
+        var shortLabel = capCells[c] && capCells[c].querySelector('strong')
+          ? capCells[c].querySelector('strong').textContent
+          : ('Step ' + (slides.length + 1));
+        slides.push({
+          anchor: anchor,
+          src: img.getAttribute('src') || '',
+          href: (anchor && anchor.getAttribute('href')) || img.getAttribute('src') || '',
+          alt: img.getAttribute('alt') || shortLabel,
+          captionHtml: capHtml,
+          shortLabel: shortLabel
+        });
+      }
+      if (captionRow) r++;
+    }
+    return slides;
+  }
+
+  function renderSlide() {
+    var slide = activeSlides[activeIndex];
+    if (!slide) return;
+    titleEl.textContent = activeGalleryName || 'DigitalWorker Gallery';
+    counterEl.textContent = 'Step ' + (activeIndex + 1) + ' of ' + activeSlides.length;
+    imgEl.src = slide.src;
+    imgEl.alt = slide.alt;
+    rawLinkEl.href = slide.href;
+    captionEl.innerHTML = slide.captionHtml;
+
+    var buttons = thumbsEl.querySelectorAll('.dw-carousel-thumb-btn');
+    for (var i = 0; i < buttons.length; i++) {
+      var isCur = i === activeIndex;
+      buttons[i].classList.toggle('is-active', isCur);
+      buttons[i].setAttribute('aria-selected', isCur ? 'true' : 'false');
+    }
+  }
+
+  function openCarousel(galleryName, slides, index, trigger) {
+    if (!slides || !slides.length) return;
+    lastFocusedEl = document.activeElement;
+    activeGalleryName = galleryName;
+    activeSlides = slides;
+    activeIndex = Math.max(0, Math.min(index || 0, slides.length - 1));
+
+    thumbsEl.innerHTML = '';
+    slides.forEach(function (slide, idx) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'dw-carousel-thumb-btn';
+      btn.setAttribute('role', 'tab');
+      btn.setAttribute('aria-label', slide.shortLabel);
+      var tImg = document.createElement('img');
+      tImg.src = slide.src;
+      tImg.alt = '';
+      var tLbl = document.createElement('span');
+      tLbl.className = 'dw-carousel-thumb-label';
+      tLbl.textContent = slide.shortLabel;
+      btn.appendChild(tImg);
+      btn.appendChild(tLbl);
+      btn.addEventListener('click', function () {
+        var prev = activeIndex + 1;
+        activeIndex = idx;
+        renderSlide();
+        trackCarousel('gallery_carousel_step', {
+          gallery_name: activeGalleryName,
+          from_step: prev,
+          to_step: activeIndex + 1,
+          direction: 'thumb'
+        });
+      });
+      thumbsEl.appendChild(btn);
+    });
+
+    renderSlide();
+    modal.hidden = false;
+    modal.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+
+    trackCarousel('gallery_carousel_opened', {
+      gallery_name: activeGalleryName,
+      slide_index: activeIndex + 1,
+      total_slides: activeSlides.length,
+      trigger: trigger || 'thumbnail'
+    });
+  }
+
+  function closeCarousel() {
+    if (!modal.classList.contains('is-open')) return;
+    modal.classList.remove('is-open');
+    modal.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+      lastFocusedEl.focus();
+    }
+  }
+
+  function stepCarousel(delta) {
+    if (!activeSlides.length) return;
+    var prev = activeIndex + 1;
+    activeIndex = (activeIndex + delta + activeSlides.length) % activeSlides.length;
+    renderSlide();
+    trackCarousel('gallery_carousel_step', {
+      gallery_name: activeGalleryName,
+      from_step: prev,
+      to_step: activeIndex + 1,
+      direction: delta > 0 ? 'next' : 'prev'
+    });
+  }
+
+  closeBtn.addEventListener('click', closeCarousel);
+  prevBtn.addEventListener('click', function () { stepCarousel(-1); });
+  nextBtn.addEventListener('click', function () { stepCarousel(1); });
+  modal.addEventListener('click', function (e) {
+    if (e.target === modal) closeCarousel();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!modal.classList.contains('is-open')) return;
+    if (e.key === 'Escape') { closeCarousel(); }
+    else if (e.key === 'ArrowRight') { stepCarousel(1); }
+    else if (e.key === 'ArrowLeft') { stepCarousel(-1); }
+  });
+
+  function initGalleries() {
+    var tables = document.querySelectorAll('table[data-dw-gallery]');
+    tables.forEach(function (table) {
+      if (table.dataset.dwGalleryInit) return;
+      table.dataset.dwGalleryInit = '1';
+      var galleryName = table.getAttribute('data-dw-gallery') || 'Gallery';
+      var slides = extractSlides(table);
+      if (!slides.length) return;
+
+      var th = table.querySelector('th');
+      if (th) {
+        var wrap = document.createElement('div');
+        wrap.className = 'dw-gallery-header-wrap';
+        var titleSpan = document.createElement('span');
+        titleSpan.innerHTML = th.innerHTML;
+        var openBtn = document.createElement('button');
+        openBtn.type = 'button';
+        openBtn.className = 'dw-gallery-open-btn';
+        openBtn.textContent = 'Step-by-step walkthrough (' + slides.length + ')';
+        openBtn.addEventListener('click', function () {
+          openCarousel(galleryName, slides, 0, 'header_button');
+        });
+        wrap.appendChild(titleSpan);
+        wrap.appendChild(openBtn);
+        th.innerHTML = '';
+        th.appendChild(wrap);
+      }
+
+      slides.forEach(function (slide, idx) {
+        if (!slide.anchor) return;
+        slide.anchor.addEventListener('click', function (e) {
+          if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          openCarousel(galleryName, slides, idx, 'thumbnail');
+        });
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initGalleries);
+  } else {
+    initGalleries();
+  }
+})();
+</script>

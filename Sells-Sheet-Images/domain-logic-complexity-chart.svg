@@ -21,8 +21,8 @@
   <text x="530" y="32" font-size="15" fill="#1565c0" font-weight="600" text-anchor="middle">Table Module</text>
   <text x="530" y="49" font-size="12" fill="#1565c0" font-style="italic" text-anchor="middle">(data &amp; logic split / "anemic" services)</text>
 
-  <text x="648" y="152" font-size="15" fill="#2e7d32" font-weight="600" text-anchor="end">Domain Model (DigitalWorker)</text>
-  <text x="648" y="170" font-size="12" fill="#2e7d32" font-style="italic" text-anchor="end">(data + rules kept together)</text>
+  <text x="648" y="214" font-size="15" fill="#2e7d32" font-weight="600" text-anchor="end">Domain Model (DigitalWorker)</text>
+  <text x="648" y="232" font-size="12" fill="#2e7d32" font-style="italic" text-anchor="end">(data + rules kept together)</text>
 
   <!-- Axis labels -->
   <text x="360" y="432" font-size="16" fill="#333" font-weight="600" text-anchor="middle">Complexity of Domain Logic</text>

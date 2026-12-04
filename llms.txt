@@ -252,7 +252,7 @@ Most AI developer tools either generate code fast without architectural discipli
 | **Rich Domain Model & Clean Architecture output** | No — defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (does not generate or enforce domain models) | **Yes — encapsulates data + behavior; reuses existing classes** |
 | **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No (reviews after tests are written) | No — checks syntax/style hooks only; cannot enforce TDD | **Yes — Instruction Engine + compiler/test/coverage gates** |
 | **Deep architectural review & refactoring pass** | Minimal; repeats duplication across tasks | Downstream diff comments; queue volume still grows | Surface residue, file size, secrets only | **Yes — ~100-item checklist review + autonomous refactoring (Agent) or read-only PR audit (Reviewer)** |
-| **Public PR evaluation before repository installation or authorization** | No — requires local IDE/CLI setup, repo indexing, or repo install | No — repo install required | No AI PR review (CLI install or public scan only) | **Yes — free zero-install public PR mirror** |
+| **Public PR evaluation before repository installation or authorization** | No — requires local IDE/CLI setup, repo indexing, local or GitHub repo install | No — repo install required | No AI PR review (CLI install or public scan only) | **Yes — free zero-install public PR mirror** |
 | **Optional Done-for-You delivery on same pipeline** | No | No | No | **Yes — bounded diagnostic + incremental tested PR slices** |
 
 <a id="imagine"></a>

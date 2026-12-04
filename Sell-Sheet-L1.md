@@ -42,7 +42,7 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
   </tr>
 </table>
 
-<p class="f5"><strong>Jump to section:</strong> <a href="#problem-youre-doing-ai-coding-slow">The Problem</a> · <a href="#the-solution-what-we-claim-as-possible">The Solution</a> · <a href="#imagine">Imagine</a> · <a href="#how-digitalworker-compares">Comparison</a> · <a href="#2-verify-our-claims--no-account-or-setup-needed">Verify Claims</a> · <a href="#two-products-one-engineering-standard">Reviewer vs Agent</a> · <a href="#why-its-different">How It Works</a> · <a href="#our-production-experience">Production Proof</a> · <a href="#self-filter-do-not-use-digitalworker-if">Self-filter</a> · <a href="#getting-started--four-ways-in">Getting Started</a> · <a href="#done-for-you-delivery">Done-for-You</a> · <a href="#payment-options">Payment</a> · <a href="#quick-answers">Quick Answers</a></p>
+<p class="f5"><strong>Jump to section:</strong> <a href="#problem-youre-doing-ai-coding-slow">The Problem</a> · <a href="#the-solution-what-we-claim-as-possible">The Solution</a> · <a href="#how-digitalworker-compares">Comparison</a> · <a href="#imagine">Imagine</a> · <a href="#2-verify-our-claims--no-account-or-setup-needed">Verify Claims</a> · <a href="#two-products-one-engineering-standard">Reviewer vs Agent</a> · <a href="#why-its-different">How It Works</a> · <a href="#our-production-experience">Production Proof</a> · <a href="#self-filter-do-not-use-digitalworker-if">Self-filter</a> · <a href="#getting-started--four-ways-in">Getting Started</a> · <a href="#done-for-you-delivery">Done-for-You</a> · <a href="#payment-options">Payment</a> · <a href="#quick-answers">Quick Answers</a></p>
 
 ## Problem: You're Doing AI Coding Slow!
 ***Why raw AI agents hit a wall — and the evidence behind DigitalWorker:***
@@ -95,6 +95,20 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
 - **That is how impaired AI judgment still solves complex problems:** DigitalWorker forces AI to surface its product and class-design decisions upfront in a <abbr title="practice-run">dry-run</abbr> before writing a line of code — **so you override bad or lackluster decisions in minutes, and the Instruction Engine enforces implementation, test-first TDD, and ~100-item review and refactoring through to the pull request.**
 - **Fixing the design — not waiting for smarter models — is the low-hanging fruit the industry is ignoring.** Instead of fighting diminishing returns to patch tangled code, **DigitalWorker enforces clean, well-organized building blocks upfront and during review so reliability becomes a natural side effect of simple design rather than an endless cleanup battle.**
 
+<a id="how-digitalworker-compares"></a>
+## How DigitalWorker Compares to Other AI Coding & Review Tools
+
+Most AI developer tools either generate code fast without architectural discipline, or lint/review code only *after* messy PRs flood your queue. DigitalWorker enforces engineering structure **both upfront** (before code is written) **and during deep architectural review and refactoring**:
+
+| Capability | Raw AI Coding Agents<br>*(Copilot, Cursor, Claude Code, Devin)* | Downstream AI PR Reviewers<br>*(CodeRabbit, Qodo, etc.)* | Static Hook & Slop Linters<br>*(aislop, Codictator, static CI)* | **DigitalWorker**<br>*(Agent + Reviewer + Optional DFY)* |
+|---|---|---|---|---|
+| **Architecture and class design gate before code generation** | Manual, chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — architecture & class design reviewed by AI and surfaced to you in a dry run before code** |
+| **Rich Domain Model & Clean Architecture output** | No — defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (does not generate or enforce domain models) | **Yes — encapsulates data + behavior; reuses existing classes** |
+| **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No (reviews after tests are written) | No — checks syntax/style hooks only; cannot enforce TDD | **Yes — Instruction Engine + compiler/test/coverage gates** |
+| **Deep architectural review & refactoring pass** | Minimal; repeats duplication across tasks | Downstream diff comments; queue volume still grows | Surface residue, file size, secrets only | **Yes — ~100-item checklist review + autonomous refactoring (Agent) or read-only PR audit (Reviewer)** |
+| **Public PR evaluation before repository installation or authorization** | No — requires local IDE/CLI setup, repo indexing, or repo install | No — repo install required | No AI PR review (CLI install or public scan only) | **Yes — free zero-install public PR mirror** |
+| **Optional Done-for-You delivery on same pipeline** | No | No | No | **Yes — bounded diagnostic + incremental tested PR slices** |
+
 <a id="imagine"></a>
 ## Imagine…
 
@@ -115,20 +129,6 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
 - **You create a ticket even for a complex feature — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, and reviewed</abbr>**, close enough to done that you ship to production in a day or two.
 
 **It's not imagination anymore — it's reality.** DigitalWorker itself was built this way — [see the receipts](#2-verify-our-claims--no-account-or-setup-needed).
-
-<a id="how-digitalworker-compares"></a>
-## How DigitalWorker Compares to Other AI Coding & Review Tools
-
-Most AI developer tools either generate code fast without architectural discipline, or lint/review code only *after* messy PRs flood your queue. DigitalWorker enforces engineering structure **both upfront** (before code is written) **and during deep architectural review and refactoring**:
-
-| Capability | Raw AI Coding Agents<br>*(Copilot, Cursor, Claude Code, Devin)* | Downstream AI PR Reviewers<br>*(CodeRabbit, Qodo, etc.)* | Static Hook & Slop Linters<br>*(aislop, Codictator, static CI)* | **DigitalWorker**<br>*(Agent + Reviewer + Optional DFY)* |
-|---|---|---|---|---|
-| **Architecture and class design gate before code generation** | Manual, chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — architecture & class design reviewed by AI and surfaced to you in a dry run before code** |
-| **Rich Domain Model & Clean Architecture output** | No - defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (does not generate or enforce domain models) | **Yes — encapsulates data + behavior; reuses existing classes** |
-| **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No (reviews after tests are written) | No — checks syntax/style hooks only; cannot enforce TDD | **Yes — Instruction Engine + compiler/test/coverage gates** |
-| **Deep architectural review & refactoring pass** | Minimal; repeats duplication across tasks | Downstream diff comments; queue volume still grows | Surface residue, file size, secrets only | **Yes — ~100-item checklist review + autonomous refactoring (Agent) or read-only PR audit (Reviewer)** |
-| **Public PR evaluation before repository installation or authorization** | No — requires local IDE/CLI setup, repo indexing, or repo install | No — repo install required | No AI PR review (CLI install or public scan only) | **Yes — free zero-install public PR mirror** |
-| **Optional Done-for-You delivery on same pipeline** | No | No | No | **Yes — bounded diagnostic + incremental tested PR slices** |
 
 ## You make the decisions that matter. Build software you're proud to put your name on.
 
@@ -678,7 +678,7 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
 [^agent]: **These benefits describe the full DigitalWorker Agent. The Reviewer reviews existing pull requests; it does not implement changes.**
 
 
-**<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Imagine](#imagine) · [Comparison](#how-digitalworker-compares) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
+**<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Comparison](#how-digitalworker-compares) · [Imagine](#imagine) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
 
 ---
 

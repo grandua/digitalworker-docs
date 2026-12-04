@@ -269,7 +269,7 @@ Most AI developer tools either generate code fast without architectural discipli
 
 | Capability | Raw AI Coding Agents<br>*(Copilot, Cursor, Claude Code, Devin)* | Downstream AI PR Reviewers<br>*(CodeRabbit, Qodo, etc.)* | Static Hook & Slop Linters<br>*(aislop, Codictator, static CI)* | **DigitalWorker**<br>*(Agent + Reviewer + Optional DFY)* |
 |---|---|---|---|---|
-| **Upfront plan & class-design review before coding** | Advisory or chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — dry-run plan & class design surfaced before code** |
+| **Architecture and class design gate before code generation** | Manual, chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — architecture & class design reviewed by AI and surfaced to you in a dry run before code** |
 | **Rich Domain Model & Clean Architecture output** | Defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (no LLM / semantic domain reasoning) | **Yes — encapsulates data + behavior; reuses existing classes** |
 | **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No | Partial (syntax/hook checks only) | **Yes — Instruction Engine + compiler/test/coverage gates** |
 | **Deep architectural review & refactoring pass** | Minimal; repeats duplication across tasks | Downstream diff comments; queue volume still grows | Surface residue, file size, secrets only | **Yes — ~100-item checklist review + autonomous refactoring (Agent) or read-only PR audit (Reviewer)** |

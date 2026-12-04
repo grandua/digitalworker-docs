@@ -33,13 +33,17 @@ Three ways to use DigitalWorker:
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Cursor, Claude Code), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
 
 <!--Gallery:-->
-<table>
-  <tr><th>Gallery — click to enlarge</th></tr>
+<table data-dw-gallery="L0 Overview">
+  <tr><th colspan="3">Gallery — click any image to enlarge or step through</th></tr>
   <tr>
-    <td><a href="./Sells-Sheet-Images/Sells-Sheet-top-image-Trello-with-popups.png" aria-label="Enlarge: Typical run"><img src="./Sells-Sheet-Images/Sells-Sheet-top-image-Trello-with-popups.png" width="100%" alt="Trello board view of a typical DigitalWorker run"></a></td>
+    <td width="33%"><a href="./Sells-Sheet-Images/encapsulate-hero-pipeline.jpg" target="_blank" aria-label="Enlarge: Illustrative DigitalWorker Agent run from Issue 27 to PR 29"><img src="./Sells-Sheet-Images/encapsulate-hero-pipeline.jpg" width="100%" alt="3-step DigitalWorker pipeline schematic from GitHub Issue 27 through Agent HIGH architecture review to merged PR 29 with 127 passing tests"></a></td>
+    <td width="33%"><a href="./Sells-Sheet-Images/DigitalWorker-Agent/Code-Before-After/encapsulate-codeunit-feature-envy-before-after.png" target="_blank" aria-label="Enlarge: Before and After Feature Envy HIGH encapsulated into Rich Domain Model"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/Code-Before-After/encapsulate-codeunit-feature-envy-before-after.png" width="100%" alt="Before and After comparison of Data/CodeUnit.cs showing Feature Envy HIGH TODO refactored into Domain/Receiver.EnviedFrom"></a></td>
+    <td width="34%"><a href="./Sells-Sheet-Images/DigitalWorker-Reviewer/GitHub-PR-Review/pr16-inline-critical-comment.png" target="_blank" aria-label="Enlarge: Read-only Reviewer catching a CRITICAL architecture violation inline"><img src="./Sells-Sheet-Images/DigitalWorker-Reviewer/GitHub-PR-Review/pr16-inline-critical-comment.png" width="100%" alt="DigitalWorker Reviewer flagging a CRITICAL controller-owned database and domain logic violation inline on a mirrored OrchardCore PR"></a></td>
   </tr>
   <tr>
-    <td><strong>Typical run</strong><br><sub>Illustrative typical run — actual results vary by task</sub><br><sub>GitHub Issues works the same way</sub></td>
+    <td><strong>1. Agent: Task &rarr; Clean PR</strong><br><sub>Illustrative typical run — actual results vary by task</sub><br><sub>Plain GitHub Issue (or optional Trello card) &rarr; design check &rarr; <code>HIGH</code> architecture refactor &rarr; tested PR</sub></td>
+    <td><strong>2. Agent: Before &amp; After Architecture</strong><br><sub><code>Feature Envy -- HIGH</code> in <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Encapsulate/Data/CodeUnit.cs" target="_blank"><code>CodeUnit.cs</code></a> moved into <code>Receiver.EnviedFrom</code> (<a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank">PR #29</a>)</sub></td>
+    <td><strong>3. Reviewer: Read-Only <code>CRITICAL</code> Catch</strong><br><sub>Flags controller-owned DB &amp; domain rules inline on <a href="https://github.com/grandua/dw-public-reviews/pull/16#discussion_r4528822383" target="_blank">OrchardCore PR #16 mirror</a> — zero write access</sub></td>
   </tr>
 </table>
 

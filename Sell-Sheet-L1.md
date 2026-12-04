@@ -124,10 +124,10 @@ Most AI developer tools either generate code fast without architectural discipli
 | Capability | Raw AI Coding Agents<br>*(Copilot, Cursor, Claude Code, Devin)* | Downstream AI PR Reviewers<br>*(CodeRabbit, Qodo, etc.)* | Static Hook & Slop Linters<br>*(aislop, Codictator, static CI)* | **DigitalWorker**<br>*(Agent + Reviewer + Optional DFY)* |
 |---|---|---|---|---|
 | **Architecture and class design gate before code generation** | Manual, chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — architecture & class design reviewed by AI and surfaced to you in a dry run before code** |
-| **Rich Domain Model & Clean Architecture output** | Defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (no LLM / semantic domain reasoning) | **Yes — encapsulates data + behavior; reuses existing classes** |
-| **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No | Partial (syntax/hook checks only) | **Yes — Instruction Engine + compiler/test/coverage gates** |
+| **Rich Domain Model & Clean Architecture output** | No - defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (does not generate or enforce domain models) | **Yes — encapsulates data + behavior; reuses existing classes** |
+| **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No (reviews after tests are written) | No — checks syntax/style hooks only; cannot enforce TDD | **Yes — Instruction Engine + compiler/test/coverage gates** |
 | **Deep architectural review & refactoring pass** | Minimal; repeats duplication across tasks | Downstream diff comments; queue volume still grows | Surface residue, file size, secrets only | **Yes — ~100-item checklist review + autonomous refactoring (Agent) or read-only PR audit (Reviewer)** |
-| **Zero-install public PR test & no-card trial** | Local IDE/CLI setup or repo indexing required | Repo install required | CLI install or public scan | **Yes — free zero-install PR mirror + no-card free trial** |
+| **Public PR evaluation before repository installation or authorization** | No — requires local IDE/CLI setup, repo indexing, or repo install | No — repo install required | No AI PR review (CLI install or public scan only) | **Yes — free zero-install public PR mirror** |
 | **Optional Done-for-You delivery on same pipeline** | No | No | No | **Yes — bounded diagnostic + incremental tested PR slices** |
 
 ## You make the decisions that matter. Build software you're proud to put your name on.

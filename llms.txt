@@ -154,8 +154,9 @@ Agile Design llc · New York, NY
 # DigitalWorker: Clean-Architecture AI Software Engineering — Full Technical Case
 <sub>← <a href="https://agiledigitalworker.com/" data-cta="back_to_overview" data-location="header">Back to executive overview</a></sub>
 
-**DigitalWorker** is an AI coding agent, architectural PR reviewer, and optional done-for-you delivery — GitHub issues in, tested Clean-Architecture pull requests out. It catches and prevents AI slop **both upfront** (during planning and class design before code is written) **and during its ~100-item architecture review and refactoring pass** before merge.
+**DigitalWorker** is an **AI software factory** (coding agent), AI code review engine (**architectural reviewer**), and optional done-for-you delivery — plain tasks in, **clean, tested, scalable software out**. It **catches and prevents AI slop both upfront** (during planning and design) **and during review and refactoring** before anything merges.
 
+<!--Fast read legend:-->
 <p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> people using vibe coding or AI coding agents such as Copilot, Claude Code, or Cursor — tired of babysitting them and cleaning up their slop: developers, founders, product leaders. <strong>Or skip reading — <a href="#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">ask DigitalWorker directly for free</a></strong></small></p>
 
 <!--CTA bar:-->

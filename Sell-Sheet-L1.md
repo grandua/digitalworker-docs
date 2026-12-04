@@ -42,7 +42,7 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
   </tr>
 </table>
 
-<p class="f5"><strong>Jump to section:</strong> <a href="#problem-youre-doing-ai-coding-slow">The Problem</a> · <a href="#the-solution-what-we-claim-as-possible">The Solution</a> · <a href="#how-digitalworker-compares">Comparison</a> · <a href="#2-verify-our-claims--no-account-or-setup-needed">Verify Claims</a> · <a href="#two-products-one-engineering-standard">Reviewer vs Agent</a> · <a href="#why-its-different">How It Works</a> · <a href="#our-production-experience">Production Proof</a> · <a href="#self-filter-do-not-use-digitalworker-if">Self-filter</a> · <a href="#getting-started--four-ways-in">Getting Started</a> · <a href="#done-for-you-delivery">Done-for-You</a> · <a href="#payment-options">Payment</a> · <a href="#quick-answers">Quick Answers</a></p>
+<p class="f5"><strong>Jump to section:</strong> <a href="#problem-youre-doing-ai-coding-slow">The Problem</a> · <a href="#the-solution-what-we-claim-as-possible">The Solution</a> · <a href="#imagine">Imagine</a> · <a href="#how-digitalworker-compares">Comparison</a> · <a href="#2-verify-our-claims--no-account-or-setup-needed">Verify Claims</a> · <a href="#two-products-one-engineering-standard">Reviewer vs Agent</a> · <a href="#why-its-different">How It Works</a> · <a href="#our-production-experience">Production Proof</a> · <a href="#self-filter-do-not-use-digitalworker-if">Self-filter</a> · <a href="#getting-started--four-ways-in">Getting Started</a> · <a href="#done-for-you-delivery">Done-for-You</a> · <a href="#payment-options">Payment</a> · <a href="#quick-answers">Quick Answers</a></p>
 
 ## Problem: You're Doing AI Coding Slow!
 ***Why raw AI agents hit a wall — and the evidence behind DigitalWorker:***
@@ -96,13 +96,25 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
 - **Fixing the design — not waiting for smarter models — is the low-hanging fruit the industry is ignoring.** Instead of fighting diminishing returns to patch tangled code, **DigitalWorker enforces clean, well-organized building blocks upfront and during review so reliability becomes a natural side effect of simple design rather than an endless cleanup battle.**
 
 <a id="imagine"></a>
-### What This Looks Like in Daily Engineering Practice
+## Imagine…
 
-- **Same pace at month 11 and 50K+ lines as in week 1** — **4–6× faster** than teams using raw AI coding agents (**53K lines and ~4,000 automated tests shipped in 5 months**; **~85 commits/month sustained for nearly a year** on a ~51K-line commercial app).
-- **Writing code by hand becomes purely optional (~1 hand-written line a month)** — telling AI what to change in clean, encapsulated classes is faster than locating and editing the files yourself.
-- **2+ years without opening a debugger once** — when a bug surfaces in a DigitalWorker-built or DigitalWorker-cleaned codebase, modular boundaries and high test coverage let DigitalWorker isolate and fix 100% of those defects.
-- **You can explain every line you ship** — the codebase carries a Rich Domain Model you can read, not a ball of mud you rent from the model.
-- **True <abbr title="a ticket in, tested reviewed production-ready code out">Software Factory</abbr> leverage** — submit a ticket even for a complex feature or legacy tangle (**200–500 lines modernized a day at AI execution cost**), review key decisions upfront, and get back a tested, reviewed, refactored PR ready for final behavior sign-off.
+**Copilot and Claude Code** look great on a 200-line task — **even when you ask them for clean code and tests, they ignore half your rules and print slop at scale.** Try shipping **50K+ lines and 3,000+ tests to prod** with them without drowning in rewrites. **Now imagine an agent you can actually trust while you sleep:**
+
+- **You get the ultimate competitive advantage: you're 4-6x more productive than developers using Copilot or Claude Code**, because AI does ~80% of your work: **53K lines shipped to production in 5 months; ~3K unit tests generated in under 3 months.**
+- **AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#3-keeping-week-1-velocity-and-fun-past-50k-loc" target="_blank">the same pace at month 11 and 50K+ lines as in week 1</a>.**
+- You tell AI *what* to do — *not how* — and it actually follows your engineering rules through to the end. **No hand-holding through every step.**
+- **You see where the AI is about to go wrong** before it writes a line — **and steer its design decisions upfront before confusion turns into wrong dependencies.**
+- **You never open a debugger (2+ years without attaching one once)** — the code is so modular and well-tested that AI isolates and fixes 100% of bugs for you.
+- **Writing code by hand becomes purely optional (~1 hand-written line a month)** — even if you love coding, telling AI what to change is faster than finding the file yourself.
+- **Code and architecture so clean that even AI can understand and change them without breaking things.**
+- **You can explain every line you ship** — the codebase carries a domain model you can read, not a ball of mud only the AI understands.
+- **You stop fearing the legacy codebase everyone's afraid to touch** — ticket by ticket, the worst tangle comes back as clean, tested architecture that's actually fun to work on, **without breaking what works — 200–500 lines modernized a day at AI execution cost.**
+- **Test coverage so high that even AI can't break what was working before.**
+- **You do the work of an architect and a product manager — never a babysitter.**
+- **No bloated AI slop — beautiful, well-architected code, minimal duplication, close to 100% test coverage.**
+- **You create a ticket even for a complex feature — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, and reviewed</abbr>**, close enough to done that you ship to production in a day or two.
+
+**It's not imagination anymore — it's reality.** DigitalWorker itself was built this way — [see the receipts](#2-verify-our-claims--no-account-or-setup-needed).
 
 <a id="how-digitalworker-compares"></a>
 ## How DigitalWorker Compares to Other AI Coding & Review Tools
@@ -666,7 +678,7 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
 [^agent]: **These benefits describe the full DigitalWorker Agent. The Reviewer reviews existing pull requests; it does not implement changes.**
 
 
-**<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Daily Practice](#imagine) · [Comparison](#how-digitalworker-compares) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
+**<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Imagine](#imagine) · [Comparison](#how-digitalworker-compares) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
 
 ---
 

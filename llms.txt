@@ -106,7 +106,12 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 
 **Size stops being the question.** DigitalWorker builds software the way the industry has scaled complexity for decades — cleanly encapsulated, object by object. **There is no "too big for AI" anymore** — at any size of business problem.
 
-Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a>
+**Why current tools still leave you with the cleanup:**
+- **Raw AI agents (Copilot, Cursor, Claude Code, Devin):** Built for fast first drafts — they don't enforce design before coding or keep structure clean as your app grows.
+- **AI PR reviewers (CodeRabbit, Qodo):** Only comment *after* messy code is written — they add review comments to your queue without fixing the underlying architecture.
+- **Static slop linters:** Catch syntax, file size, and surface rules — they can't design domain structure, write missing tests, or refactor tangled code.
+
+Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">See the side-by-side comparison vs. Cursor, Claude Code, CodeRabbit &amp; linters →</a>
 
 ## Imagine…
 

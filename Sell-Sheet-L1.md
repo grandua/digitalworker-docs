@@ -436,7 +436,7 @@ In our own production work, **we delivered a greenfield system with approximatel
 - You have never used GitHub — and you plan to keep it that way *(unless engaging our Done-for-You delivery)*
 - Your whole product fits in 2K lines of code — one afternoon of raw AI, and it is feature-complete forever
 - You want well past 2K lines, all of it as spaghetti: the only retirement plan that compounds with every merge
-- You're fine shipping AI mess and calling it progress — definitely skip DigitalWorker, and hope your competitors do too
+- You're fine shipping AI mess and calling it speed and progress — definitely skip DigitalWorker, and hope your competitors do too
 
 <details markdown="1"><summary>More reasons not to use it (babysitting AI, debugging, Anemic Domain Models…)</summary>
 

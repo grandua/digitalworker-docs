@@ -106,7 +106,12 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 
 **Size stops being the question.** DigitalWorker builds software the way the industry has scaled complexity for decades — cleanly encapsulated, object by object. **There is no "too big for AI" anymore** — at any size of business problem.
 
-Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a>
+**Why current tools still leave you with the cleanup:**
+- **Raw AI agents (Copilot, Cursor, Claude Code, Devin):** Built for fast first drafts — they don't enforce design before coding or keep structure clean as your app grows.
+- **AI PR reviewers (CodeRabbit, Qodo):** Only comment *after* messy code is written — they add review comments to your queue without fixing the underlying architecture.
+- **Static slop linters:** Catch syntax, file size, and surface rules — they can't design domain structure, write missing tests, or refactor tangled code.
+
+Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">See the side-by-side comparison vs. Cursor, Claude Code, CodeRabbit &amp; linters →</a>
 
 ## Imagine…
 
@@ -179,16 +184,16 @@ Agile Design llc · New York, NY
   <tr>
     <td width="33%"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/domain-logic-complexity-chart.svg" target="_blank" aria-label="Enlarge: Domain logic patterns — effort vs complexity"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/domain-logic-complexity-chart.svg" width="100%" alt="Effort to enhance vs complexity of domain logic: procedural styles spike exponentially while a domain model stays near-linear"></a></td>
     <td width="33%"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/encapsulate-hero-pipeline.jpg" target="_blank" aria-label="Enlarge: Illustrative DigitalWorker Agent run from Issue 27 to PR 29"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/encapsulate-hero-pipeline.jpg" width="100%" alt="3-step DigitalWorker pipeline schematic from GitHub Issue 27 through Agent HIGH architecture checks to merged PR 29 with 127 passing tests"></a></td>
-    <td width="34%"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/GitHub-Issues/issue-27-checkpoint-plan.png" target="_blank" aria-label="Enlarge: Human-approved upfront plan and class design before coding on Issue 27"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/GitHub-Issues/issue-27-checkpoint-plan.png" width="100%" alt="DigitalWorker Agent pausing at the human-approval checkpoint on GitHub Issue 27 with proposed classes before writing code"></a></td>
+    <td width="34%"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/GitHub-Issues/scicalc-upfront-plan-decisions-tradeoffs.png" target="_blank" aria-label="Enlarge: Real GitHub upfront plan showing Decisions, Trade-offs, Scope and Acceptance criteria for SciCalc"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/GitHub-Issues/scicalc-upfront-plan-decisions-tradeoffs.png" width="100%" alt="Real GitHub view of Digital-Worker-Demo Docs/_Current/prompt.md showing Decisions / trade-offs, rejected alternative, Scope, and Acceptance criteria for SciCalc before coding"></a></td>
   </tr>
   <tr>
     <td><strong>Why Structure Decides Scale</strong><br><sub>Scattered procedures spike in effort; keeping data &amp; rules together (Domain Model) stays flat</sub><br><sub>DigitalWorker Agent — the only AI agent we know of that builds a real Domain Model</sub><br><sub>Redrawn after M. Fowler, PoEAA</sub></td>
     <td><strong>Illustrative Agent Run: Task &rarr; Clean PR</strong><br><sub>Illustrative typical run — actual results vary by task</sub><br><sub>GitHub Issues primary intake; optional Trello board works the same way</sub></td>
-    <td><strong>Upfront Plan &amp; Class Design Before Code</strong><br><sub>Human-approval checkpoint on <a href="https://github.com/grandua/Digital-Worker-Demo/issues/27#issuecomment-6700629647" target="_blank">Issue #27</a> — zero application code written yet</sub></td>
+    <td><strong>Upfront Plan: Decisions &amp; Trade-Offs Before Code</strong><br><sub>Chosen approach vs. rejected alternative, scope &amp; acceptance criteria in <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Docs/_Current/prompt.md#decisions--trade-offs" target="_blank"><code>Docs/_Current/prompt.md</code></a> (SciCalc)</sub></td>
   </tr>
 </table>
 
-<p class="f5"><strong>Jump to section:</strong> <a href="#problem-youre-doing-ai-coding-slow">The Problem</a> · <a href="#the-solution-what-we-claim-as-possible">The Solution</a> · <a href="#how-digitalworker-compares">Comparison</a> · <a href="#2-verify-our-claims--no-account-or-setup-needed">Verify Claims</a> · <a href="#two-products-one-engineering-standard">Reviewer vs Agent</a> · <a href="#why-its-different">How It Works</a> · <a href="#our-production-experience">Production Proof</a> · <a href="#self-filter-do-not-use-digitalworker-if">Self-filter</a> · <a href="#getting-started--four-ways-in">Getting Started</a> · <a href="#done-for-you-delivery">Done-for-You</a> · <a href="#payment-options">Payment</a> · <a href="#quick-answers">Quick Answers</a></p>
+<p class="f5"><strong>Jump to section:</strong> <a href="#problem-youre-doing-ai-coding-slow">The Problem</a> · <a href="#the-solution-what-we-claim-as-possible">The Solution</a> · <a href="#how-digitalworker-compares">Comparison</a> · <a href="#imagine">Imagine</a> · <a href="#2-verify-our-claims--no-account-or-setup-needed">Verify Claims</a> · <a href="#two-products-one-engineering-standard">Reviewer vs Agent</a> · <a href="#why-its-different">How It Works</a> · <a href="#our-production-experience">Production Proof</a> · <a href="#self-filter-do-not-use-digitalworker-if">Self-filter</a> · <a href="#getting-started--four-ways-in">Getting Started</a> · <a href="#done-for-you-delivery">Done-for-You</a> · <a href="#payment-options">Payment</a> · <a href="#quick-answers">Quick Answers</a></p>
 
 ## Problem: You're Doing AI Coding Slow!
 ***Why raw AI agents hit a wall — and the evidence behind DigitalWorker:***
@@ -241,15 +246,6 @@ Agile Design llc · New York, NY
 - **That is how impaired AI judgment still solves complex problems:** DigitalWorker forces AI to surface its product and class-design decisions upfront in a <abbr title="practice-run">dry-run</abbr> before writing a line of code — **so you override bad or lackluster decisions in minutes, and the Instruction Engine enforces implementation, test-first TDD, and ~100-item review and refactoring through to the pull request.**
 - **Fixing the design — not waiting for smarter models — is the low-hanging fruit the industry is ignoring.** Instead of fighting diminishing returns to patch tangled code, **DigitalWorker enforces clean, well-organized building blocks upfront and during review so reliability becomes a natural side effect of simple design rather than an endless cleanup battle.**
 
-<a id="imagine"></a>
-### What This Looks Like in Daily Engineering Practice
-
-- **Same pace at month 11 and 50K+ lines as in week 1** — **4–6× faster** than teams using raw AI coding agents (**53K lines and ~4,000 automated tests shipped in 5 months**; **~85 commits/month sustained for nearly a year** on a ~51K-line commercial app).
-- **Writing code by hand becomes purely optional (~1 hand-written line a month)** — telling AI what to change in clean, encapsulated classes is faster than locating and editing the files yourself.
-- **2+ years without opening a debugger once** — when a bug surfaces in a DigitalWorker-built or DigitalWorker-cleaned codebase, modular boundaries and high test coverage let DigitalWorker isolate and fix 100% of those defects.
-- **You can explain every line you ship** — the codebase carries a Rich Domain Model you can read, not a ball of mud you rent from the model.
-- **True <abbr title="a ticket in, tested reviewed production-ready code out">Software Factory</abbr> leverage** — submit a ticket even for a complex feature or legacy tangle (**200–500 lines modernized a day at AI execution cost**), review key decisions upfront, and get back a tested, reviewed, refactored PR ready for final behavior sign-off.
-
 <a id="how-digitalworker-compares"></a>
 ## How DigitalWorker Compares to Other AI Coding & Review Tools
 
@@ -257,12 +253,33 @@ Most AI developer tools either generate code fast without architectural discipli
 
 | Capability | Raw AI Coding Agents<br>*(Copilot, Cursor, Claude Code, Devin)* | Downstream AI PR Reviewers<br>*(CodeRabbit, Qodo, etc.)* | Static Hook & Slop Linters<br>*(aislop, Codictator, static CI)* | **DigitalWorker**<br>*(Agent + Reviewer + Optional DFY)* |
 |---|---|---|---|---|
-| **Upfront plan & class-design review before coding** | Advisory or chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — dry-run plan & class design surfaced before code** |
-| **Rich Domain Model & Clean Architecture output** | Defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (no LLM / semantic domain reasoning) | **Yes — encapsulates data + behavior; reuses existing classes** |
-| **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No | Partial (syntax/hook checks only) | **Yes — Instruction Engine + compiler/test/coverage gates** |
+| **Architecture and class design gate before code generation** | Manual, chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — architecture & class design reviewed by AI and surfaced to you in a dry run before code** |
+| **Rich Domain Model & Clean Architecture output** | No — defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (does not generate or enforce domain models) | **Yes — encapsulates data + behavior; reuses existing classes** |
+| **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No (reviews after tests are written) | No — checks syntax/style hooks only; cannot enforce TDD | **Yes — Instruction Engine + compiler/test/coverage gates** |
 | **Deep architectural review & refactoring pass** | Minimal; repeats duplication across tasks | Downstream diff comments; queue volume still grows | Surface residue, file size, secrets only | **Yes — ~100-item checklist review + autonomous refactoring (Agent) or read-only PR audit (Reviewer)** |
-| **Zero-install public PR test & no-card trial** | Local IDE/CLI setup or repo indexing required | Repo install required | CLI install or public scan | **Yes — free zero-install PR mirror + no-card free trial** |
+| **Public PR evaluation before repository installation or authorization** | No — requires local IDE/CLI setup, repo indexing, local or GitHub repo install | No — repo install required | No AI PR review (CLI install or public scan only) | **Yes — free zero-install public PR mirror** |
 | **Optional Done-for-You delivery on same pipeline** | No | No | No | **Yes — bounded diagnostic + incremental tested PR slices** |
+
+<a id="imagine"></a>
+## Imagine…
+
+**Copilot and Claude Code** look great on a 200-line task — **even when you ask them for clean code and tests, they ignore half your rules and print slop at scale.** Try shipping **50K+ lines and 3,000+ tests to prod** with them without drowning in rewrites. **Now imagine an agent you can actually trust while you sleep:**
+
+- **You get the ultimate competitive advantage: you're 4-6x more productive than developers using Copilot or Claude Code**, because AI does ~80% of your work: **53K lines shipped to production in 5 months; ~3K unit tests generated in under 3 months.**
+- **AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#3-keeping-week-1-velocity-and-fun-past-50k-loc" target="_blank">the same pace at month 11 and 50K+ lines as in week 1</a>.**
+- You tell AI *what* to do — *not how* — and it actually follows your engineering rules through to the end. **No hand-holding through every step.**
+- **You see where the AI is about to go wrong** before it writes a line — **and steer its design decisions upfront before confusion turns into wrong dependencies.**
+- **You never open a debugger (2+ years without attaching one once)** — the code is so modular and well-tested that AI isolates and fixes 100% of bugs for you.
+- **Writing code by hand becomes purely optional (~1 hand-written line a month)** — even if you love coding, telling AI what to change is faster than finding the file yourself.
+- **Code and architecture so clean that even AI can understand and change them without breaking things.**
+- **You can explain every line you ship** — the codebase carries a domain model you can read, not a ball of mud only the AI understands.
+- **You stop fearing the legacy codebase everyone's afraid to touch** — ticket by ticket, the worst tangle comes back as clean, tested architecture that's actually fun to work on, **without breaking what works — 200–500 lines modernized a day at AI execution cost.**
+- **Test coverage so high that even AI can't break what was working before.**
+- **You do the work of an architect and a product manager — never a babysitter.**
+- **No bloated AI slop — beautiful, well-architected code, minimal duplication, close to 100% test coverage.**
+- **You create a ticket even for a complex feature — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, and reviewed</abbr>**, close enough to done that you ship to production in a day or two.
+
+**It's not imagination anymore — it's reality.** DigitalWorker itself was built this way — [see the receipts](#2-verify-our-claims--no-account-or-setup-needed).
 
 ## You make the decisions that matter. Build software you're proud to put your name on.
 
@@ -316,8 +333,21 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
   </tr>
   <tr>
     <td><strong>4. <code>CallSite.cs</code> + <code>Receiver.cs</code> Cleanup</strong><br><sub>Eliminates duplicated position logic via <code>MinBy</code> &amp; <code>SmellFinding.At</code> (<a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/Code-Before-After/encapsulate-receiver-before-after.png" target="_blank">see <code>Receiver.cs</code> diff</a> · <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank">PR #29</a>: 127/127 green)</sub></td>
-    <td><strong>5. Delivered Domain Model (<code>puml-gen</code>)</strong><br><sub>Compare <a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/encapsulate-domain-before.png" target="_blank">Before</a> &rarr; After (<a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/encapsulate-domain-before.svg" target="_blank">Before SVG</a> · <a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/encapsulate-domain-after.svg" target="_blank">After SVG</a>) — generated from C# code</sub></td>
+    <td><strong>5. Delivered Rich Domain Model (<code>puml-gen</code>)</strong><br><sub>Compare <a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/encapsulate-domain-before.png" target="_blank">Before</a> &rarr; After (<a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/encapsulate-domain-before.svg" target="_blank">Before SVG</a> · <a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/encapsulate-domain-after.svg" target="_blank">After SVG</a>) — generated from C# code</sub></td>
     <td><strong>6. External Review Defects Fixed (Optional Trello)</strong><br><sub><a href="https://trello.com/b/6a03d01d53cf7bb95f8325dd/digital-worker-demo" target="_blank">Public Trello board</a>: external findings isolated &amp; verified <code>16/248 FAIL &rarr; 248/248 GREEN</code></sub></td>
+  </tr>
+</table>
+
+<!--Gallery: Architectural Refactoring Plan Before Editing (Steps 2-4)-->
+<table data-dw-gallery="Refactoring Plan Decisions (Before Code Refactoring)">
+  <tr><th colspan="2">Gallery: Refactoring Plan Decisions Behind Steps 2–4 (<code>refactoring-plan.md</code>) — click to enlarge or step through</th></tr>
+  <tr>
+    <td width="50%"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/GitHub-Issues/encapsulate-refactoring-plan-p2-options.png" target="_blank" aria-label="Enlarge: Real GitHub Refactoring Plan section 7.3 weighing Polymorphism vs rejected Enum, Dictionary, and Strategy-Mock options"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/GitHub-Issues/encapsulate-refactoring-plan-p2-options.png" width="100%" alt="Real GitHub view of Digital-Worker-Demo Docs/_Current/refactoring-plan.md section 7.3 choosing Replace Conditional with Polymorphism on MemberAccess and rejecting enum ReceiverKind, lookup dictionary, and strategy interface with mocks"></a></td>
+    <td width="50%"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/GitHub-Issues/encapsulate-refactoring-plan-rejected.png" target="_blank" aria-label="Enlarge: Real GitHub Refactoring Plan section 7.10 and 7.11 showing explicitly rejected over-engineering proposals"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/GitHub-Issues/encapsulate-refactoring-plan-rejected.png" width="100%" alt="Real GitHub view of Digital-Worker-Demo Docs/_Current/refactoring-plan.md section 7.10 and 7.11 rejecting static utility classes, new SourcePosition value type, new ScanCommand class, and unapplicable Parameter Object"></a></td>
+  </tr>
+  <tr>
+    <td><strong>Design Trade-Offs Before Refactoring (<code>&sect;7.3</code>)</strong><br><sub>Chose <code>MemberAccess</code> polymorphism (4 subclasses); explicitly rejected an enum switch, lookup map, and mock-driven strategy interface (<a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Docs/_Current/refactoring-plan.md#73-repeated-discriminator-h-5-d-1-and-parenthesis-discriminator-h-7-d-2" target="_blank">read <code>&sect;7.3</code> on GitHub</a>)</sub></td>
+    <td><strong>Explicitly Rejected Bloat &amp; Over-Engineering (<code>&sect;7.11</code>)</strong><br><sub>Rejected new <code>ScanCommand</code>, <code>SourcePosition</code>, and static helpers in favor of reusing <code>SourceTree</code> &amp; <code>LinePosition</code> (<a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Docs/_Current/refactoring-plan.md#711-explicitly-rejected-proposals" target="_blank">read <code>&sect;7.11</code> on GitHub</a>)</sub></td>
   </tr>
 </table>
 
@@ -799,7 +829,7 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
 [^agent]: **These benefits describe the full DigitalWorker Agent. The Reviewer reviews existing pull requests; it does not implement changes.**
 
 
-**<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Daily Practice](#imagine) · [Comparison](#how-digitalworker-compares) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
+**<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Comparison](#how-digitalworker-compares) · [Imagine](#imagine) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
 
 ---
 

@@ -138,7 +138,7 @@ Agile Design llc · New York, NY
 
 <sub>© 2026 Agile Design llc. DigitalWorker and its proprietary Instruction Engine are protected intellectual property.</sub>
 
-[^topten]: **This is not hype — it is a logical consequence.** You don't have to become a top-10% developer — your code does. Understand this site and you'll end up using DigitalWorker, which applies the engineering judgment for you on every task — so what you ship lands in the top few percent of production code, even if you never write a line of it yourself. **The quality was never in the typist.** The ranking itself is our expectation from 20 years of development experience and production use — not an independently benchmarked ranking. **Judge it against the [public demo repository](https://github.com/grandua/Digital-Worker-Demo).**
+[^topten]: **You don't have to become a top-10% developer — your code does.** Most software still ships as messy, under-tested code with skipped cleanup. DigitalWorker enforces clean design, thorough tests, review, and refactoring on every task — so what you ship clears a top-10% bar even if you never write a line yourself (while experienced engineers steering complex design push it further still). **Typing the code was never the hard part — the design, tests, and discipline behind it were.** The ranking is our expectation from 20 years of development experience and production use — not an independently benchmarked ranking. **Judge it against the [public demo repository](https://github.com/grandua/Digital-Worker-Demo).**
 
 <script type="application/ld+json">
 {

@@ -7,7 +7,7 @@ description: "Ship 4–6× faster with AI without month-3 spaghetti code. Clean,
 
 # Ship Software 4–6× Faster with AI — Keep Week-1 Speed Past 50,000 Lines
 
-**DigitalWorker** is an **AI software factory** (coding agent), AI code review engine (**architectural reviewer**), and optional done-for-you delivery — plain tasks in, **clean, tested, scalable software out**. It **catches and prevents AI slop both upfront** (during planning and design) **and during review and refactoring** before anything merges.
+**DigitalWorker** is a multi-role **team of AI coding agents** that **builds and evolves clean software of any size at a steady 4–6× speed**. Tight Agile engineering loops — just-enough design, tests, **continuous review and refactoring** — **prevent AI slop and untangle legacy spaghetti**. Start with our **read-only AI code reviewer** on your PRs, run the agent team, or bring in our engineers anytime.
 
 <!--Fast read legend:-->
 <p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> people using vibe coding or AI coding agents such as Copilot, Claude Code, or Cursor — tired of babysitting them and cleaning up their slop: developers, founders, product leaders. <strong>Or skip reading — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" target="_blank" data-cta="ask_dw_directly" data-location="header">ask DigitalWorker directly for free</a></strong></small></p>

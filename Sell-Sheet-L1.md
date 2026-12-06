@@ -316,11 +316,15 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 
   **For non-developers**, the starting point is the plan and a plain description of what "done" looks like. You can delegate implementation and routine design; **novel or complex design still benefits from an experienced developer's judgment.** **You keep the final check that the software behaves as intended before the change is combined with your existing code.**
 
+  **Follow that delegation one step further.** The part of the work that decides whether code is clean, tested, and maintainable — the engineering — is no longer yours to perform. **You don't have to become a top-10% developer — your code does.** The judgment is applied for you on every task, so **what you ship lands in the top few percent of production code, even if you never write a line of it yourself**. That is not hype — it is the logical consequence of delegating the engineering to a high-quality AI engineering team — not just the typing. **The quality was never in the typist.**
+
   <details markdown="1"><summary>The technical version</summary>
 
   **You choose what to build, the acceptance criteria, and the trade-offs you can live with.** You no longer review for defects — AI reviews and checklists handle that; your review is judgment, placed early, before implementation. **Review the proposed plan, assumptions, and key architecture decisions.** Before new classes are scaffolded, inspect their proposed responsibilities and relationships; correct the design where needed. DigitalWorker executes the engineering work through the proprietary Instruction Engine.
 
   **For non-developers**, the starting point is the plan and acceptance criteria. You can delegate implementation and routine design; **novel or complex architecture still benefits from an experienced developer's judgment.** **You keep the final behavior check before merge.**
+
+  **Follow that delegation one step further.** The part of the work that decides whether code is clean, tested, and maintainable — the engineering — is no longer yours to perform. **You don't have to become a top-10% developer — your code does.** The judgment is applied for you on every task, so **what you ship lands in the top few percent of production code, even if you never write a line of it yourself**. That is not hype — it is the logical consequence of delegating the engineering to a high-quality AI engineering team — not just the typing. **The quality was never in the typist.**
 
   </details>
 
@@ -694,7 +698,7 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
 <p class="mb-2"><sub><a href="#get-digitalworker-agent" data-cta="jump_to_agent_setup" data-location="bottom_page"><strong>Install DW Agent</strong></a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page"><strong>Install DW Reviewer</strong></a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a></sub></p>
 
 
-[^2]: **Our expectation based on 20 years of development experience and production use — not an independently benchmarked ranking.**
+[^2]: **This is not hype — it is a logical consequence.** You don't have to become a top-10% developer — your code does. Understand this site and you'll end up using DigitalWorker, which applies the engineering judgment for you on every task — so what you ship lands in the top few percent of production code, even if you never write a line of it yourself. **The quality was never in the typist.** The ranking itself is our expectation from 20 years of development experience and production use — not an independently benchmarked ranking. **Judge it against the [public demo repository](https://github.com/grandua/Digital-Worker-Demo).**
 
 [^4]: **“Production-ready” means the implementation has completed the engineering process and is ready for your final hands-on check.** **Our observed results are not an independent benchmark or a defect-free guarantee for every codebase.**
 

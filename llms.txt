@@ -628,7 +628,7 @@ In our own production work, **we delivered a greenfield system with approximatel
 
 </details>
 
-
+&nbsp;
 **Otherwise, DigitalWorker can be used by anyone who needs high-quality software fast and cheap** — regardless of whether you have a GitHub account, a GitHub repo, repo admin rights, software developers working for you, or any knowledge of how to develop software. **For sensitive private repositories requiring Zero Data Retention (ZDR), <a href="mailto:info@agiledigitalworker.com?subject=Zero%20Data%20Retention%20%28ZDR%29%20Agreement%20Request&body=Hi%20Agile%20Design%20team%2C%0A%0AWe%20would%20like%20to%20discuss%20a%20Zero%20Data%20Retention%20%28ZDR%29%20agreement%20for%20using%20DigitalWorker%20on%20our%20repositories.%0A%0ATeam%20%2F%20Organization%3A%0ARepository%20stack%3A%0A%0AThanks%2C" data-cta="email_services" data-location="self_filter">contact us to get a ZDR agreement with us</a>.**
 
 - **Not an admin of a public GitHub repo you work on?** You can still use **DigitalWorker Reviewer** on any public repo by creating a GitHub Issue with a link to your PR at <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="self_filter">grandua/dw-public-reviews</a> (zero admin rights or installation required).

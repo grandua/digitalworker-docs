@@ -1,0 +1,403 @@
+<!-- Progressive-enhancement email draft helper for mailto: links (copy-ready with live placeholder substitution) -->
+<style>
+  .dw-email-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(15, 23, 42, 0.72);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .dw-email-backdrop.is-open {
+    display: flex;
+  }
+  .dw-email-dialog {
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 10px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    max-width: 640px;
+    width: 100%;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    color: #1f2328;
+  }
+  .dw-email-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    border-bottom: 1px solid #d0d7de;
+  }
+  .dw-email-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .dw-email-close {
+    appearance: none;
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    color: #1f2328;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    padding: 6px 10px;
+  }
+  .dw-email-close:hover {
+    background: #eaeef2;
+  }
+  .dw-email-form {
+    padding: 16px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .dw-email-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .dw-email-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #57606a;
+  }
+  .dw-email-row {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .dw-email-input,
+  .dw-email-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 13px;
+    font-family: inherit;
+    color: #1f2328;
+    background: #ffffff;
+  }
+  .dw-email-input:focus,
+  .dw-email-textarea:focus {
+    outline: 2px solid #0969da;
+    outline-offset: -1px;
+    border-color: #0969da;
+  }
+  .dw-email-textarea {
+    min-height: 190px;
+    resize: vertical;
+    line-height: 1.45;
+  }
+  .dw-email-placeholders {
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #f6f8fa;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+  }
+  .dw-email-placeholders.is-visible {
+    display: grid;
+  }
+  @media (max-width: 520px) {
+    .dw-email-placeholders.is-visible {
+      grid-template-columns: 1fr;
+    }
+  }
+  .dw-email-btn-sec {
+    appearance: none;
+    background: #f6f8fa;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    color: #1f2328;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    white-space: nowrap;
+  }
+  .dw-email-btn-sec:hover {
+    background: #eaeef2;
+  }
+  .dw-email-btn-pri {
+    appearance: none;
+    background: #1f883d;
+    border: 1px solid rgba(31, 35, 40, 0.15);
+    border-radius: 6px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 14px;
+    white-space: nowrap;
+  }
+  .dw-email-btn-pri:hover {
+    background: #1a7f37;
+  }
+  .dw-email-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    border-top: 1px solid #d0d7de;
+  }
+  .dw-email-footer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .dw-email-status {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1a7f37;
+    min-height: 18px;
+  }
+</style>
+
+<div class="dw-email-backdrop" id="dwEmailBackdrop" role="dialog" aria-modal="true" aria-labelledby="dwEmailTitle" hidden>
+  <div class="dw-email-dialog">
+    <div class="dw-email-topbar">
+      <h2 class="dw-email-title" id="dwEmailTitle">Email Draft (Ready to Copy)</h2>
+      <button type="button" class="dw-email-close" id="dwEmailClose" aria-label="Close email draft">&times;</button>
+    </div>
+    <div class="dw-email-form">
+      <div class="dw-email-field">
+        <label class="dw-email-label" for="dwEmailTo">To</label>
+        <div class="dw-email-row">
+          <input type="text" class="dw-email-input" id="dwEmailTo" placeholder="Recipient email (e.g. info@agiledigitalworker.com)" />
+          <button type="button" class="dw-email-btn-sec" id="dwEmailCopyTo">Copy</button>
+        </div>
+      </div>
+
+      <div class="dw-email-field">
+        <label class="dw-email-label" for="dwEmailSubject">Subject</label>
+        <div class="dw-email-row">
+          <input type="text" class="dw-email-input" id="dwEmailSubject" placeholder="Email subject" />
+          <button type="button" class="dw-email-btn-sec" id="dwEmailCopySubject">Copy</button>
+        </div>
+      </div>
+
+      <div class="dw-email-placeholders" id="dwEmailPlaceholders">
+        <div class="dw-email-field" id="dwEmailAccountWrap">
+          <label class="dw-email-label" for="dwEmailAccountInput">Preferred GitHub account name (optional)</label>
+          <input type="text" class="dw-email-input" id="dwEmailAccountInput" placeholder="e.g. acme-engineering" autocomplete="off" />
+        </div>
+        <div class="dw-email-field" id="dwEmailRepoWrap">
+          <label class="dw-email-label" for="dwEmailRepoInput">Preferred repository name (optional)</label>
+          <input type="text" class="dw-email-input" id="dwEmailRepoInput" placeholder="e.g. my-app" autocomplete="off" />
+        </div>
+      </div>
+
+      <div class="dw-email-field">
+        <label class="dw-email-label" for="dwEmailBody">Message</label>
+        <textarea class="dw-email-textarea" id="dwEmailBody"></textarea>
+      </div>
+    </div>
+    <div class="dw-email-footer">
+      <span class="dw-email-status" id="dwEmailStatus" aria-live="polite"></span>
+      <div class="dw-email-footer-actions">
+        <button type="button" class="dw-email-btn-sec" id="dwEmailCopyAll">Copy all (To + Subject + Body)</button>
+        <button type="button" class="dw-email-btn-pri" id="dwEmailCopyBody">Copy message</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var backdrop = document.getElementById('dwEmailBackdrop');
+  if (!backdrop) return;
+
+  var closeBtn = document.getElementById('dwEmailClose');
+  var toInput = document.getElementById('dwEmailTo');
+  var subjectInput = document.getElementById('dwEmailSubject');
+  var bodyInput = document.getElementById('dwEmailBody');
+  var phBox = document.getElementById('dwEmailPlaceholders');
+  var acctWrap = document.getElementById('dwEmailAccountWrap');
+  var repoWrap = document.getElementById('dwEmailRepoWrap');
+  var acctInput = document.getElementById('dwEmailAccountInput');
+  var repoInput = document.getElementById('dwEmailRepoInput');
+  var copyToBtn = document.getElementById('dwEmailCopyTo');
+  var copySubjectBtn = document.getElementById('dwEmailCopySubject');
+  var copyBodyBtn = document.getElementById('dwEmailCopyBody');
+  var copyAllBtn = document.getElementById('dwEmailCopyAll');
+  var statusEl = document.getElementById('dwEmailStatus');
+
+  var rawBodyTemplate = '';
+  var lastFocusedEl = null;
+  var statusTimer = null;
+
+  function decodeParam(str) {
+    if (!str) return '';
+    try {
+      return decodeURIComponent(str);
+    } catch (e) {
+      return str;
+    }
+  }
+
+  function parseMailto(href) {
+    var noScheme = href.slice(7); // strip "mailto:"
+    var qIdx = noScheme.indexOf('?');
+    var toPart = qIdx >= 0 ? noScheme.slice(0, qIdx) : noScheme;
+    var query = qIdx >= 0 ? noScheme.slice(qIdx + 1) : '';
+    var params = { to: decodeParam(toPart), subject: '', body: '' };
+    if (query) {
+      query.split('&').forEach(function (pair) {
+        if (!pair) return;
+        var eq = pair.indexOf('=');
+        var key = decodeParam(eq >= 0 ? pair.slice(0, eq) : pair).toLowerCase();
+        var val = decodeParam(eq >= 0 ? pair.slice(eq + 1) : '');
+        if (key === 'subject') params.subject = val;
+        else if (key === 'body') params.body = val;
+      });
+    }
+    return params;
+  }
+
+  function applyPlaceholders() {
+    var acct = acctInput.value.trim();
+    var repo = repoInput.value.trim();
+    var next = rawBodyTemplate
+      .replace(/<GitHubAccountName>/g, acct || '<GitHubAccountName>')
+      .replace(/<RepoName>/g, repo || '<RepoName>');
+    if (acct && repo) {
+      next = next.replace(/\r?\n*\(I will replace the <\.\.\.> placeholders above before sending\.\)\r?\n*/g, '\n\n');
+    }
+    bodyInput.value = next;
+  }
+
+  function setStatus(msg) {
+    statusEl.textContent = msg;
+    if (statusTimer) clearTimeout(statusTimer);
+    statusTimer = setTimeout(function () {
+      statusEl.textContent = '';
+    }, 2600);
+  }
+
+  function copyText(text, label) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        setStatus(label);
+      }, function () {
+        fallbackCopy(text, label);
+      });
+    } else {
+      fallbackCopy(text, label);
+    }
+  }
+
+  function fallbackCopy(text, label) {
+    var tmp = document.createElement('textarea');
+    tmp.value = text;
+    tmp.setAttribute('readonly', '');
+    tmp.style.position = 'fixed';
+    tmp.style.opacity = '0';
+    document.body.appendChild(tmp);
+    tmp.select();
+    try {
+      document.execCommand('copy');
+      setStatus(label);
+    } catch (e) {
+      setStatus('Select and copy manually (Ctrl+C)');
+    }
+    document.body.removeChild(tmp);
+  }
+
+  function openModal(href, triggerEl) {
+    lastFocusedEl = triggerEl || document.activeElement;
+    var parsed = parseMailto(href);
+
+    toInput.value = parsed.to;
+    subjectInput.value = parsed.subject;
+    rawBodyTemplate = parsed.body;
+    bodyInput.value = parsed.body;
+
+    var hasAcct = parsed.body.indexOf('<GitHubAccountName>') !== -1;
+    var hasRepo = parsed.body.indexOf('<RepoName>') !== -1;
+    acctInput.value = '';
+    repoInput.value = '';
+    acctWrap.style.display = hasAcct ? '' : 'none';
+    repoWrap.style.display = hasRepo ? '' : 'none';
+    if (hasAcct || hasRepo) {
+      phBox.classList.add('is-visible');
+    } else {
+      phBox.classList.remove('is-visible');
+    }
+
+    statusEl.textContent = '';
+    backdrop.hidden = false;
+    backdrop.classList.add('is-open');
+
+    if (hasAcct) acctInput.focus();
+    else if (!parsed.to) toInput.focus();
+    else copyBodyBtn.focus();
+  }
+
+  function closeModal() {
+    backdrop.classList.remove('is-open');
+    backdrop.hidden = true;
+    if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+      lastFocusedEl.focus();
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
+      return;
+    }
+    var link = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+    if (!link || link.getAttribute('data-no-email-modal') === 'true') return;
+    e.preventDefault();
+    openModal(link.getAttribute('href') || '', link);
+  });
+
+  acctInput.addEventListener('input', applyPlaceholders);
+  repoInput.addEventListener('input', applyPlaceholders);
+
+  copyToBtn.addEventListener('click', function () {
+    copyText(toInput.value.trim(), 'Copied To address!');
+  });
+  copySubjectBtn.addEventListener('click', function () {
+    copyText(subjectInput.value.trim(), 'Copied Subject!');
+  });
+  copyBodyBtn.addEventListener('click', function () {
+    copyText(bodyInput.value, 'Copied message!');
+  });
+  copyAllBtn.addEventListener('click', function () {
+    var parts = [];
+    if (toInput.value.trim()) parts.push('To: ' + toInput.value.trim());
+    if (subjectInput.value.trim()) parts.push('Subject: ' + subjectInput.value.trim());
+    if (bodyInput.value) parts.push('', bodyInput.value);
+    copyText(parts.join('\n'), 'Copied full email draft!');
+  });
+
+  closeBtn.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function (e) {
+    if (e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && backdrop.classList.contains('is-open')) {
+      closeModal();
+    }
+  });
+})();
+</script>

@@ -1,3 +1,39 @@
+# HLP (Updated): Installed GitHub Apps Confirmation Frames + Eligibility & Constraint Refutations
+
+## Part A — Installed GitHub Apps Confirmation Frames & Rebuilt Quickstart GIFs
+
+1. **Browser & auth handling:**
+   - Reuse the user-launched foreground Chrome session (`--user-data-dir=C:\Users\Sergey\.gemini\antigravity-acp\brain\8e3ca953-f1ad-41ef-bff9-95515f37d5dd\scratch\browser-profile-spare`) once logged in / sudo-confirmed (`@ai-assistant-grand`), without asking the user to manually do post-login steps unless GitHub requires interactive password confirmation (`Confirm access`).
+2. **Capture sequence (`1280×764` Chrome-framed PNGs):**
+   - **DW Reviewer (`Quickstart-Reviewer-Comment-To-Review`, 7 steps):**
+     - Install `digitalworker-reviewer` on `ai-assistant-grand/demo-repo`.
+     - Capture `https://github.com/ai-assistant-grand/demo-repo/settings/installations` showing `digitalworker-reviewer` (`Developed by grandua` · `Configure`) as **`03-repo-installed-apps-confirmation.png`** (shifting existing steps `03..06` -> `04..07`).
+   - **DW Agent (`Quickstart-Agent-Issue-To-PR`, 8 steps):**
+     - Install `digitalworker-agent` on `ai-assistant-grand/demo-repo`.
+     - Capture `https://github.com/ai-assistant-grand/demo-repo/settings/installations` showing **both `digitalworker-agent` and `digitalworker-reviewer`** under **Installed GitHub Apps** as **`03-repo-installed-apps-confirmation.png`** (shifting existing steps `03..07` -> `04..08`).
+3. **Rebuild & embed updates:**
+   - Rebuild both `1280×800` GIFs (`dw-reviewer-quickstart.gif`, `dw-agent-quickstart.gif`, `< 800 KB` each) and visually inspect every new frame + rebuilt GIF via `view_file`.
+   - Update step counts (`7-step` / `8-step`) and `<sub>` step summaries in `DigitalWorker/Docs/Sales/Sell-Sheet.md` and `DigitalWorker/Docs/Sales/Sell-Sheet-L1.md`.
+
+## Part B — Eligibility & Constraint-Refutation Doc Updates (`Sell-Sheet-L1.md` & `Sell-Sheet.md`)
+
+1. **Overall eligibility framing inside `## Self-filter: Do NOT use DigitalWorker If` (`Sell-Sheet-L1.md`):**
+   - Explain clearly that **DigitalWorker can be used by anyone who needs high-quality software fast and cheap** — regardless of whether they have a GitHub account, a GitHub repo, repo admin rights, software developers working for them, or any knowledge of how to develop software — and that **for repositories requiring Zero Data Retention (ZDR), contact us to get a ZDR agreement with us** (1-click email link).
+2. **Constraint refutations (exact approved positions):**
+   - **No GitHub account and no GitHub repo?** *(Keep existing turnkey setup bullet)* We create a ready-to-use GitHub account with both DW Agent and DW Reviewer installed and transfer full ownership to you (1-click email).
+   - **Not an admin of a public GitHub repo you work on?** You can still use **DigitalWorker Reviewer** on any public repo by creating a GitHub Issue with a link to your PR (`grandua/dw-public-reviews`, zero admin rights or install needed). Also highlight *"Not a repo admin?"* at `Get DigitalWorker Reviewer` (`Sell-Sheet-L1.md`) and in L0 (`Sell-Sheet.md`).
+   - **No developers working for you?** **DigitalWorker Agent** is the most practical dev to start working with *(it plans before coding, writes tests first, and creates pull requests with clean maintainable code and architecture)*, and you can always ask for help from our developers.
+   - **No knowledge of how to develop software?** Working with us or with DigitalWorker directly is the fastest and most practical way to mitigate that issue and get the missing knowledge over a reasonable time span.
+   - **Private-code security / CTO won't approve a new App yet?** Refute by asking them to **contact us to request a ZDR agreement** (1-click email; never claim DW Reviewer works on private repos).
+   - **No budget / can't justify tool spend or credit card approval just to evaluate?** Both Apps and public-PR mirror reviews include a **free trial** with no credit card required (nothing auto-charged; no `$15` figure, never claim mirror reviews are "free" outside the free trial).
+   - **Codebase is already messy / vibe-coded / legacy?** **DigitalWorker Agent** works incrementally on brownfield/AI-slop repos, ticket by ticket, no rewrite required. We can get you **200–500 lines of code modernized per day** if you hire us.
+   - **Stack isn't C# / `.NET` (or custom company rules)?** DigitalWorker works across stacks, and its Instruction Engine can run your own custom Markdown rules/checklists also.
+   - **Not sure whether DigitalWorker fits your setup or how to begin?** **1-click email to ask us or set up a meeting with us.**
+3. **L0 (`Sell-Sheet.md`) alignment:**
+   - Keep L0 concise: update `free, no card` to `free trial, no card` on the public-PR button subline and add a compact subline noting *"Not a public repo admin? Use the no-install PR review above. No GitHub account, devs, or coding background? See options & turnkey setup →"*.
+
+---
+
 Context: We have multiple screenshots of how both our DW GH Apps work in C:\Work\Projects\digitalworker-docs\Sells-Sheet-Images\, but you can make additional screenshots using Playwright CLI skill also if something is missing yet, and you can use our image redact skill to redact anything undesirable or sensitive from our screenshots. Are you able to "see" our existing iamges, given that you are Devin Local running on SWE-2.1 model?
 
 Task: We need to create: 	-A simple gif how to install DW Agent, create an GH issue with DW label and how it results into a PR step-by-step. -A simple gif how to install DW Reviewer, create a comment on GH PR with "DW review" label and how a PR review with comments from DW Reviewer are created as a result. the purpose of both to make a prospect feel that they already know everything they need (the full start to finish flow) to start working with both DW Agent and DW Reviewer GH Apps if they decide so, and that all this is quick and simple and they can surely do it in 1-2 minutes. The purpose behind that purpose is to improve a conversion rate. -Let us start with a HLP what existing files you will use, which of those you will edit and why, what additional screenshots you will have to take and how you will navigate there in order take them (consider taking a screenshot after each navigation step also, as we need to visualize/explain the full flow in real life pictures).  Suggest where on L0 and L1 to put those new gifs. Do not replace any files - always create new ones. Organize file names and folder structure in an easy to understand by use-case fashion. Keep both gifs and original screenshots they were made from. 
@@ -21,7 +57,7 @@ Task: We need to create: 	-A simple gif how to install DW Agent, create an GH is
 - **Single-thread continuity:** Each GIF stays on **one real GitHub Issue -> PR** (`grandua/Digital-Worker-Demo` **Issue #27 -> PR #29**) and **one real PR** (`grandua/dw-public-reviews` **PR #16**) start-to-finish.
 - **Source-of-truth files (per `C:\Work\Projects\DigitalWorker\.github\workflows\sync-docs.yml`):**
   - **L0:** Edit **`C:\Work\Projects\DigitalWorker\Docs\Sales\Sell-Sheet.md`** (synced automatically by GitHub Actions into `digitalworker-docs/ReadMe.md` and `llms.txt`). Do **not** edit `digitalworker-docs/ReadMe.md` or `llms.txt` directly.
-  - **L1:** Edit **`C:\Work\Projects\DigitalWorker\Docs\Sales\Sell-Sheet-L1.md`** (synced automatically into `digitalworker-docs/Sell-Sheet-L1.md` and `llms.txt`). Do **not** edit `digitalworker-docs/Sell-Sheet-L1.md` directly.
+  - **L1:** Edit **`C:\Work\Projects\DigitalWorker\\Docs\\Sales\\Sell-Sheet-L1.md`** (synced automatically into `digitalworker-docs/Sell-Sheet-L1.md` and `llms.txt`). Do **not** edit `digitalworker-docs/Sell-Sheet-L1.md` directly.
   - **Images & GIFs:** Add new files directly under **`C:\Work\Projects\digitalworker-docs\Sells-Sheet-Images\GitHub-Apps\`** (`sync-docs.yml` only copies `domain-logic-complexity-chart.svg` and preserves all other assets in `Sells-Sheet-Images/`). Never overwrite existing files.
 
 ---

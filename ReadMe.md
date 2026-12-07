@@ -35,19 +35,6 @@ Three ways to use DigitalWorker:
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Claude Code, Cursor, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Cursor, Claude Code), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
 
-<!--Quickstart Walkthroughs:-->
-<table>
-  <tr><th colspan="2">Start in 1–2 Minutes — Full GitHub Flow (Start to Finish)</th></tr>
-  <tr>
-    <td width="50%"><a href="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Reviewer 1-minute quickstart walkthrough"><img src="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" width="100%" alt="6-step walkthrough: install DW Reviewer GitHub App, select repo, comment @digitalworker review on PR #16, receive Score C summary and inline CRITICAL design finding"></a></td>
-    <td width="50%"><a href="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Agent 2-minute quickstart walkthrough"><img src="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" width="100%" alt="7-step walkthrough: install DW Agent GitHub App, select repo, open Issue #27 with @digitalworker, review and approve upfront plan, verify 127/127 tests and dw-done label, merge PR #29, inspect clean domain code in Files changed"></a></td>
-  </tr>
-  <tr>
-    <td><strong>DW Reviewer (~1 min, read-only)</strong><br><sub>Install App &rarr; pick repo &rarr; comment <code>@digitalworker review</code> &rarr; get PR score &amp; inline findings · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="l0_quickstart"><strong>Install DW Reviewer</strong></a> · <a href="https://github.com/grandua/dw-public-reviews/pull/16" target="_blank" data-cta="view_pr16_example" data-location="l0_quickstart">See PR #16</a></sub></td>
-    <td><strong>DW Agent (~2 min, free trial)</strong><br><sub>Install App &rarr; open Issue with <code>@digitalworker</code> &rarr; approve plan &rarr; merge tested PR &amp; inspect clean code · <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="l0_quickstart"><strong>Install DW Agent</strong></a> · <a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue27_example" data-location="l0_quickstart">See Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr29_example" data-location="l0_quickstart">PR #29</a></sub></td>
-  </tr>
-</table>
-
 <!--Gallery:-->
 <table data-dw-gallery="L0 Overview">
   <tr><th colspan="4">Gallery — click any image to enlarge or step through</th></tr>
@@ -69,7 +56,18 @@ Three ways to use DigitalWorker:
 
 <p class="f5"><strong>Want to see default AI mess from real production apps turned into clean code?</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="l0_gallery"><strong>See 3 real-world Before &amp; After examples &rarr;</strong></a></p>
 
----
+<!--Quickstart Walkthroughs:-->
+<table>
+  <tr><th colspan="2">Start in 1–2 Minutes — Full GitHub Flow (Start to Finish)</th></tr>
+  <tr>
+    <td width="50%"><a href="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Reviewer 1-minute quickstart walkthrough"><img src="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" width="100%" alt="6-step walkthrough: install DW Reviewer GitHub App, select repo, comment @digitalworker review on PR #16, receive Score C summary and inline CRITICAL design finding"></a></td>
+    <td width="50%"><a href="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Agent 2-minute quickstart walkthrough"><img src="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" width="100%" alt="7-step walkthrough: install DW Agent GitHub App, select repo, open Issue #27 with @digitalworker, review and approve upfront plan, verify 127/127 tests and dw-done label, merge PR #29, inspect clean domain code in Files changed"></a></td>
+  </tr>
+  <tr>
+    <td><strong>DW Reviewer (~1 min, read-only)</strong><br><sub>Install App &rarr; pick repo &rarr; comment <code>@digitalworker review</code> &rarr; get PR score &amp; inline findings · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="l0_quickstart"><strong>Install DW Reviewer</strong></a> · <a href="https://github.com/grandua/dw-public-reviews/pull/16" target="_blank" data-cta="view_pr16_example" data-location="l0_quickstart">See PR #16</a></sub></td>
+    <td><strong>DW Agent (~2 min, free trial)</strong><br><sub>Install App &rarr; open Issue with <code>@digitalworker</code> &rarr; approve plan &rarr; merge tested PR &amp; inspect clean code · <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="l0_quickstart"><strong>Install DW Agent</strong></a> · <a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue27_example" data-location="l0_quickstart">See Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr29_example" data-location="l0_quickstart">PR #29</a></sub></td>
+  </tr>
+</table>
 
 ## Why 360× Faster AI Typing Doesn't Ship Software 360× Faster
 

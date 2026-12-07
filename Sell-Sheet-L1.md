@@ -437,7 +437,8 @@ In our own production work, **we delivered a greenfield system with approximatel
 
 ## Self-filter: Do NOT use DigitalWorker If
 - You do not write, review, or pay for software
-- You have never used GitHub — and you plan to keep it that way *(unless engaging our Done-for-You delivery)*
+- You have never used GitHub — and do not want to set it up yourself:
+  - **Why not let us create a ready-to-use GitHub account with both DW Agent and DW Reviewer pre-installed and transfer full ownership to you?** <a href="mailto:info@agiledigitalworker.com?subject=Turnkey%20GitHub%20Account%20Setup%20%28DW%20Agent%20%26%20DW%20Reviewer%29&body=Hi%20Agile%20Design%20team%2C%0A%0APlease%20create%20a%20new%20GitHub%20account%20with%20both%20DW%20Agent%20and%20DW%20Reviewer%20installed%20and%20transfer%20full%20ownership%20to%20me.%0A%0APreferred%20GitHub%20account%20name%3A%20%3CGitHubAccountName%3E%0APreferred%20repository%20name%3A%20%3CRepoName%3E%0A%0A%28I%20will%20replace%20the%20%3C...%3E%20placeholders%20above%20before%20sending.%29%0A%0AThanks%2C" data-cta="email_services" data-location="self_filter"><strong>1-click email to request turnkey setup</strong></a>.
 - Your whole product fits in 2K lines of code — one afternoon of raw AI, and it is feature-complete forever
 - You want well past 2K lines, all of it as spaghetti: the only retirement plan that compounds with every merge
 - You're fine shipping AI mess and calling it speed and progress — definitely skip DigitalWorker, and hope your competitors do too
@@ -613,7 +614,7 @@ Get a <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no
 
 <details markdown="1"><summary><strong>No GitHub account — can I still see it work?</strong></summary>
 
-Yes — <a href="mailto:info@agiledigitalworker.com?subject=Public-Safe%20Task%20or%20Live%20Walkthrough" data-cta="email_services" data-location="quick_answers">email us a public-safe task or book a live walkthrough</a> — we drive our private 50K+ line codebase on the video call.
+Yes — <a href="mailto:info@agiledigitalworker.com?subject=Public-Safe%20Task%20or%20Live%20Walkthrough" data-cta="email_services" data-location="quick_answers">email us a public-safe task or book a live walkthrough</a> — we drive our private 50K+ line codebase on the video call. Or let us create a new GitHub account with both **DW Agent** and **DW Reviewer** pre-installed and transfer ownership to you — <a href="mailto:info@agiledigitalworker.com?subject=Turnkey%20GitHub%20Account%20Setup%20%28DW%20Agent%20%26%20DW%20Reviewer%29&body=Hi%20Agile%20Design%20team%2C%0A%0APlease%20create%20a%20new%20GitHub%20account%20with%20both%20DW%20Agent%20and%20DW%20Reviewer%20installed%20and%20transfer%20full%20ownership%20to%20me.%0A%0APreferred%20GitHub%20account%20name%3A%20%3CGitHubAccountName%3E%0APreferred%20repository%20name%3A%20%3CRepoName%3E%0A%0A%28I%20will%20replace%20the%20%3C...%3E%20placeholders%20above%20before%20sending.%29%0A%0AThanks%2C" data-cta="email_services" data-location="quick_answers"><strong>1-click email to request turnkey setup</strong></a>.
 
 </details>
 

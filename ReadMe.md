@@ -98,13 +98,13 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 
 **Raw models learned from billions of lines of mostly messy code and were rewarded** for passing isolated tests — **not keeping a growing product clean over months**. In long-horizon benchmarks (<a href="https://arxiv.org/abs/2603.24755" target="_blank">SlopCodeBench</a>), agent code ended up **2.0× more structurally eroded** and **2.3× more verbose** than 473 human open-source repos. **Stuffing bigger rules files** (`AGENTS.md`/`CLAUDE.md`) into context isn't real **AI guardrails** — it **adds 20%+ token cost without improving task success** (<a href="https://arxiv.org/abs/2602.11988" target="_blank">ETH Zurich</a>).
 
-**Prompting harder won't stop technical debt or decay. Enforced AI guardrails and software architecture will** — upfront before coding, and through deep architectural review and refactoring.
+**Prompting harder won't stop technical debt or decay. Enforced AI guardrails and software architecture will** — upfront before coding, and through deep architectural review and refactoring enforcing **Clean Architecture, Rich Domain Models**, and our full ~100-item catalog including duplicated classes re-implemented differently across **all repo classes** and **object-oriented and structural code smells** (not just surface linter checks).
 
 **Size stops being the question.** DigitalWorker builds software the way the industry has scaled complexity for decades — cleanly encapsulated, object by object. **There is no "too big for AI" anymore** — at any size of business problem.
 
 **Why current tools still leave you with the cleanup:**
 - **Raw AI agents (Copilot, Cursor, Claude Code, Devin):** Built for fast first drafts — they don't enforce design before coding or keep structure clean as your app grows.
-- **AI PR reviewers (CodeRabbit, Qodo):** Only comment *after* messy code is written — they add review comments to your queue without fixing the underlying architecture.
+- **AI PR reviewers (CodeRabbit, Qodo):** Review *after* the wrong design, dependencies, and tests are already written — they don't enforce Clean Architecture, Rich Domain Models, or the full object-oriented/structural code-smell catalog (nor catch differently re-implemented duplicate classes across the repo), leaving expensive class and test rewrites on your queue.
 - **Static slop linters:** Catch syntax, file size, and surface rules — they can't design domain structure, write missing tests, or refactor tangled code.
 
 Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">See the side-by-side comparison vs. Cursor, Claude Code, CodeRabbit &amp; linters →</a>

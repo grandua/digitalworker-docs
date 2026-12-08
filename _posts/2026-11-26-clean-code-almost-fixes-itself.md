@@ -118,7 +118,7 @@ In January 2026, Borg, Tornhill, and colleagues tested whether AI suffers the sa
 
 ## The catch: you cannot just ask your AI for clean code
 
-If clean building blocks solve this much, *why not just type "Keep the code clean and modular" into Copilot or Claude Code and move on?*
+If clean building blocks solve this much, *why not just type "Keep the code clean and modular" into Copilot or Cursor and move on?*
 
 AI models learned from mountains of existing code, and **most existing code is tangled, step-by-step glue.** When you ask for a new feature that is 90% identical to an existing one, fitting cleanly into existing blocks takes real judgment, so **the model takes the path of least resistance and copy-pastes a brand-new set of nearly identical files instead.**
 

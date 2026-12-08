@@ -82,11 +82,10 @@ DigitalWorker PR Reviewer is a great way to start simple and in a risk-free way 
 
 ### Free public review — no install (mirror review)
 
-You don't have to install anything to see a real review. Open an issue at <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="mirror_review">https://github.com/grandua/dw-public-reviews/issues/new</a> whose body contains exactly one public pull-request URL, nothing else:
+You don't have to install anything to see a real review *(free GitHub login required)*:
 
-    https://github.com/{owner}/{repo}/pull/{N}
-
-Or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="mirror_review"><strong>try a 1-click prefilled sample PR</strong></a>, or browse <a href="https://github.com/grandua/dw-public-reviews/issues?q=is%3Aclosed" target="_blank" data-cta="public_mirror_examples" data-location="mirror_review">completed public mirror reviews</a>.
+- **Try the sample pull request:** <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="mirror_review"><strong>Open the prefilled GitHub issue</strong></a> and choose **Submit new issue**. The bot can link you to an existing review of the sample. You can also browse <a href="https://github.com/grandua/dw-public-reviews/issues?q=is%3Aclosed" target="_blank" data-cta="public_mirror_examples" data-location="mirror_review">completed public mirror reviews</a>.
+- **Review your own public pull request:** <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="mirror_review">Open a new GitHub issue</a>, add a title, and put **only the single public PR URL** in the body — **no commentary or extra text** (for example, `https://github.com/{owner}/{repo}/pull/{N}`). Then choose **Submit new issue**.
 
 The bot mirrors the PR into `grandua/dw-public-reviews` and posts the same full review there publicly under `digitalworker-reviewer[bot]`. Private repositories can't be mirrored (they need the app installed).
 
@@ -150,7 +149,7 @@ Digital Worker supports two task-management options:
 
 #### 1. Onboarding DigitalWorker (Trello)
 
-1. **Email your preferred Trello board name** to <a href="mailto:info@agiledigitalworker.com" data-cta="email_trello_setup" data-location="trello_setup">info@agiledigitalworker.com</a> (or message your contact). Digital Worker provisions your private board and sends you an invite (requests are usually addressed within 24 hours).
+1. **Email your preferred Trello board name** to <a href="mailto:info@agiledigitalworker.com" data-cta="email_trello_setup" data-location="trello_setup">info@agiledigitalworker.com</a> (or message your contact). Digital Worker provisions your private board and sends you an invite (requests are typically addressed within 24 hours).
 2. **Connect your repository (takes ~1 minute):** Onboarding is instant and does not run any AI coding agents. On your board's first card, answer the clone URL and default branch. When your operator has linked the **Digital Worker Agent** GitHub App to your Trello account, repository, and board, you are **not** asked for a personal access token. If linking is still pending, the card asks you to wait for the operator — it will not request a PAT.
 
    Install the Agent app on your repository from its public install link: <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="trello_setup">https://github.com/apps/digitalworker-agent/installations/new</a> — select the repository you named in your onboarding answer. Installing the app on that repository plus your board's onboarding answers is the complete authorization act — no tokens, no approval step on our side.
@@ -300,10 +299,10 @@ For the method, concrete code examples, and recorded demo evidence behind this p
 Digital Worker's Instruction Engine keeps required instructions in the execution path instead of relying on the AI to remember a huge static prompt. Custom instructions use the same execution model.
 
 Here is a simple way to customize and share instruction sets across your teams:
-1. Create an instruction set using the shared Windsurf and Antigravity markdown format (in Windsurf Cascade or Google Antigravity, you can generate the template with the editor's built-in instruction creator).
-2. Test and refine your instruction set locally in Windsurf Cascade or Google Antigravity.
+1. Create an instruction set using the shared Antigravity markdown format (in Windsurf Cascade or Google Antigravity, you can generate the template with the editor's built-in instruction creator).
+2. Test and refine your instruction set locally in Google Antigravity.
 3. Send the instruction set to your Digital Worker contact and provide a list of the repositories where it should be applied.
-4. Experience the difference: watch how Digital Worker executes your instruction set more thoroughly and literally than either Windsurf Cascade or Antigravity.
+4. Experience the difference: watch how Digital Worker executes your instruction set more thoroughly and literally than Antigravity.
 
 ---
 

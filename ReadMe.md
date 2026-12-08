@@ -10,7 +10,7 @@ description: "Ship 4–6× faster with AI without month-3 spaghetti code. Clean,
 **DigitalWorker** is a multi-role **team of AI coding agents** that **builds and evolves clean software of any size at a steady 4–6× speed**. Tight Agile engineering loops — just-enough design, tests, **continuous review and refactoring** — **prevent AI slop and untangle legacy spaghetti**. Start with our **read-only AI code reviewer** on your PRs, run the agent team, or bring in our engineers anytime.
 
 <!--Fast read legend:-->
-<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> people using vibe coding or AI coding agents such as Copilot, Claude Code, or Cursor — tired of babysitting them and cleaning up their slop: developers, founders, product leaders. <strong>Or skip reading — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" target="_blank" data-cta="ask_dw_directly" data-location="header">ask DigitalWorker directly for free</a></strong></small></p>
+<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> people using vibe-coding tools or AI coding agents such as Copilot, Devin, or Cursor — tired of babysitting them and cleaning up their slop: developers, founders, product leaders. <strong>Or skip reading — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" target="_blank" data-cta="ask_dw_directly" data-location="header">ask DigitalWorker directly for free</a></strong></small></p>
 
 <!--CTA bar:-->
 <div class="d-flex flex-wrap flex-items-start mb-1">
@@ -32,8 +32,8 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 Three ways to use DigitalWorker:
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">DigitalWorker Agent</a> — delegate a full task and get back **clean, modular code you can actually read and explain — at week-1 speed past 50K+ lines** where regular AI agents collapse into slop. Plans and **self-reviews the design before coding** (with an optional quick human sign-off), then runs an enforced ~100-item code review and refactor pass before opening the PR. In **~8 of 10 runs**, nothing structural slips through; the rest takes a 2-minute upfront tweak, not a cleanup weekend. **Like assigning a top-10% engineer[^topten] to a well-scoped task — at AI cost.**
-- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Claude Code, Cursor, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
-- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Cursor, Claude Code), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
+- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Devin, Cursor, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
+- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Cursor, Devin), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
 
 <!--Gallery:-->
 <table data-dw-gallery="L0 Overview">
@@ -103,15 +103,15 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 **Size stops being the question.** DigitalWorker builds software the way the industry has scaled complexity for decades — cleanly encapsulated, object by object. **There is no "too big for AI" anymore** — at any size of business problem.
 
 **Why current tools still leave you with the cleanup:**
-- **Raw AI agents (Copilot, Cursor, Claude Code, Devin):** Built for fast first drafts — they don't enforce design before coding or keep structure clean as your app grows.
+- **Raw AI agents (Copilot, Cursor, Devin):** Built for fast first drafts — they don't enforce design before coding or keep structure clean as your app grows.
 - **AI PR reviewers (CodeRabbit, Qodo):** Review *after* the wrong design, dependencies, and tests are already written — they don't enforce Clean Architecture, Rich Domain Models, or the full object-oriented/structural code-smell catalog (nor catch differently re-implemented duplicate classes across the repo), leaving expensive class and test rewrites on your queue.
 - **Static slop linters:** Catch syntax, file size, and surface rules — they can't design domain structure, write missing tests, or refactor tangled code.
 
-Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">See the side-by-side comparison vs. Cursor, Claude Code, CodeRabbit &amp; linters →</a>
+Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">See the side-by-side comparison vs. Cursor, Devin, CodeRabbit &amp; linters →</a>
 
 ## Imagine…
 
-Copilot, Claude Code, and Cursor look great on a 200-line task — **even when you ask for clean code and tests, they ignore half your rules and print slop as your product grows.** Try shipping **50K+ lines and thousands of tests** with them without drowning in rewrites.
+Copilot, Devin, and Cursor look great on a 200-line task — **even when you ask for clean code and tests, they ignore half your rules and print slop as your product grows.** Try shipping **50K+ lines and thousands of tests** with them without drowning in rewrites.
 
 **Now imagine an agent you can actually trust while you sleep:**
 

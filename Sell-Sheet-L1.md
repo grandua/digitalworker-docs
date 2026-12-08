@@ -11,7 +11,7 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
 **DigitalWorker** is a multi-role **team of AI coding agents** that **builds and evolves clean software of any size at a steady 4–6× speed**. Tight Agile engineering loops — just-enough design, tests, **continuous review and refactoring** — **prevent AI slop and untangle legacy spaghetti**. Start with our **read-only AI code reviewer** on your PRs, run the agent team, or bring in our engineers anytime.
 
 <!--Fast read legend:-->
-<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> people using vibe coding or AI coding agents such as Copilot, Claude Code, or Cursor — tired of babysitting them and cleaning up their slop: developers, founders, product leaders. <strong>Or skip reading — <a href="#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">ask DigitalWorker directly for free</a></strong></small></p>
+<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> people using vibe-coding tools or AI coding agents such as Copilot, Devin, or Cursor — tired of babysitting them and cleaning up their slop: developers, founders, product leaders. <strong>Or skip reading — <a href="#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">ask DigitalWorker directly for free</a></strong></small></p>
 
 <!--CTA bar:-->
 <div class="d-flex flex-wrap flex-items-start mb-1">
@@ -139,7 +139,7 @@ Most AI developer tools either generate code fast without architectural discipli
 
 **Copilot and Claude Code** look great on a 200-line task — **even when you ask them for clean code and tests, they ignore half your rules and print slop at scale.** Try shipping **50K+ lines and 3,000+ tests to prod** with them without drowning in rewrites. **Now imagine an agent you can actually trust while you sleep:**
 
-- **You get the ultimate competitive advantage: you're 4-6x more productive than developers using Copilot or Claude Code**, because AI does ~80% of your work: **53K lines shipped to production in 5 months; ~3K unit tests generated in under 3 months.**
+- **You get the ultimate competitive advantage: you're 4–6× more productive than developers using Copilot or Devin**, because AI does ~80% of your work: **53K lines shipped to production in 5 months; ~3K unit tests generated in under 3 months.**
 - **AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#3-keeping-week-1-velocity-and-fun-past-50k-loc" target="_blank">the same pace at month 11 and 50K+ lines as in week 1</a>.**
 - You tell AI *what* to do — *not how* — and it actually follows your engineering rules through to the end. **No hand-holding through every step.**
 - **You see where the AI is about to go wrong** before it writes a line — **and steer its design decisions upfront before confusion turns into wrong dependencies.**
@@ -231,7 +231,7 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 
 ### How Reviewer and Agent differ (and work together)
 
-**Both share the same review engine — use either on its own:** **DigitalWorker Reviewer** audits pull requests you already created (with Copilot, Claude Code, or by hand), while **DigitalWorker Agent** writes and tests the code first, then runs that same review engine on its own work and fixes findings before opening the PR.
+**Both share the same review engine — use either on its own:** **DigitalWorker Reviewer** audits pull requests you already created (with Copilot, Devin, or by hand), while **DigitalWorker Agent** writes and tests the code first, then runs that same review engine on its own work and fixes findings before opening the PR.
 
 - **DigitalWorker Agent (end-to-end implementation + review):** Takes the ticket, builds and tests in its own Git worktree, runs the same architecture and code-smell review, and refactors before handing you the PR.
 
@@ -444,7 +444,7 @@ In our own production work, **we delivered a greenfield system with approximatel
 
 <details markdown="1"><summary>More reasons not to use it (babysitting AI, debugging, Anemic Domain Models…)</summary>
 
-- You genuinely enjoy babysitting Copilot, Cursor, and Claude Code — a ticket that quietly comes back as a finished pull request would ruin your evening plans
+- You genuinely enjoy babysitting Copilot, Cursor, and Devin — a ticket that quietly comes back as a finished pull request would ruin your evening plans
 - Debuggers are your cardio — stepping through yesterday's AI code beats building tomorrow's feature
 - You would miss the month-three slowdown — at a steady pace your retros would run out of material
 - You are a proud practitioner of the Anemic Domain Model — Martin Fowler called it "a fundamental horror," and you took that as a challenge
@@ -534,7 +534,7 @@ Prefer a Kanban board? DigitalWorker also runs on a private Trello board. Requir
 Want an engineer running the DigitalWorker pipeline on your codebase instead of adopting a new tool yourself? **Working in a demo is not the same as ready for production.** We take on three core engagements:
 
 - **Greenfield at scale:** Ship a real product with week-1 speed on day 1 and past 50K+ lines — without waking up in month 3 to a tangle no one can explain.
-- **AI / vibe-coded app rescue:** Your app built with **Lovable, Bolt, Replit, Cursor, or Claude Code** got you to real users, but every fix now breaks something else or burns through tokens in loops. We pin working behavior in tests first and harden or refactor in place — **no blind rewrite**.
+- **AI / vibe-coded app rescue:** Your app built with **Lovable, Bolt, Replit, Cursor, or Devin** got you to real users, but every fix now breaks something else or burns through tokens in loops. We pin working behavior in tests first and harden or refactor in place — **no blind rewrite**.
 - **Legacy & stalled-velocity modernization (including `.NET` / brownfield systems):** Your codebase fights every change, even after prior dev or agency attempts. We isolate the highest-pain modules first, agree on a clear plan, and ship tested, modular pull requests that shrink the untouchable zone with every merge.
 
 **How it starts:** A **bounded architectural diagnostic** — never an open-ended hourly retainer — leaving you with a plain-English + technical written findings report split into **what is wrong, what is risky, what is urgent, and what can wait**, plus a prioritized remediation plan. From there, we deliver fixes or features in incremental, tested milestone slices you inspect and approve one by one (the same pipeline that shipped our 53K-line production system in 5 months). <a href="mailto:info@agiledigitalworker.com?subject=Done-for-you%20Diagnostic%20%2F%20Delivery" data-cta="email_services" data-location="services_section"><strong>Email info@agiledigitalworker.com</strong></a> with your stack and biggest bottleneck to scope a diagnostic or pilot.
@@ -552,9 +552,9 @@ DigitalWorker Agent prevents and catches AI-generated bad code **both upfront** 
 
 </details>
 
-<details markdown="1"><summary><strong>How is DigitalWorker different from Devin, Cursor, Claude Code, and CodeRabbit?</strong></summary>
+<details markdown="1"><summary><strong>How is DigitalWorker different from Devin, Cursor, Qodo, and CodeRabbit?</strong></summary>
 
-Raw coding agents (**Cursor, Claude Code, Copilot, Devin**) generate code fast without enforcing domain architecture — filling your review queue with procedural sprawl as a repo grows. Downstream reviewers (**CodeRabbit, Qodo**) and static slop linters (**aislop, Codictator**) only inspect or block code *after* it is written and cannot design a Rich Domain Model. **DigitalWorker enforces structure at both ends:** it surfaces upfront architecture and class-design decisions before coding, builds encapsulated domain objects with test-first TDD, and runs a ~100-item architectural review and refactoring pass before opening a PR (or runs that same review read-only on your existing PRs via DigitalWorker Reviewer).
+Raw coding agents (**Cursor, Copilot, Devin**) generate code fast without enforcing domain architecture — filling your review queue with procedural sprawl as a repo grows. Downstream reviewers (**CodeRabbit, Qodo**) and static slop linters (**aislop, Codictator**) only inspect or block code *after* it is written and cannot design a Rich Domain Model. **DigitalWorker enforces structure at both ends:** it surfaces upfront architecture and class-design decisions before coding, builds encapsulated domain objects with test-first TDD, and runs a ~100-item architectural review and refactoring pass before opening a PR (or runs that same review read-only on your existing PRs via DigitalWorker Reviewer).
 
 </details>
 

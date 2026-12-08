@@ -125,7 +125,7 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
 
 Most AI developer tools either generate code fast without architectural discipline, or lint/review code only *after* messy PRs flood your queue. DigitalWorker enforces engineering structure **both upfront** (before code is written) **and during deep architectural review and refactoring**:
 
-| Capability | Raw AI Coding Agents<br>*(Copilot, Cursor, Claude Code, Devin)* | Downstream AI PR Reviewers<br>*(CodeRabbit, Qodo, etc.)* | Static Hook & Slop Linters<br>*(aislop, Codictator, static CI)* | **DigitalWorker**<br>*(Agent + Reviewer + Optional DFY)* |
+| Capability | Raw AI Coding Agents<br>*(Copilot, Cursor, Devin)* | Downstream AI PR Reviewers<br>*(CodeRabbit, Qodo, etc.)* | Static Hook & Slop Linters<br>*(aislop, Codictator, static CI)* | **DigitalWorker**<br>*(Agent + Reviewer + Optional DFY)* |
 |---|---|---|---|---|
 | **Architecture and class design gate before code generation** | Manual, chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — architecture & class design reviewed by AI and surfaced to you in a dry run before code** |
 | **Rich Domain Model & Clean Architecture output** | No — defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (does not generate or enforce domain models) | **Yes — encapsulates data + behavior; reuses existing classes** |
@@ -137,7 +137,7 @@ Most AI developer tools either generate code fast without architectural discipli
 <a id="imagine"></a>
 ## Imagine…
 
-**Copilot and Claude Code** look great on a 200-line task — **even when you ask them for clean code and tests, they ignore half your rules and print slop at scale.** Try shipping **50K+ lines and 3,000+ tests to prod** with them without drowning in rewrites. **Now imagine an agent you can actually trust while you sleep:**
+**Copilot and Devin** look great on a 200-line task — **even when you ask them for clean code and tests, they ignore half your rules and print slop at scale.** Try shipping **50K+ lines and 3,000+ tests to prod** with them without drowning in rewrites. **Now imagine an agent you can actually trust while you sleep:**
 
 - **You get the ultimate competitive advantage: you're 4–6× more productive than developers using Copilot or Devin**, because AI does ~80% of your work: **53K lines shipped to production in 5 months; ~3K unit tests generated in under 3 months.**
 - **AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#3-keeping-week-1-velocity-and-fun-past-50k-loc" target="_blank">the same pace at month 11 and 50K+ lines as in week 1</a>.**

@@ -34,7 +34,7 @@ That creates a compounding business advantage. A disciplined codebase can suppor
 
 ## We Offer 2 Closely Related Products
 
-| | **DigitalWorker PR Reviewer** | **DigitalWorker** (full agent)                                                                                               |
+| | **DigitalWorker PR Reviewer** | **DigitalWorker Agent**                                                                                                      |
 |---|---|------------------------------------------------------------------------------------------------------------------------------|
 | **What it does** | Reviews your pull requests and posts feedback as GitHub reviews — Agile architecture violations such as incorrect layer dependencies and Anemic Domain Model anti-pattern, testability issues, test coverage gaps, and most code smells including code and class duplication | Every part of the software development lifecycle (SDLC): plans, architects, designs classes and UX, implements and tests features, reviews code, fixes issues |
 | **How you use it** | Always-on — every PR and every push is reviewed automatically; optional `@digitalworker review` comment | Create and move Trello cards on your board, or trigger directly via GitHub Issues (`@digitalworker` mention or `digital-worker` label) |
@@ -51,11 +51,11 @@ DigitalWorker PR Reviewer is the simplest, risk-free way to start: it is read-on
 Reviewer and Agent follow the same trial and prepaid pricing policy. Credit is allocated to the customer account identified for that purchase:
 
 - **You pay from a prepaid credit balance.** Usage draws down your balance. When it runs out, work pauses until you add credit.
-- **Every new customer gets a bounded amount of free usage credit.** It makes no difference whether you installed the PR Reviewer GitHub App or onboarded a full DigitalWorker Trello board — the same credit policy applies to you as a customer.
-- **When the credit runs out, we tell you in place.** For PR Reviewer, DigitalWorker posts a comment on the pull request explaining the trial credit is exhausted and how to continue. For full DigitalWorker, the active card is moved to **Blocked** with a comment explaining the same, and new cards are held until credit is added.
+- **Every new customer gets a bounded amount of free usage credit.** It makes no difference whether you installed the PR Reviewer GitHub App or onboarded a DigitalWorker Agent Trello board — the same credit policy applies to you as a customer.
+- **When the credit runs out, we tell you in place.** For PR Reviewer, DigitalWorker posts a comment on the pull request explaining the trial credit is exhausted and how to continue. For DigitalWorker Agent, the active card is moved to **Blocked** with a comment explaining the same, and new cards are held until credit is added.
 - **To add paid credit, use the personalized link in your exhaustion notice.** It already carries your billing reference (`?client_reference_id=`). The generic link is <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="billing">https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602</a>. One link serves **Reviewer and Agent with the same pricing**: you choose your USD prepayment ($5.00 minimum), and usage is priced at model cost plus 20%. Applicable tax does not buy usage; for example, $60 before tax buys $50 of model usage. For **Business Use** (work, commercial or organizational purposes), fill in the business-name field at checkout — you can also add a tax ID; leave them blank for **Personal Use**. If you use the generic link, enter your DigitalWorker billing reference in the optional checkout field so the payment can be matched to your account.
 - **Your purchase tops up your balance automatically.** Once payment succeeds, credit is applied to the customer account identified by your billing reference — no email or manual step is needed for a personalized link. Then request a fresh Reviewer review or GitHub Issues Agent run; for Trello Agent, return the card to its work queue. Payment does not restart work automatically. No reinstall or new onboarding is needed. If a payment arrives without a usable reference, contact <a href="mailto:info@agiledigitalworker.com" data-cta="email_billing" data-location="billing">info@agiledigitalworker.com</a> so we can credit it to your account.
-- **Using both products?** Reviewer and GitHub Issues Agent share the **same prepaid credit pool** when used under the same GitHub customer account: one top-up funds either product, with no separate product balances. Trello credit is allocated separately; GitHub and Trello balances are separate. Make sure the payment identifies the account you want to credit.
+- **Billing pool across products:** Reviewer and GitHub Issues Agent share the **same prepaid credit pool** when used under the same GitHub customer account: one top-up funds either product, with no separate product balances. Trello credit is allocated separately; GitHub and Trello balances are separate. Make sure the payment identifies the account you want to credit.
 
 ---
 ## How to Use DigitalWorker PR Reviewer — read-only reviews without Trello
@@ -63,7 +63,7 @@ Reviewer and Agent follow the same trial and prepaid pricing policy. Credit is a
 The DigitalWorker PR Reviewer is a GitHub App, and it needs no Trello account and no GitHub personal access token (PAT) — a scoped credential that lets a tool act on your repo. 
 Instead of picking up task cards, it reviews your pull requests and posts the result as a normal GitHub review. 
 It is **read-only**: it never modifies your code, pushes commits, edits files, or creates pull requests.
-It runs the same review engine the full DigitalWorker Agent uses on its own work: a ~100-item engineering checklist covering correctness, architecture and standards, code-smell detection, and requirements audit.
+It runs the same review engine DigitalWorker Agent uses on its own work: a ~100-item engineering checklist covering correctness, architecture and standards, code-smell detection, and requirements audit.
 DigitalWorker PR Reviewer is a great way to start simple and in a risk-free way and see if you want to progress to a full featured DigitalWorker.
 
 ### Onboarding - Installing the PR Reviewer on your repository

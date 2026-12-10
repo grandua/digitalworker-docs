@@ -2,7 +2,7 @@
 permalink: /Sell-Sheet-L1/
 redirect_from: /Sell-Sheet-L1.html
 title: "DigitalWorker Technical Case: Clean Architecture AI Agent"
-description: "Catch and prevent AI slop upfront and in review with Rich Domain Models, TDD, and ~100-item checks. Inspect live demo PRs, benchmarks, ZDR, and setup."
+description: "Catch and prevent AI slop upfront and in review with Rich Domain Models, TDD, and ~100-item checks. Inspect live demo PRs, benchmarks, permissions, and setup."
 ---
 
 # DigitalWorker: Clean-Architecture AI Software Engineering — Full Technical Case
@@ -394,7 +394,7 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 
   **The same engine can carry *your* custom instructions — of any length — and make AI execute them almost as if they were code.** Write your process in a <abbr title="a plain-text file with light formatting">Markdown</abbr> file and <a href="mailto:info@agiledigitalworker.com?subject=Custom%20Instruction%20Engine%20Setup" data-cta="email_services" data-location="mid_page"><strong>send it to us</strong></a>; we configure it for you for free. The built-in Clean Architecture and TDD discipline is a replaceable preset, not a cage.
 
-  **Your instructions stay yours.** They run through the same protected engine that guards our own proprietary instruction IP, and **provider-side Zero Data Retention means they are never retained for model training.**
+  **Your instructions stay yours.** They run through the same protected engine that guards our own proprietary instruction IP, and **Zero Data Retention (ZDR)** terms are available under a separate signed ZDR agreement.
 
   </details>
 - **Fits the way you want to work** — No repeated prompting and local setup; tasks run in parallel, decisions ship with the deliverable, managed AI infrastructure, replaceable discipline.
@@ -558,9 +558,9 @@ Raw coding agents (**Cursor, Copilot, Devin**) generate code fast without enforc
 
 </details>
 
-<details markdown="1"><summary><strong>What permissions and data retention (Zero Data Retention) does DigitalWorker require?</strong></summary>
+<details markdown="1"><summary><strong>What permissions and data retention options does DigitalWorker require?</strong></summary>
 
-**DigitalWorker Reviewer** is strictly read-only — it comments on pull requests and has no write access to your repository. **DigitalWorker Agent** works in its own isolated Git worktree and opens pull requests; it **never writes directly to `main`**, you control every merge, and either GitHub App uninstalls in one click. Provider-side **Zero Data Retention (ZDR)** ensures your source code and custom instructions are never retained for model training (when enabled on your org / standard API runs). Need repo-admin or CTO sign-off? <a href="mailto:?subject=Evaluating%20DigitalWorker%20(Read-only%20PR%20Review%20%2F%20Zero%20Data%20Retention)&body=Hi%2C%0A%0AI%27d%20like%20to%20evaluate%20DigitalWorker%20on%20a%20scratch%20repo%20or%20read-only%20PR%20review.%20Key%20security%20details%3A%0A-%20Reviewer%20GitHub%20App%20is%20read-only%20(comments%20only%2C%20zero%20write%20access).%0A-%20Agent%20works%20in%20an%20isolated%20branch%20and%20opens%20PRs%20only%20(never%20pushes%20to%20main).%0A-%20Provider-side%20Zero%20Data%20Retention%20(code%20not%20retained%20for%20model%20training).%0A-%20%2415%20free%20trial%2C%20no%20card%2C%20nothing%20auto-charged%2C%201-click%20uninstall.%0A%0AFull%20technical%20case%3A%20https%3A%2F%2Fagiledigitalworker.com%2FSell-Sheet-L1%2F" data-cta="share_admin_email" data-location="quick_answers"><strong>Forward this 4-bullet summary to your team lead or CTO</strong></a>.
+**DigitalWorker Reviewer** is strictly read-only — it comments on pull requests and has no write access to your repository. **DigitalWorker Agent** works in its own isolated Git worktree and opens pull requests; it **never writes directly to `main`**, you control every merge, and either GitHub App uninstalls in one click. Standard usage routes via managed OpenRouter gateways; **Zero Data Retention (ZDR)** is available under a separate signed ZDR agreement. Need repo-admin or CTO sign-off? <a href="mailto:?subject=Evaluating%20DigitalWorker%20(Read-only%20PR%20Review%20%2F%20Zero%20Data%20Retention)&body=Hi%2C%0A%0AI%27d%20like%20to%20evaluate%20DigitalWorker%20on%20a%20scratch%20repo%20or%20read-only%20PR%20review.%20Key%20security%20details%3A%0A-%20Reviewer%20GitHub%20App%20is%20read-only%20(comments%20only%2C%20zero%20write%20access).%0A-%20Agent%20works%20in%20an%20isolated%20branch%20and%20opens%20PRs%20only%20(never%20pushes%20to%20main).%0A-%20Zero%20Data%20Retention%20(ZDR)%20available%20under%20a%20separate%20signed%20ZDR%20agreement.%0A-%20%2415%20free%20trial%2C%20no%20card%2C%20nothing%20auto-charged%2C%201-click%20uninstall.%0A%0AFull%20technical%20case%3A%20https%3A%2F%2Fagiledigitalworker.com%2FSell-Sheet-L1%2F" data-cta="share_admin_email" data-location="quick_answers"><strong>Forward this 4-bullet summary to your team lead or CTO</strong></a>.
 
 </details>
 
@@ -780,10 +780,10 @@ Follow us: <a href="https://www.linkedin.com/company/2330043" target="_blank" da
         },
         {
           "@type": "Question",
-          "name": "What permissions and data retention (Zero Data Retention) does DigitalWorker require?",
+          "name": "What permissions and data retention options does DigitalWorker require?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "DigitalWorker Reviewer is strictly read-only — it comments on pull requests and has no write access to your repository. DigitalWorker Agent works in its own isolated Git worktree and opens pull requests; it never writes directly to main, you control every merge, and either GitHub App uninstalls in one click. Provider-side Zero Data Retention (ZDR) ensures your source code and custom instructions are never retained for model training."
+            "text": "DigitalWorker Reviewer is strictly read-only — it comments on pull requests and has no write access to your repository. DigitalWorker Agent works in its own isolated Git worktree and opens pull requests; it never writes directly to main, you control every merge, and either GitHub App uninstalls in one click. Standard usage routes via managed OpenRouter gateways; Zero Data Retention (ZDR) is available under a separate signed ZDR agreement."
           }
         },
         {

@@ -223,7 +223,7 @@ When Digital Worker finishes a card:
 ## What You Do Not Need to Do
 
 - **You do not need to install software or configure each developer's machine.** After you answer the three first-time onboarding questions, Digital Worker configures the repository and execution environment.
-- **You do not need to provide an AI model API key or subscription — BYOK ("bring your own key") is not offered.** We provide the AI infrastructure and model routing. Digital Worker routes through dedicated gateways with strict Zero Data Retention (ZDR) guarantees.
+- **You do not need to provide an AI model API key or subscription — BYOK ("bring your own key") is not offered.** We provide the AI infrastructure and model routing. Digital Worker routes through managed model gateways (a separate Zero Data Retention agreement is available on request).
 - **You do not need to run any commands.** All execution is handled by Digital Worker.
 - **You do not need to create branches or pull requests.** Digital Worker creates isolated Git worktrees, commits changes, pushes branches, and opens PRs automatically.
 - **You do not need to monitor the agent in real time.** Results are posted to Trello when the task is done.
@@ -340,7 +340,7 @@ Check the comment on the blocked card for an explanation.
 
 ### Do I need to supply my own AI model API keys (BYOK)?
 
-No. Digital Worker provides all AI infrastructure, model routing, and API keys. Bring-Your-Own-Key (BYOK) is not permitted in order to enforce enterprise Zero Data Retention (ZDR) guarantees and protect proprietary engineering checklists and instructions.
+No. Digital Worker provides all AI infrastructure, model routing, and API keys. Bring-Your-Own-Key (BYOK) is not permitted in order to enforce uniform routing controls and protect proprietary engineering checklists and instructions (a separate Zero Data Retention agreement is available on request).
 
 ### Can I ask Digital Worker questions about how it works?
 

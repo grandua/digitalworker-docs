@@ -27,6 +27,17 @@ description: "Catch and prevent AI slop upfront and in review with Rich Domain M
 
 **Where did the other ~99× go?** Lost at review, in debugging, on the rewrite. **Shipping software was never a typing, compiling, or algorithm contest. It was always about architecture, design, and judgment.** The speed is real; without enforced engineering guardrails — both upfront before coding and during deep architectural review and refactoring — it expires at the first draft. *Here is the full technical case for collecting the rest.*[^agent]
 
+<!--Overview Video:-->
+<table>
+  <tr><th>Overview Video (76 sec) — 4–6× Speed Without Month-3 Slop</th></tr>
+  <tr>
+    <td><video controls preload="metadata" playsinline poster="https://agiledigitalworker.com/Videos/DigitalWorker-PH-Launch-thumb.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de; background: #0d1117;" aria-label="DigitalWorker 76-second overview video"><source src="https://agiledigitalworker.com/Videos/DigitalWorker-PH-Launch.mp4" type="video/mp4"><a href="https://agiledigitalworker.com/Videos/DigitalWorker-PH-Launch.mp4" target="_blank" data-cta="watch_overview_video" data-location="l1_video"><img src="https://agiledigitalworker.com/Videos/DigitalWorker-PH-Launch-thumb.png" width="100%" alt="Watch the 76-second DigitalWorker overview video"></a></video></td>
+  </tr>
+  <tr>
+    <td><strong>Watch: How DigitalWorker Sustains Week-1 Speed Past 50K+ Lines</strong><br><sub>Why raw AI slows down by month three, how DigitalWorker Agent delivers tested Clean-Architecture PRs, why strict encapsulation scales near-linearly (Fowler PoEAA), and how read-only DigitalWorker Reviewer audits existing PRs · <a href="https://agiledigitalworker.com/Videos/DigitalWorker-PH-Launch.mp4" target="_blank" data-cta="open_overview_video_mp4" data-location="l1_video">Open MP4 directly</a></sub></td>
+  </tr>
+</table>
+
 <!--Gallery:-->
 <table data-dw-gallery="Technical Thesis">
   <tr><th colspan="4">Gallery — click any image to enlarge or step through</th></tr>

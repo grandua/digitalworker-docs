@@ -35,6 +35,17 @@ Three ways to use DigitalWorker:
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Devin, Cursor, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Cursor, Devin), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
 
+<!--Overview Video:-->
+<table>
+  <tr><th>Overview Video (76 sec) — 4–6× Speed Without Month-3 Slop</th></tr>
+  <tr>
+    <td><video controls preload="metadata" playsinline poster="./Videos/DigitalWorker-PH-Launch-thumb.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de; background: #0d1117;" aria-label="DigitalWorker 76-second overview video"><source src="./Videos/DigitalWorker-PH-Launch.mp4" type="video/mp4"><a href="./Videos/DigitalWorker-PH-Launch.mp4" target="_blank" data-cta="watch_overview_video" data-location="l0_video"><img src="./Videos/DigitalWorker-PH-Launch-thumb.png" width="100%" alt="Watch the 76-second DigitalWorker overview video"></a></video></td>
+  </tr>
+  <tr>
+    <td><strong>Watch: How DigitalWorker Sustains Week-1 Speed Past 50K+ Lines</strong><br><sub>Why raw AI slows down by month three, how DigitalWorker Agent delivers tested Clean-Architecture PRs, why strict encapsulation scales near-linearly (Fowler PoEAA), and how read-only DigitalWorker Reviewer audits existing PRs · <a href="./Videos/DigitalWorker-PH-Launch.mp4" target="_blank" data-cta="open_overview_video_mp4" data-location="l0_video">Open MP4 directly</a></sub></td>
+  </tr>
+</table>
+
 <!--Gallery:-->
 <table data-dw-gallery="L0 Overview">
   <tr><th colspan="4">Gallery — click any image to enlarge or step through</th></tr>

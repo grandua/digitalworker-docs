@@ -141,6 +141,3 @@ Double-check the findings; your existing AI-agent costs may apply. For your own 
 - See <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="read_full_case" data-location="bottom_cta">all getting-started paths</a> or the <a href="https://agiledigitalworker.com/user-guide/" data-cta="user_guide" data-location="bottom_cta">User Guide</a> for operational setup details.
 
 *Saving the world from instant legacy code.*
-
-© 2026 Agile Design llc. DigitalWorker and its instruction materials are proprietary.
-

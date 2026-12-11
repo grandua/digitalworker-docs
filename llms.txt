@@ -178,14 +178,6 @@ Want to see how it works under the hood — the 20+ year-old architecture princi
 <p class="mb-2"><sub><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="bottom_page">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a></sub></p>
 <p class="mb-2"><sub>Not a public repo admin? Use the no-install PR review above. No GitHub account, devs, or coding background — or need a ZDR agreement? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#objection-answers" target="_blank" data-cta="read_full_case" data-location="bottom_page">See options &amp; turnkey setup &rarr;</a></sub></p>
 
----
-
-Agile Design llc · New York, NY
-
-<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="footer">Done-for-you delivery</a> · <a href="mailto:info@agiledigitalworker.com" data-cta="email_services" data-location="footer">Email us (info@agiledigitalworker.com)</a> · <a href="https://www.linkedin.com/company/agile-design-llc/" target="_blank" data-cta="social_follow" data-location="footer">LinkedIn</a> · <a href="https://agiledigitalworker.com/user-guide/#digital-worker-user-guide" target="_blank" data-cta="user_guide" data-location="footer">User Guide</a> · <a href="https://agiledigitalworker.com/blog/" target="_blank" data-cta="blog" data-location="footer">Engineering Blog</a>
-
-<sub>© 2026 Agile Design llc. DigitalWorker and its proprietary Instruction Engine are protected intellectual property.</sub>
-
 [^topten]: **You don't have to become a top-10% developer — your code does.** Most software still ships as messy, under-tested code with skipped cleanup. DigitalWorker enforces clean design, thorough tests, review, and refactoring on every task — so what you ship clears a top-10% bar even if you never write a line yourself (while experienced engineers steering complex design push it further still). **Typing the code was never the hard part — the design, tests, and discipline behind it were.** The ranking is our expectation from 20 years of development experience and production use — not an independently benchmarked ranking. **Judge it against the [public demo repository](https://github.com/grandua/Digital-Worker-Demo).**
 
 ---
@@ -931,13 +923,3 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
 
 
 **<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Before & After Examples](#default-ai-mess-vs-clean-code) · [Comparison](#how-digitalworker-compares) · [Imagine](#imagine) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
-
----
-
-**Agile Design llc · New York, NY**
-
-<a href="#done-for-you-delivery" data-cta="view_services_dfy" data-location="footer"><strong>Done-for-you delivery</strong></a> · <a href="https://www.linkedin.com/company/agile-design-llc/" target="_blank" data-cta="social_follow" data-location="footer"><strong>Message on LinkedIn</strong></a> · <a href="mailto:info@agiledigitalworker.com" data-cta="email_services" data-location="footer"><strong>Email us</strong></a> · <a href="https://agiledigitalworker.com/" data-cta="back_to_overview" data-location="footer">Executive Overview</a> · <a href="https://agiledigitalworker.com/user-guide/#digital-worker-user-guide" target="_blank" data-cta="user_guide" data-location="footer">User Guide</a> · <a href="https://agiledigitalworker.com/blog/" target="_blank" data-cta="blog" data-location="footer">Engineering Blog</a>
-
-Follow us: <a href="https://www.linkedin.com/company/2330043" target="_blank" data-cta="social_follow" data-location="footer">LinkedIn</a> · <a href="https://www.linkedin.com/groups/40979011/" target="_blank" data-cta="social_follow" data-location="footer">LinkedIn Group</a> · <a href="https://www.facebook.com/pages/Agile-Design-LLC/194844307249816" target="_blank" data-cta="social_follow" data-location="footer">Facebook</a> · <a href="https://twitter.com/AgileDesignLLC" target="_blank" data-cta="social_follow" data-location="footer">X/Twitter</a>
-
-© 2026 Agile Design llc. DigitalWorker and its instruction materials are proprietary.

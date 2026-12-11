@@ -745,16 +745,6 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
 
 **<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Before & After Examples](#default-ai-mess-vs-clean-code) · [Comparison](#how-digitalworker-compares) · [Imagine](#imagine) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
 
----
-
-**Agile Design llc · New York, NY**
-
-<a href="#done-for-you-delivery" data-cta="view_services_dfy" data-location="footer"><strong>Done-for-you delivery</strong></a> · <a href="https://www.linkedin.com/company/agile-design-llc/" target="_blank" data-cta="social_follow" data-location="footer"><strong>Message on LinkedIn</strong></a> · <a href="mailto:info@agiledigitalworker.com" data-cta="email_services" data-location="footer"><strong>Email us</strong></a> · <a href="https://agiledigitalworker.com/" data-cta="back_to_overview" data-location="footer">Executive Overview</a> · <a href="https://agiledigitalworker.com/user-guide/#digital-worker-user-guide" target="_blank" data-cta="user_guide" data-location="footer">User Guide</a> · <a href="https://agiledigitalworker.com/blog/" target="_blank" data-cta="blog" data-location="footer">Engineering Blog</a>
-
-Follow us: <a href="https://www.linkedin.com/company/2330043" target="_blank" data-cta="social_follow" data-location="footer">LinkedIn</a> · <a href="https://www.linkedin.com/groups/40979011/" target="_blank" data-cta="social_follow" data-location="footer">LinkedIn Group</a> · <a href="https://www.facebook.com/pages/Agile-Design-LLC/194844307249816" target="_blank" data-cta="social_follow" data-location="footer">Facebook</a> · <a href="https://twitter.com/AgileDesignLLC" target="_blank" data-cta="social_follow" data-location="footer">X/Twitter</a>
-
-© 2026 Agile Design llc. DigitalWorker and its instruction materials are proprietary.
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

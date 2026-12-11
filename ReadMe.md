@@ -152,14 +152,6 @@ Want to see how it works under the hood — the 20+ year-old architecture princi
 <p class="mb-2"><sub><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="bottom_page">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a></sub></p>
 <p class="mb-2"><sub>Not a public repo admin? Use the no-install PR review above. No GitHub account, devs, or coding background — or need a ZDR agreement? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#objection-answers" target="_blank" data-cta="read_full_case" data-location="bottom_page">See options &amp; turnkey setup &rarr;</a></sub></p>
 
----
-
-Agile Design llc · New York, NY
-
-<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="footer">Done-for-you delivery</a> · <a href="mailto:info@agiledigitalworker.com" data-cta="email_services" data-location="footer">Email us (info@agiledigitalworker.com)</a> · <a href="https://www.linkedin.com/company/agile-design-llc/" target="_blank" data-cta="social_follow" data-location="footer">LinkedIn</a> · <a href="https://agiledigitalworker.com/user-guide/#digital-worker-user-guide" target="_blank" data-cta="user_guide" data-location="footer">User Guide</a> · <a href="https://agiledigitalworker.com/blog/" target="_blank" data-cta="blog" data-location="footer">Engineering Blog</a>
-
-<sub>© 2026 Agile Design llc. DigitalWorker and its proprietary Instruction Engine are protected intellectual property.</sub>
-
 [^topten]: **You don't have to become a top-10% developer — your code does.** Most software still ships as messy, under-tested code with skipped cleanup. DigitalWorker enforces clean design, thorough tests, review, and refactoring on every task — so what you ship clears a top-10% bar even if you never write a line yourself (while experienced engineers steering complex design push it further still). **Typing the code was never the hard part — the design, tests, and discipline behind it were.** The ranking is our expectation from 20 years of development experience and production use — not an independently benchmarked ranking. **Judge it against the [public demo repository](https://github.com/grandua/Digital-Worker-Demo).**
 
 <script type="application/ld+json">

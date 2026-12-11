@@ -26,9 +26,13 @@ Depending on how you use DigitalWorker, we may process:
 
 ---
 
-## 2. Purpose Limitation & No Sale of Data
+## 2. Purpose Limitation, No Model Training & No Sale of Data
 
-We process Personal Data and repository content solely to provide, operate, secure, and bill requested DigitalWorker functionality, prevent abuse/intellectual-property misuse, and respond to support or legal requests. We do **not** sell Personal Data or use Personal Data for third-party advertising.
+We process Personal Data and repository content solely to provide, operate, secure, and bill requested DigitalWorker functionality, prevent abuse/intellectual-property misuse, and respond to support or legal requests.
+
+- **No AI Model Training:** Agile Design LLC does **not** use your prompts, completions/outputs, repository code, pull-request diffs, or GitHub Issues to train, fine-tune, or improve any AI or machine-learning models. *(Upstream third-party model routing and inference providers process task inputs under the terms described in Section 3.)*
+- **Ephemeral Task Execution & Cleanup:** Active repository checkouts, execution containers, and task workspaces are deleted upon task completion (except where temporarily preserved for failure recovery or troubleshooting). DigitalWorker does not maintain a long-term archive of prompts or GitHub Issue payloads; any transient job records or operational logs are deleted when no longer needed for active execution or troubleshooting (and within the 30-day window in Section 4).
+- **No Sale or Ad Sharing:** We do **not** sell Personal Data or use Personal Data or repository content for third-party advertising.
 
 ---
 

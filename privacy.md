@@ -10,7 +10,7 @@ description: "How Agile Design LLC collects, processes, and deletes GitHub, Trel
 **Effective Date:** December 9, 2026  
 **Controller:** Agile Design LLC ("Agile Design", "we", "us") — New York, NY, USA  
 **Contact:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com)  
-**Scope:** **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps and optional Trello workflows, and [https://agiledigitalworker.com](https://agiledigitalworker.com).
+**Scope:** **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps, and optional Trello workflows.
 
 Agile Design LLC is solely responsible for the collection, processing, privacy, security, and integrity of Personal Data collected by DigitalWorker. GitHub, Inc. does not control and is not responsible for Agile Design LLC's handling of data transmitted to DigitalWorker.
 
@@ -23,7 +23,6 @@ Depending on how you use DigitalWorker, we may process:
 1. **GitHub App & Marketplace Data:** GitHub account or organization login, numeric account/installation IDs, account or billing email addresses when GitHub provides them, repository identifiers, granted permissions, Marketplace plan lifecycle events, pull-request diffs/metadata/comments (for read-only Reviewer), and issue/branch/PR content (for Agent).
 2. **Optional Trello Data:** If you connect a Trello workflow, board identifiers, card content, comments, and member identifiers provided via the Trello API.
 3. **Billing References:** If you purchase optional paid credits or services, our payment processor (such as Stripe) provides transaction references, payment status, billing contact details such as customer email, and amounts. We do not receive or store full payment-card numbers.
-4. **Website Telemetry & Direct Communications:** Public documentation pages use website analytics provided by PostHog that may process page views, clicks, session recordings with masked inputs, browser/device metadata, IP or IP-derived approximate location, UTM parameters, and a localStorage analytics identifier (disable in your browser by visiting a page with `?no_track`). Pages also embed Giscus/GitHub Discussions widgets; if you comment, GitHub and Giscus process your GitHub account/profile and comment content under their own terms. Support or business emails sent to [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com) are retained as correspondence.
 
 ---
 
@@ -36,7 +35,7 @@ We process Personal Data and repository content solely to provide, operate, secu
 ## 3. Third-Party Subprocessors, Model Routing & Zero Data Retention (ZDR)
 
 - **LLM Inference Providers:** Prompts, code diffs, and task context are transmitted to third-party AI model routing providers (such as OpenRouter) and downstream inference providers solely to generate reviews, plans, and code changes. **Standard DigitalWorker plans do not include Zero Data Retention (ZDR); any zero-retention routing or contractual ZDR terms apply only under a separate signed ZDR agreement.**
-- **Platform Integrations, Analytics & Hosting:** GitHub, Trello (if used), payment processors, PostHog analytics, and Giscus/GitHub Discussions widgets process data under their own terms and privacy policies. DigitalWorker infrastructure and PostHog analytics are hosted in the **United States**; other subprocessors may process data in the United States or other countries where they operate, as described in their privacy terms.
+- **Platform Integrations & Hosting:** GitHub, Trello (if used), and payment processors process data under their own terms and privacy policies. DigitalWorker infrastructure is hosted in the **United States**; other subprocessors may process data in the United States or other countries where they operate, as described in their privacy terms.
 
 ---
 

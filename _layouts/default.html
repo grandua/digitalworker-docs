@@ -10,7 +10,7 @@
     {% include head-custom.html %}
   </head>
   <body>
-    <div class="container-lg px-3 my-5 markdown-body">
+    <div class="container-lg px-3 mt-5 mb-0 markdown-body">
       {% if site.title and site.title != page.title %}
       <header class="mb-3">
         <a class="f4 text-bold no-underline" href="{{ "/" | relative_url }}">
@@ -27,6 +27,22 @@
       {% endif %}
 
     </div>
+    <footer class="dw-site-footer">
+      <div class="container-lg px-3 dw-site-footer-inner">
+        <p class="dw-site-footer-company">Agile Design llc · New York, NY</p>
+        <nav class="dw-site-footer-nav" aria-label="Footer navigation">
+          <a href="{{ "/Sell-Sheet-L1/" | relative_url }}#done-for-you-delivery" data-cta="view_services_dfy" data-location="footer">Done-for-you delivery</a><span class="dw-site-footer-separator" aria-hidden="true"> · </span>
+          <a href="mailto:info@agiledigitalworker.com" data-cta="email_services" data-location="footer">Email us (info@agiledigitalworker.com)</a><span class="dw-site-footer-separator" aria-hidden="true"> · </span>
+          <a href="https://www.linkedin.com/company/agile-design-llc/" target="_blank" rel="noopener" data-cta="social_follow" data-location="footer">LinkedIn</a><span class="dw-site-footer-separator" aria-hidden="true"> · </span>
+          <a href="{{ "/user-guide/" | relative_url }}" data-cta="user_guide" data-location="footer">User Guide</a><span class="dw-site-footer-separator" aria-hidden="true"> · </span>
+          <a href="{{ "/blog/" | relative_url }}" data-cta="blog" data-location="footer">Engineering Blog</a><span class="dw-site-footer-separator" aria-hidden="true"> · </span>
+          <a href="{{ "/privacy/" | relative_url }}" data-cta="privacy_policy" data-location="footer">Privacy</a><span class="dw-site-footer-separator" aria-hidden="true"> · </span>
+          <a href="{{ "/terms/" | relative_url }}" data-cta="terms_of_service" data-location="footer">Terms</a><span class="dw-site-footer-separator" aria-hidden="true"> · </span>
+          <a href="{{ "/support/" | relative_url }}" data-cta="support" data-location="footer">Support</a>
+        </nav>
+        <p class="dw-site-footer-copy">© 2026 Agile Design llc. DigitalWorker and its proprietary Instruction Engine are protected intellectual property.</p>
+      </div>
+    </footer>
     {% include gallery-carousel.html %}
     {% include email-draft-helper.html %}
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>

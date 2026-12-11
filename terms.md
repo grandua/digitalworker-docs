@@ -28,7 +28,7 @@ Subject to your compliance with this Agreement (and GitHub's Terms of Service an
 
 ## 2. Generative AI Notice, Limitations & Responsibility
 
-- **AI Output & Routing:** The Service uses generative artificial intelligence routed through third-party model routing and inference providers (such as OpenRouter). **Standard plans do not include Zero Data Retention (ZDR); zero-retention routing or contractual ZDR terms require a separate signed ZDR agreement.**
+- **AI Output & Routing:** The Service uses generative artificial intelligence routed through third-party model routing providers (such as OpenRouter) configured with Zero Data Retention (ZDR) enabled for downstream inference endpoints, as described in our [Privacy Policy](/privacy/). **Standard plans do not include Zero Data Retention on DigitalWorker's own systems or custom contractual ZDR commitments, which require a separate signed ZDR agreement.**
 - **Human Review Required:** AI outputs, automated checks, and pull requests are assistive tools only and may contain errors, security issues, or incomplete logic. **You are solely responsible for reviewing, testing, approving, and merging any pull request or acting on any review comment.**
 - **Feedback:** Report errors, bugs, or improper outputs to [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com) or via [GitHub Issues](https://github.com/grandua/Digital-Worker-Demo/issues). To report AI-generated content or app behavior **to GitHub**, use **Report content → Report abuse to GitHub Support** on the generated comment or pull request, or **Report abuse** in the DigitalWorker Marketplace listing sidebar.
 

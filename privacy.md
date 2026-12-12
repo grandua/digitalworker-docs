@@ -8,11 +8,11 @@ description: "How Agile Design LLC collects, processes, and deletes GitHub, Trel
 # Privacy Policy — DigitalWorker
 
 **Effective Date:** December 9, 2026  
-**Controller:** Agile Design LLC ("Agile Design", "we", "us") — New York, NY, USA  
+**Controller:** Agile Design llc ("Agile Design", "we", "us") — New York, NY, USA  
 **Contact:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com)  
 **Scope:** **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps, and optional Trello workflows.
 
-Agile Design LLC is solely responsible for the collection, processing, privacy, security, and integrity of Personal Data collected by DigitalWorker. GitHub, Inc. does not control and is not responsible for Agile Design LLC's handling of data transmitted to DigitalWorker.
+Agile Design llc is solely responsible for the collection, processing, privacy, security, and integrity of Personal Data collected by DigitalWorker. GitHub, Inc. does not control and is not responsible for Agile Design llc's handling of data transmitted to DigitalWorker.
 
 ---
 
@@ -30,7 +30,7 @@ Depending on how you use DigitalWorker, we may process:
 
 We process Personal Data and repository content solely to provide, operate, secure, and bill requested DigitalWorker functionality, prevent abuse/intellectual-property misuse, and respond to support or legal requests.
 
-- **No AI Model Training:** Agile Design LLC does **not** use your prompts, completions/outputs, repository code, pull-request diffs, or GitHub Issues to train, fine-tune, or improve any AI or machine-learning models. *(Upstream third-party model routing and inference providers process task inputs under the terms described in Section 3.)*
+- **No AI Model Training:** Agile Design llc does **not** use your prompts, completions/outputs, repository code, pull-request diffs, or GitHub Issues to train, fine-tune, or improve any AI or machine-learning models. *(Upstream third-party model routing and inference providers process task inputs under the terms described in Section 3.)*
 - **Ephemeral Task Execution & Cleanup:** Active repository checkouts, execution containers, and task workspaces are deleted upon task completion (except where temporarily preserved for failure recovery or troubleshooting). DigitalWorker does not maintain a long-term archive of prompts or GitHub Issue payloads; any transient job records or operational logs are deleted when no longer needed for active execution or troubleshooting (and within the 30-day window in Section 4).
 - **No Sale or Ad Sharing:** We do **not** sell Personal Data or use Personal Data or repository content for third-party advertising.
 
@@ -48,7 +48,7 @@ We process Personal Data and repository content solely to provide, operate, secu
 
 - **Safeguards:** We use HTTPS/TLS in transit, signed webhook verification, scoped GitHub App installation tokens, isolated execution environments, and access controls reasonably designed to protect data against unauthorized access or disclosure.
 - **Stopping Access:** Uninstall either GitHub App anytime via **GitHub Settings > Applications > Installed GitHub Apps > Uninstall** to stop all future repository access immediately.
-- **Deletion of Customer and Personal Data (30 Days):** Temporary task data is deleted when no longer needed for active execution or troubleshooting. Upon Marketplace plan cancellation, GitHub App uninstallation, termination of the relationship, or a deletion request emailed to [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com), Agile Design LLC stops processing and deletes customer data and Personal Data received from GitHub that DigitalWorker stores within **30 days**. This excludes content already posted back into your own GitHub repositories, irreversibly anonymized operational/security records, and financial/legal records required by law.
+- **Deletion of Customer and Personal Data (30 Days):** Temporary task data is deleted when no longer needed for active execution or troubleshooting. Upon Marketplace plan cancellation, GitHub App uninstallation, termination of the relationship, or a deletion request emailed to [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com), Agile Design llc stops processing and deletes customer data and Personal Data received from GitHub that DigitalWorker stores within **30 days**. This excludes content already posted back into your own GitHub repositories, irreversibly anonymized operational/security records, and financial/legal records required by law.
 - **GDPR / UK GDPR / CCPA:** Residents of the EEA, UK, Switzerland, and California may email [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com) to request access, correction, or deletion of Personal Data. Cross-border transfers rely on appropriate contractual safeguards.
 
 ---

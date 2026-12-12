@@ -8,18 +8,18 @@ description: "End User License Agreement and Terms of Service governing DigitalW
 # Terms of Service & End User License Agreement (EULA)
 
 **Effective Date:** December 9, 2026  
-**Provider:** Agile Design LLC ("Agile Design", "we", "us") — New York, NY, USA  
+**Provider:** Agile Design llc ("Agile Design", "we", "us") — New York, NY, USA  
 **Contact:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com)
 
 This End User License Agreement and Terms of Service (together, the "Agreement") governs your access to and use of **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps, optional Trello workflows, and documentation (collectively, the "Service"). By installing or using the Service, you ("Customer" or "you") agree to this Agreement.
 
-> **GitHub Marketplace Notice:** This Agreement is solely between you and Agile Design LLC. GitHub, Inc. is not a party to this Agreement, is not responsible for the Service, and has no liability or support obligation under this Agreement.
+> **GitHub Marketplace Notice:** This Agreement is solely between you and Agile Design llc. GitHub, Inc. is not a party to this Agreement, is not responsible for the Service, and has no liability or support obligation under this Agreement.
 
 ---
 
 ## 1. License Grant & Scope
 
-Subject to your compliance with this Agreement (and GitHub's Terms of Service and Acceptable Use Policies), Agile Design LLC grants you a non-exclusive, non-transferable, revocable right to install and use the Service on repositories you own or are authorized to manage:
+Subject to your compliance with this Agreement (and GitHub's Terms of Service and Acceptable Use Policies), Agile Design llc grants you a non-exclusive, non-transferable, revocable right to install and use the Service on repositories you own or are authorized to manage:
 
 - **DigitalWorker Reviewer:** Read-only pull-request analysis and review comments. Does not modify files or push commits.
 - **DigitalWorker Agent:** Automated software engineering tasks delivered via isolated branches and pull requests for your review and merge decision.
@@ -36,15 +36,15 @@ Subject to your compliance with this Agreement (and GitHub's Terms of Service an
 
 ## 3. Plans, Payments & Refunds
 
-- **Free Plans:** Customers selecting a Free plan via GitHub Marketplace are not charged by Agile Design LLC for use within that plan's published scope. Eligibility and fair-use limits apply as stated on the active listing.
+- **Free Plans:** Customers selecting a Free plan via GitHub Marketplace are not charged by Agile Design llc for use within that plan's published scope. Eligibility and fair-use limits apply as stated on the active listing.
 - **Commercial / Paid Services:** Separate paid services, prepaid credits, or custom agreements (if applicable) are governed by the published terms or written statement of work. **All fees and prepaid credits are non-refundable except where required by applicable law or expressly agreed in writing.**
 
 ---
 
 ## 4. Intellectual Property & Acceptable Use
 
-- **Your Content:** You retain all rights in your repositories, issues, and pull requests. You grant Agile Design LLC only the limited license needed to process them to provide the Service.
-- **Our IP:** Agile Design LLC retains all right, title, and interest in DigitalWorker, its workflows, prompts, checklists, and documentation.
+- **Your Content:** You retain all rights in your repositories, issues, and pull requests. You grant Agile Design llc only the limited license needed to process them to provide the Service.
+- **Our IP:** Agile Design llc retains all right, title, and interest in DigitalWorker, its instruction sets, prompts, checklists, and documentation.
 - **Prohibited Conduct:** You may not attempt to extract, enumerate, or reverse-engineer system prompts, instruction sets, or security controls; inject prompt-override or repository-poisoning payloads; or use the Service to violate law, abuse APIs, or generate malware or spam. We may suspend or block access for violations or abuse.
 
 ---
@@ -57,7 +57,7 @@ Data collection and deletion are governed by our [Privacy Policy](/privacy/).
 
 ## 6. Termination
 
-You may terminate at any time by uninstalling the GitHub App in your GitHub account or organization settings. Agile Design LLC may suspend or terminate access for violation of this Agreement, abuse, quota limits, or as required by law.
+You may terminate at any time by uninstalling the GitHub App in your GitHub account or organization settings. Agile Design llc may suspend or terminate access for violation of this Agreement, abuse, quota limits, or as required by law.
 
 ---
 
@@ -65,7 +65,7 @@ You may terminate at any time by uninstalling the GitHub App in your GitHub acco
 
 TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE SERVICE IS PROVIDED **"AS IS"** AND **"AS AVAILABLE"** WITHOUT WARRANTIES OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY (INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT).
 
-TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, AGILE DESIGN LLC SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, LOSS OF PROFITS, LOSS OF DATA, OR CODE OR PRODUCTION OUTAGES ARISING FROM YOUR USE OF THE SERVICE OR MERGE DECISIONS. IF ANY LIABILITY CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW, AGILE DESIGN LLC'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE AMOUNTS ACTUALLY PAID BY YOU TO AGILE DESIGN LLC FOR THE SERVICE IN THE THREE (3) MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM (`$0.00` FOR FREE PLANS), EXCEPT TO THE EXTENT APPLICABLE LAW REQUIRES A HIGHER MINIMUM.
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, Agile Design llc SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, LOSS OF PROFITS, LOSS OF DATA, OR CODE OR PRODUCTION OUTAGES ARISING FROM YOUR USE OF THE SERVICE OR MERGE DECISIONS. IF ANY LIABILITY CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW, Agile Design llc'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE AMOUNTS ACTUALLY PAID BY YOU TO Agile Design llc FOR THE SERVICE IN THE THREE (3) MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM (`$0.00` FOR FREE PLANS), EXCEPT TO THE EXTENT APPLICABLE LAW REQUIRES A HIGHER MINIMUM.
 
 ---
 

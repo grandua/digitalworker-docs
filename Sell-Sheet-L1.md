@@ -258,6 +258,8 @@ Browse the <a href="https://github.com/grandua/Digital-Worker-Demo" target="_bla
 
 If you read the code like a senior dev, you'll find: methods are short, parameters few, state and behavior live in the same classes, Domain depends on nothing, and coverage is near-complete.
 
+**Mutation testing, not just line coverage:** the Calculator demo's domain logic scores **92.9%** on Stryker.NET (324 mutants killed/survived against 263 unit tests). The MAUI UI shell is not Stryker-measurable (Blazor/Razor unsupported by the tool). Methodology and per-file breakdown: <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="demo_repo" data-location="verify_claims">demo repo</a>.
+
 <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#recorded-demo-results-and-recovery" target="_blank" data-cta="deep_dive" data-location="verify_claims"><strong>See the engineering behind the result</strong></a> — recorded coverage, execution times, human involvement, recovery, and the <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#evaluate-it-against-your-own-standard" target="_blank" data-cta="deep_dive" data-location="verify_claims">balanced inspection prompt &amp; test commands</a> to evaluate the repo with your own AI coding agent. **Everything on this page is observed in our production use — not an independent benchmark; judge it against the repo.**
 
 <!--Gallery: End-to-End Agent Quality Proof-->

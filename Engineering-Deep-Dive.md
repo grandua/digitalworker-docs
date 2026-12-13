@@ -1,6 +1,9 @@
 ---
 permalink: /Engineering-Deep-Dive/
-redirect_from: /Engineering-Deep-Dive.html
+redirect_from:
+  - /Engineering-Deep-Dive.html
+  - /engineering-deep-dive/
+  - /engineering-deep-dive.html
 ---
 
 # DigitalWorker — See the engineering behind the result

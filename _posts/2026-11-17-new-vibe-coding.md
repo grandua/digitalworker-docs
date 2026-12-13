@@ -34,7 +34,7 @@ Ironically, even developers who write procedural handlers all day still enjoy co
 
 This compounds exponentially with codebase size. **In our experience, somewhere past ~2K LOC**, changes start slowing down, and procedural model-less code becomes slower than investing in an object-oriented Rich Domain Model; **past ~10K LOC**, velocity crawls. It happens with any procedural codebase, just much faster with vibe coding because current AI struggles to hold a real domain model across files and duplicates classes far quicker.
 
-Martin Fowler called the Anemic Domain Model ["a fundamental horror... contrary to the basic idea of object-oriented design"](https://martinfowler.com/bliki/AnemicDomainModel.html). Raw AI builds it at industrial speed: you ship fast in week one, then spend month twelve renting your own codebase back from the model one context window at a time.
+Martin Fowler called the Anemic Domain Model ["a fundamental horror... contrary to the basic idea of object-oriented design"](https://martinfowler.com/bliki/AnemicDomainModel.html). Raw AI builds it at industrial speed: the first draft looks fast, but cleanup starts with that draft — by the first review or refactor, you are already renting your own codebase back from the model one context window at a time.
 
 ### "Engineers Don't Read Code Anymore — Why Care?"
 
@@ -42,7 +42,7 @@ Martin Fowler called the Anemic Domain Model ["a fundamental horror... contrary 
 
 Independent data backs up the same wall:
 
-- **Mature-repo slowdown:** Controlled RCTs measure modest raw gains overall (**+26%** tasks, Cui et al., 2025), while experienced developers on their own mature repos were **~19% slower** with AI even when they *believed* they were ~20% faster (METR RCT, 2025).
+- **Mature-repo slowdown:** Three company trials found **26% more tasks completed** with AI assistance. In METR’s early-2025 trial, experienced developers working on familiar repositories took **19% longer per task**, equivalent to about **16% lower throughput**. [See both studies and the DigitalWorker comparison](https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math).
 - **Agent erosion:** *SlopCodeBench* ([`arXiv:2603.24755`](https://www.arxiv.org/pdf/2603.24755)) measured structural erosion worsening in **77%** of iterative agent runs (**2.0×** more eroded, **2.3×** more verbose than human repos).
 - **Defect multiplier:** Low-quality code across 39 proprietary production systems carried **15× more defects** and took **+124% (`~2.2×`) longer** to fix (Tornhill & Borg, *Code Red*, 2022).
 - **Why `CLAUDE.md` gets ignored:** [`anthropics/claude-code#39851`](https://github.com/anthropics/claude-code/issues/39851) shows agents skipping mandatory steps even under explicit `"NEVER skip"` rules. **Passive markdown rules are New Year's resolutions for LLMs**: read enthusiastically on January 1, ignored by sprint three.
@@ -57,9 +57,9 @@ Two things stop the slide if they are really enforced by working instructions ra
 
 And what about the Reddit author's point that some "vibe coded projects held up well **because the developer reviewed everything carefully and maintained discipline** around the output"? By most (or all?) definitions, that is already not vibe coding anymore, and doing so takes **heavy manual effort**. It solves the 12-month maintenance problem, yet with all that manual review, reprompting, and hand-editing you end up roughly **+25% faster with AI at most**, instead of the **2x–10x** speedup people feel when vibe coding.
 
-## 3. Keeping Week-1 Velocity (and Fun) Past 50K+ LOC
+## 3. Keeping Delivery Pace (and Fun) Past 50K+ LOC
 
-Moving that burden out of manual developer review into enforced, **working** automated guardrails **changed the math** for me. Across 50K+ LOC projects, I kept the same commit rate after 12 months as at the start, shipping around 10K LOC and ~1K unit tests per month with under 5% duplicated code. **Test coverage stays close to 100%** (automated via a coverage tool + fix loop in .NET, or a few review/fix passes in other languages). **From the outside, it still looks like vibe coding, yet adding features in *50K+ LOC* at month 12 is as fast and fun as week one**.
+Moving that burden out of manual developer review into enforced, **working** automated guardrails **changed the math** for me. Across 50K+ LOC projects, I kept the same commit rate after 12 months as at the start, shipping around 10K LOC and ~1K unit tests per month with under 5% duplicated code. **Test coverage stays close to 100%** (automated via a coverage tool + fix loop in .NET, or a few review/fix passes in other languages). **From the outside, it still looks like vibe coding, yet adding features in *50K+ LOC* at month 12 stays fast and fun instead of degrading into cleanup**.
 
 In our practice, five concrete gates keep those guardrails working across every task, paired with compiler, test-runner, code-quality, and coverage checks:
 
@@ -80,9 +80,9 @@ At [**Agile Design LLC**](https://agiledigitalworker.com/), we packaged these fi
 Production numbers and small public demos are separate evidence sets:
 
 - **Commercial production codebases (two separate systems):**
-  - **Greenfield commercial app:** **~53,000 LOC** and **~4,000 automated tests** shipped to production in **5 months**.
+  - **Greenfield commercial app:** **~53,000 lines** and **~4,000 automated tests** shipped to production in **5 months**.
   - **Ongoing commercial app:** **~51,000 LOC** sustaining **~85 commits/month** for nearly a year without complexity collapse.
-  - **Token economics:** **>100K LOC** generated over 1 year on **three `$20/month` plans with zero overages**; `<5%` duplication keeps prompts small and test-first TDD cuts rework loops.
+  - **Token economics:** **>100K lines including tests** over 1 year on **three `$20/month` plans with zero overages**; `<5%` duplication keeps prompts small and test-first TDD cuts rework loops.
 - **Inspectable public demos ([`grandua/Digital-Worker-Demo`](https://github.com/grandua/Digital-Worker-Demo)):**
   - **Scientific Calculator** (~2,000 lines across 46 files; **1,040 production LOC + 1,613 test LOC**, **230 domain unit tests**, **`99.6%` line / `95.4%` branch coverage** on domain logic, 4 lines and 15 branches uncovered): `Calculator` encapsulates buffer, memory, history, angle mode, and lockout behind `Press(InputKey)`, with `MathExpression` private inside (no manager or procedural service classes). When external PR review caught bugs missed by our first pass, a follow-up fix card resolved them autonomously.
   - **URL Shortener API** (**209 production LOC + 187 test LOC**, **40 unit tests**): Clean Architecture layers, Entity Framework persistence, and traceable requirements.

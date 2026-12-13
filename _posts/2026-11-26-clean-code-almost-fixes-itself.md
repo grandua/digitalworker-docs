@@ -1,16 +1,16 @@
-﻿---
+---
 title: "Clean Code Almost Fixes Itself (And Today's AI Needs It More Than Humans Do)"
-description: "Why we think AI labs are digging in the wrong direction now — clean code structure, not smarter models, is what makes AI-built software reliable past month three."
+description: "Why we think AI labs are digging in the wrong direction now — clean code structure, not smarter models, is what makes AI-built software reliable as the codebase grows."
 excerpt_separator: <!--more-->
 ---
 
 > **Why we think AI labs are digging in the wrong direction now.**
 
-<p class="f5"><small><strong>Fast read:</strong> read the headings, <strong>bold</strong>, and <em>italic</em> parts only. <strong>Written for:</strong> founders, vibe coders, product leaders, and developers tired of AI-built software breaking past month three — no coding background required.</small></p>
+<p class="f5"><small><strong>Fast read:</strong> read the headings, <strong>bold</strong>, and <em>italic</em> parts only. <strong>Written for:</strong> founders, vibe coders, product leaders, and developers tired of AI-built software breaking as the codebase grows — no coding background required.</small></p>
 
 On Monday morning, you describe an app idea to an AI coding tool. *By lunch, it runs on your screen.* Buttons click, forms save, and you start wondering why companies ever paid engineering teams six figures to build software.
 
-*Three months later, you ask the same AI to add a simple coupon code to checkout.*
+*A few months later, you ask the same AI to add a simple coupon code to checkout.*
 
 **The coupon works, except now customers cannot log in.** You paste the error back into the chat. **Login works again, except invoice totals are off by ten percent.** By Friday afternoon, you are negotiating with a chatbot as if it held your business hostage, burning through usage credits just to get back to where you were on Tuesday.
 
@@ -32,9 +32,9 @@ Trying to build reliable software that way is like *spending billions training a
 
 **Brute-forcing correctness inside messy code runs straight into diminishing returns.** *Every tiny gain in model accuracy costs a fortune in compute and money, yet defects still multiply the moment a real product grows past a weekend prototype.*
 
-<details markdown="1"><summary>Evidence (2023–2026): 19% slower in METR's RCT, +81% duplication across 623M changes (GitClear), Context Rot across 18 models (Chroma), and 96% developer distrust (Sonar)</summary>
+<details markdown="1"><summary>Evidence (2023–2026): 19% longer per task in METR's RCT, +81% duplication across 623M changes (GitClear), Context Rot across 18 models (Chroma), and 96% developer distrust (Sonar)</summary>
 
-The numbers from outside the labs tell the same story. In a 2025 [METR randomized trial](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/), 16 experienced developers worked on their own mature open-source projects, with and without early-2025 AI tools. With AI turned on, they finished tasks **19% slower**, *while believing they had been 20% faster.* Picture a team that feels faster every sprint while the release date keeps sliding.
+The numbers from outside the labs tell the same story. In a 2025 [METR randomized trial](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/), 16 experienced developers worked on their own mature open-source projects, with and without early-2025 AI tools. With AI turned on, they took **19% longer per task**, *while believing they had been 20% faster.* Picture a team that feels faster every sprint while the release date keeps sliding.
 
 Three more data points lean the same way:
 
@@ -99,7 +99,7 @@ If an invoice total comes out wrong, **only the `Invoice` block is allowed to to
 
 - **In 1972, David Parnas** published [a classic paper on software modules](https://doi.org/10.1145/361598.361623), showing with a worked example that *grouping code around separate jobs, each hiding its own details, makes software far easier to change than one long step-by-step flowchart.*
 
-- **Thirty years later, Martin Fowler** sketched the curve below: *step-by-step scripts feel cheaper in week one, then climb steeply in cost as features grow, while self-contained blocks rise gently.* Fowler also warned against the fake version (passive data buckets bossed around by giant outside scripts), which he named the *Anemic Domain Model*, and wrote about ["the fundamental horror"](https://martinfowler.com/bliki/AnemicDomainModel.html) of that pattern.
+- **Thirty years later, Martin Fowler** sketched the curve below: *step-by-step scripts feel cheaper on the first small version, then climb steeply in cost as features grow, while self-contained blocks rise gently.* Fowler also warned against the fake version (passive data buckets bossed around by giant outside scripts), which he named the *Anemic Domain Model*, and wrote about ["the fundamental horror"](https://martinfowler.com/bliki/AnemicDomainModel.html) of that pattern.
 
 ![Effort to enhance vs complexity of domain logic: procedural styles climb steeply while a domain model rises gently](/Sells-Sheet-Images/domain-logic-complexity-chart.svg)
 *Redrawn after Martin Fowler, Patterns of Enterprise Application Architecture (2002). Fowler drew it as a sketch of the trend, not measured data. **Tangled step-by-step scripts get harder with every feature, while self-contained building blocks keep effort steady**.*
@@ -130,7 +130,7 @@ AI models learned from mountains of existing code, and **most existing code is t
 
 *Changing the structure upfront is the obvious win the industry keeps walking past.* It is also why we built **DigitalWorker** at [Agile Design LLC](https://agiledigitalworker.com/?utm_source=blog&utm_campaign=clean-code-almost-fixes-itself) **to put structure first:** *surfacing its plan and proposed building blocks on your ticket before code is written*, then **enforcing engineering rules inside the execution path so the AI cannot drop them mid-task.**
 
-<details markdown="1"><summary>How DigitalWorker enforces structure in practice, plus production numbers (~53K LOC in 5 months, ~85 commits/mo at 51K LOC) and 99.6%-covered public demo receipts</summary>
+<details markdown="1"><summary>How DigitalWorker enforces structure in practice, plus production numbers (~53K LOC by month five, ~85 commits/mo at 51K LOC) and 99.6%-covered public demo receipts</summary>
 
 DigitalWorker turns a plain task ticket into clean building blocks and passing tests before a single change touches your main code:
 
@@ -139,14 +139,14 @@ DigitalWorker turns a plain task ticket into clean building blocks and passing t
 
 We run this process on real production software (keeping our private commercial numbers and small public demos separate):
 
-- **Commercial system #1 (brand-new build):** Shipped to production with **~53,000 lines of code and ~4,000 automated tests in 5 months**.
-- **Commercial system #2 (long-term pace):** A **~51,000-line** codebase sustained **~85 code updates (commits) a month for nearly a year** without slowing down or needing a rewrite.
+- **Greenfield system:** By month five, the codebase contained **~53,000 lines**, including **~4,000 automated tests**.
+- **Commercial system (long-term pace):** A **~51,000-line** codebase sustained **~85 code updates (commits) a month for nearly a year** without slowing down or needing a rewrite.
 - **Cost and duplication:** Across those systems, duplicated code stayed **under 5%**, and over **100,000 lines** were built in a year for **$60 a month** across three $20 AI subscriptions, with zero overage charges.
 - **Inspectable public demo repo (<a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="demo_repo" data-location="blog_proof"><code>grandua/Digital-Worker-Demo</code></a>):** You can read the original task cards, generated code, and fix history yourself. The Scientific Calculator demo (1,040 app lines, 1,613 test lines, 230 automated tests) reached **99.6% line coverage and 95.4% branch coverage** on its business logic (meaning nearly every code line and decision path was tested), all inside self-contained blocks with no procedural "manager" or "service" scripts. When outside reviewers spotted bugs our first pass missed, a single follow-up ticket fixed them autonomously.
 
 </details>
 
-**You do not need to wait for artificial general intelligence to build software that stays fast past month three.** **You need code organized cleanly enough that neither your team nor your AI has to guess what breaks next**, *so the next coupon ships on Tuesday instead of turning into a Friday hostage negotiation.*
+**You do not need to wait for artificial general intelligence to build software that stays fast as the codebase grows.** **You need code organized cleanly enough that neither your team nor your AI has to guess what breaks next**, *so the next coupon ships on Tuesday instead of turning into a Friday hostage negotiation.*
 
 **See what hidden tangling is already in your code:** Run a read-only check on your last messy pull request with <a href="https://github.com/apps/digitalworker-reviewer/installations/new?utm_source=blog&amp;utm_campaign=clean-code-almost-fixes-itself" target="_blank" data-cta="install_reviewer" data-location="blog_bottom"><strong>DigitalWorker Reviewer</strong></a> *(free trial, ~1 minute, never edits your code)*, or paste any public PR link into <a href="https://github.com/grandua/dw-public-reviews/issues/" target="_blank" data-cta="public_mirror_review" data-location="blog_bottom"><code>grandua/dw-public-reviews</code></a> with *zero install*.
 

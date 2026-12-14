@@ -46,6 +46,48 @@ DigitalWorker PR Reviewer is the simplest, risk-free way to start: it is read-on
 
 ---
 
+<a id="encapsulate-cli"></a>
+## Encapsulate CLI — Free Local C# Encapsulation Smell Scanner
+
+**Encapsulate CLI** (`DigitalWorker.EncapsulateCLI`) is a free-to-use, zero-configuration `.NET 10` Roslyn console tool built 100% by DigitalWorker Agent from a single GitHub issue (`Issue #27` → `PR #29`, refined via dogfooding in `PR #33`).
+
+### Why and when to use it
+- **Zero-permission local check:** Run it on any local C# folder or file in seconds—no GitHub App install, no account, and no code uploaded anywhere.
+- **Exposes the first signs of AI-code decay:** Flags **Feature Envy** (methods repeatedly reaching into another object's fields/properties) and **Primitive Obsession** (passing unpacked fields from the same object as separate arguments) with 1-based `(line, column)` positions.
+- **How it fits with DW Reviewer and DW Agent:** Encapsulate CLI checks 2 deterministic C# encapsulation rules locally. When you want the full ~100-item architecture, Rich Domain Model, duplication, and test-gap audit on every PR, use **DigitalWorker PR Reviewer** (read-only, free trial); when you want an agent that builds and refactors clean PRs from tickets, use **DigitalWorker Agent** (free trial).
+
+### Install and run
+
+Prerequisites: [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
+
+```bash
+# Install globally from NuGet
+dotnet tool install -g DigitalWorker.EncapsulateCLI
+
+# Scan current directory recursively, a specific folder, or a single file
+encapsulate .
+encapsulate path/to/src
+encapsulate path/to/File.cs
+```
+
+Or run directly from source in the demo repository:
+
+```bash
+dotnet run --project EncapsulateCli/Encapsulate -- <path>
+```
+
+**Example output** (scanning `HttpClient.cs` in `dotnet/runtime`):
+
+<p><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" target="_blank"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" width="100%" style="max-width: 820px;" alt="Encapsulate CLI output scanning HttpClient.cs in dotnet/runtime and reporting Feature Envy findings"></a></p>
+
+- **Exit codes:** `0` = scan completed (with or without findings); `2` = invalid arguments or missing path.
+- **Rules & limitations:** Scans `.cs` files only (`.vb`/`.fs` skipped); single-threaded, text output only, no auto-fix. Semantic binding uses the runtime's trusted platform assemblies plus the scanned sources—scanning a directory binds sibling `.cs` files, while scanning a single `.cs` file skips unbound types from sibling files. Self-type accesses (e.g., `other.Line` in `CompareTo`) and tuple receivers (`t.Item1`) are excluded. See <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/EncapsulateCli/Encapsulate/README.md" target="_blank">Encapsulate README</a> for full rule details.
+- **License:** Free to use for your own code, local CI/CD pipelines, and local coding-agent skills under the <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/LICENSE" target="_blank">Agile Design LLC Source-Available License</a> (based on PolyForm Internal Use License 1.0.0; no AI model/tool training, no external modification, no redistribution, attribution required on shared outputs).
+
+**Ready for full PR governance or autonomous delivery?** <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="encapsulate_cli">Try a free public PR review (no install)</a> · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="encapsulate_cli">Install DW Reviewer</a> · <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="encapsulate_cli">Install DW Agent</a>.
+
+---
+
 ## Trial Credit and Paid Conversion
 
 Reviewer and Agent follow the same trial and prepaid pricing policy. Credit is allocated to the customer account identified for that purchase:

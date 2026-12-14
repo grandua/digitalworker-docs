@@ -8,11 +8,11 @@ description: "How Agile Design LLC collects, processes, and deletes GitHub, Trel
 # Privacy Policy — DigitalWorker
 
 **Effective Date:** December 9, 2026  
-**Controller:** Agile Design LLC ("Agile Design", "we", "us") — New York, NY, USA  
+**Controller:** Agile Design llc ("Agile Design", "we", "us") — New York, NY, USA  
 **Contact:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com)  
-**Scope:** **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps and optional Trello workflows, and [https://agiledigitalworker.com](https://agiledigitalworker.com).
+**Scope:** **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps, and optional Trello workflows.
 
-Agile Design LLC is solely responsible for the collection, processing, privacy, security, and integrity of Personal Data collected by DigitalWorker. GitHub, Inc. does not control and is not responsible for Agile Design LLC's handling of data transmitted to DigitalWorker.
+Agile Design llc is solely responsible for the collection, processing, privacy, security, and integrity of Personal Data collected by DigitalWorker. GitHub, Inc. does not control and is not responsible for Agile Design llc's handling of data transmitted to DigitalWorker.
 
 ---
 
@@ -23,20 +23,24 @@ Depending on how you use DigitalWorker, we may process:
 1. **GitHub App & Marketplace Data:** GitHub account or organization login, numeric account/installation IDs, account or billing email addresses when GitHub provides them, repository identifiers, granted permissions, Marketplace plan lifecycle events, pull-request diffs/metadata/comments (for read-only Reviewer), and issue/branch/PR content (for Agent).
 2. **Optional Trello Data:** If you connect a Trello workflow, board identifiers, card content, comments, and member identifiers provided via the Trello API.
 3. **Billing References:** If you purchase optional paid credits or services, our payment processor (such as Stripe) provides transaction references, payment status, billing contact details such as customer email, and amounts. We do not receive or store full payment-card numbers.
-4. **Website Telemetry & Direct Communications:** Public documentation pages use website analytics provided by PostHog that may process page views, clicks, session recordings with masked inputs, browser/device metadata, IP or IP-derived approximate location, UTM parameters, and a localStorage analytics identifier (disable in your browser by visiting a page with `?no_track`). Pages also embed Giscus/GitHub Discussions widgets; if you comment, GitHub and Giscus process your GitHub account/profile and comment content under their own terms. Support or business emails sent to [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com) are retained as correspondence.
 
 ---
 
-## 2. Purpose Limitation & No Sale of Data
+## 2. Purpose Limitation, No Model Training & No Sale of Data
 
-We process Personal Data and repository content solely to provide, operate, secure, and bill requested DigitalWorker functionality, prevent abuse/intellectual-property misuse, and respond to support or legal requests. We do **not** sell Personal Data or use Personal Data for third-party advertising.
+We process Personal Data and repository content solely to provide, operate, secure, and bill requested DigitalWorker functionality, prevent abuse/intellectual-property misuse, and respond to support or legal requests.
+
+- **No AI Model Training:** Agile Design llc does **not** use your prompts, completions/outputs, repository code, pull-request diffs, or GitHub Issues to train, fine-tune, or improve any AI or machine-learning models. *(Upstream third-party model routing and inference providers process task inputs under the terms described in Section 3.)*
+- **Ephemeral Task Execution & Cleanup:** Active repository checkouts, execution containers, and task workspaces are deleted upon task completion (except where temporarily preserved for failure recovery or troubleshooting). DigitalWorker does not maintain a long-term archive of prompts or GitHub Issue payloads; any transient job records or operational logs are deleted when no longer needed for active execution or troubleshooting (and within the 30-day window in Section 4).
+- **No Sale or Ad Sharing:** We do **not** sell Personal Data or use Personal Data or repository content for third-party advertising.
 
 ---
 
 ## 3. Third-Party Subprocessors, Model Routing & Zero Data Retention (ZDR)
 
-- **LLM Inference Providers:** Prompts, code diffs, and task context are transmitted to third-party AI model routing providers (such as OpenRouter) and downstream inference providers solely to generate reviews, plans, and code changes. **Standard DigitalWorker plans do not include Zero Data Retention (ZDR); any zero-retention routing or contractual ZDR terms apply only under a separate signed ZDR agreement.**
-- **Platform Integrations, Analytics & Hosting:** GitHub, Trello (if used), payment processors, PostHog analytics, and Giscus/GitHub Discussions widgets process data under their own terms and privacy policies. DigitalWorker infrastructure and PostHog analytics are hosted in the **United States**; other subprocessors may process data in the United States or other countries where they operate, as described in their privacy terms.
+- **Upstream LLM Routing & Inference (ZDR Enabled):** Prompts, code diffs, and task context are transmitted through third-party AI model routing providers (such as OpenRouter) solely to generate reviews, plans, and code changes. DigitalWorker configures OpenRouter with **Zero Data Retention (ZDR)** enabled so requests route only to ZDR-eligible downstream inference endpoints—meaning OpenRouter and participating inference providers are configured not to retain prompts or outputs after processing or use them for model training (subject to operational request metadata and mandatory safety/legal screening under OpenRouter's and the applicable provider's published policies).
+- **DigitalWorker Retention & Contractual ZDR:** On DigitalWorker's own infrastructure, temporary task records and operational data are retained and deleted as described in Sections 2 and 4. **Standard DigitalWorker plans do not include Zero Data Retention on DigitalWorker's own systems or custom contractual ZDR/DPA guarantees, which require a separate signed ZDR agreement.**
+- **Platform Integrations & Hosting:** GitHub, Trello (if used), and payment processors process data under their own terms and privacy policies. DigitalWorker infrastructure is hosted in the **United States**; other subprocessors may process data in the United States or other countries where they operate, as described in their privacy terms.
 
 ---
 
@@ -44,7 +48,7 @@ We process Personal Data and repository content solely to provide, operate, secu
 
 - **Safeguards:** We use HTTPS/TLS in transit, signed webhook verification, scoped GitHub App installation tokens, isolated execution environments, and access controls reasonably designed to protect data against unauthorized access or disclosure.
 - **Stopping Access:** Uninstall either GitHub App anytime via **GitHub Settings > Applications > Installed GitHub Apps > Uninstall** to stop all future repository access immediately.
-- **Deletion of Customer and Personal Data (30 Days):** Temporary task data is deleted when no longer needed for active execution or troubleshooting. Upon Marketplace plan cancellation, GitHub App uninstallation, termination of the relationship, or a deletion request emailed to [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com), Agile Design LLC stops processing and deletes customer data and Personal Data received from GitHub that DigitalWorker stores within **30 days**. This excludes content already posted back into your own GitHub repositories, irreversibly anonymized operational/security records, and financial/legal records required by law.
+- **Deletion of Customer and Personal Data (30 Days):** Temporary task data is deleted when no longer needed for active execution or troubleshooting. Upon Marketplace plan cancellation, GitHub App uninstallation, termination of the relationship, or a deletion request emailed to [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com), Agile Design llc stops processing and deletes customer data and Personal Data received from GitHub that DigitalWorker stores within **30 days**. This excludes content already posted back into your own GitHub repositories, irreversibly anonymized operational/security records, and financial/legal records required by law.
 - **GDPR / UK GDPR / CCPA:** Residents of the EEA, UK, Switzerland, and California may email [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com) to request access, correction, or deletion of Personal Data. Cross-border transfers rely on appropriate contractual safeguards.
 
 ---

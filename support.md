@@ -7,7 +7,7 @@ description: "Contact Agile Design LLC support, troubleshooting links, uninstall
 
 # Support — DigitalWorker
 
-**Operator:** Agile Design LLC — New York, NY, USA  
+**Operator:** Agile Design llc — New York, NY, USA  
 **Support & Inquiries:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com)
 
 ---

@@ -76,6 +76,12 @@ Or run directly from source in the demo repository:
 dotnet run --project EncapsulateCli/Encapsulate -- <path>
 ```
 
+**Using an AI coding agent?** Install the `encapsulate` skill so your local agent automatically scans and refactors Feature Envy and Primitive Obsession:
+
+```bash
+npx skills add grandua/Digital-Worker-Demo --skill encapsulate
+```
+
 **Example output** (scanning `HttpClient.cs` in `dotnet/runtime`):
 
 <p><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" target="_blank"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" width="100%" style="max-width: 820px;" alt="Encapsulate CLI output scanning HttpClient.cs in dotnet/runtime and reporting Feature Envy findings"></a></p>

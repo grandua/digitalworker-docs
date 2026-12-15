@@ -5,21 +5,27 @@ title: "DigitalWorker: Ship 4–6× Faster Than Regular AI on Day One and Pull A
 description: "Ship software 4–6× faster than regular AI on day one—and keep pulling away after 12 months. Tested PRs, free zero-install review, or vibe-code rescue. Proven past 50K+ lines."
 ---
 
-# Ship Software 4–6× Faster Than Regular AI on Day One — and Keep Pulling Away After 12 Months
+<div class="dw-hero-title">
+  <h1>Ship Software <span>4–6× Faster</span> Than Regular AI on Day One — and Keep Pulling Away After 12 Months</h1>
+</div>
 
-**DigitalWorker** is a multi-role **team of AI coding agents** that **builds and evolves clean software of any size — 4–6× faster than regular AI on day one, pulling further ahead by month 12.** <sub><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="header">production-rate math</a></sub> It is built to keep each business rule in one place. Tight Agile engineering loops — just-enough design, test-first implementation, **continuous review and refactoring** — **prevent AI slop and untangle legacy spaghetti**. Start with our **read-only AI code reviewer** on your PRs, run the agent team, or bring in our engineers anytime.
-
-**Proven on real production systems — not toy demos.** One of our developers used the workflow DigitalWorker Agent now automates to build two production systems in one year: **~104K lines and ~6,300 automated tests.** **AI wrote the code and tests — virtually none by hand.**
-
-<!--Fast read legend:-->
-<p class="f5"><small><strong>Fast read:</strong> read the headings and <strong>bold</strong> text. <strong>Written for:</strong> people using vibe-coding tools or AI coding agents such as Copilot, Devin, or Codex — tired of babysitting them and cleaning up their slop: developers, founders, product leaders. <strong>Or skip reading — <a href="./Videos/DW-intro.mp4" target="_blank" data-cta="watch_overview_video" data-location="header">watch our video</a> or <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" target="_blank" data-cta="ask_dw_directly" data-location="header">ask DigitalWorker directly for free</a></strong></small></p>
+<div class="dw-hero-callout">
+  <p><strong>DigitalWorker</strong> is a multi-role team of AI coding agents that builds and evolves clean software of any size — <strong>4–6× faster than regular AI on day one, pulling further ahead by month 12</strong> (<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="header">production-rate math</a>). Tight Agile engineering loops — upfront design, test-first implementation, and continuous ~100-item review and refactoring — keep every business rule in one place and prevent AI slop.</p>
+  <p><strong>Proven on real production systems — not toy demos:</strong> ~104K lines and ~6,300 automated tests across two production systems in one year — <strong>AI wrote the code and tests, virtually none by hand.</strong></p>
+</div>
 
 <!--CTA bar:-->
-<div class="d-flex flex-wrap flex-items-start mb-1">
-  <div class="mr-3 mb-1"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="d-inline-block bg-blue text-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="jump_to_mirror_review" data-location="header"><strong>Get a free PR review — no install</strong></a><br><sub>Paste any public PR URL · architecture &amp; slop findings in minutes · free trial, no card</sub></div>
-  <div class="mr-3 mb-1"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" class="d-inline-block border border-blue text-blue bg-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="view_services_dfy" data-location="header"><strong>Get Done-for-You Delivery</strong></a><br><sub>Stalled AI app or new build · bounded diagnostic first · no blind rewrite</sub></div>
+<div class="dw-cta-grid">
+  <div class="dw-cta-card dw-cta-card--primary">
+    <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_mirror_review" data-location="header">Get a free PR review — no install</a>
+    <span class="dw-cta-sub">Paste any public PR URL · findings in minutes · free trial, no card</span>
+  </div>
+  <div class="dw-cta-card">
+    <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" class="dw-cta-btn dw-cta-btn--secondary" data-cta="view_services_dfy" data-location="header">Get Done-for-You Delivery</a>
+    <span class="dw-cta-sub">Stalled AI app or new build · bounded diagnostic · no blind rewrite</span>
+  </div>
 </div>
-<p class="mb-2"><sub><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="header">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="header">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">Ask DigitalWorker for free</a></sub></p>
+<p class="dw-hero-links"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="header">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="header">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">Ask DigitalWorker for free</a></p>
 
 ---
 *Saving the world from spaghetti code.*

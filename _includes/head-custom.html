@@ -126,6 +126,9 @@
   padding: 13px 16px;
   margin: 12px 0;
 }
+.markdown-body details details {
+  background: #ffffff;
+}
 .markdown-body .dw-accordion-group {
   display: flex;
   flex-direction: column;
@@ -137,17 +140,36 @@
 }
 .markdown-body details summary {
   list-style: none;
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  position: relative;
+  display: block;
+  padding-right: 68px;
   cursor: pointer;
   color: #1f2328;
   font-weight: 600;
   font-size: 14.5px;
   line-height: 1.45;
 }
+.markdown-body details summary:has(.dw-tag) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-right: 0;
+}
 .markdown-body details summary::-webkit-details-marker {
   display: none;
+}
+.markdown-body details summary:not(:has(.dw-chev))::after {
+  content: "Show ▾";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #57606a;
+  font-size: 12px;
+  font-weight: 500;
+}
+.markdown-body details[open] summary:not(:has(.dw-chev))::after {
+  content: "Hide ▴";
 }
 .markdown-body details[open] summary {
   margin-bottom: 12px;

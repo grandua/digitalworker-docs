@@ -50,11 +50,15 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
   </tr>
 </table>
 
+<details markdown="1"><summary><strong>Why raw AI speed is expensive to own (cleanup is needed by minute 10)</strong></summary>
+
 **Fast to ship, expensive to own** — raw AI writes **instant legacy code you end up renting from the model. We remove the expensive part.**
 
 Every AI output is a first draft — **ours becomes real code.** ***No iterative prompting. No babysitting. No cleaning up after the AI.***
 
 **Regular AI speed is fake from the first draft — cleanup is needed by minute 10. At a few thousand lines, raw AI hits the cleanup wall. DigitalWorker removes the compounding cleanup tax** — a feature costs you minutes of steering, not days of herding.
+
+</details>
 
 <!--How It Works in 3 Steps:-->
 <table style="width: 100%; display: table;">
@@ -66,9 +70,13 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
   </tr>
 </table>
 
-- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">DigitalWorker Agent</a> — delegate a full task and get back **clean, modular code you can actually read and explain — at a delivery pace that holds past 50K+ lines** where regular AI agents collapse into slop. Plans and **self-reviews the design before coding** (with an optional quick human sign-off), then runs an enforced ~100-item code review and refactor pass before opening the PR. In **~8 of 10 runs**, nothing structural slips through; the rest takes a 2-minute upfront tweak, not a cleanup weekend. **Like assigning a top-10% engineer[^topten] to a well-scoped task — at AI cost.**
+<details markdown="1"><summary><strong>Compare your 3 options: DW Agent vs. DW Reviewer vs. Done-for-You</strong></summary>
+
+- <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">DigitalWorker Agent</a> — delegate a full task and get back **clean, modular code you can actually read and explain — at a delivery pace that holds past 50K+ lines** where regular AI agents collapse into slop. Plans and **self-reviews the design before coding** (with an optional quick human sign-off), then runs an enforced ~100-item code review and refactor pass before opening the PR. In **~8 of 10 runs**, nothing structural slips through; the rest takes a 2-minute upfront tweak, not a cleanup weekend. **Like assigning a top-10% engineer<sup role="doc-noteref"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#fn:2" target="_blank" class="footnote" rel="footnote">†</a></sup> to a well-scoped task — at AI cost.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Devin, Codex, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Codex, Devin), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
+
+</details>
 
 <!--Gallery:-->
 <table data-dw-gallery="L0 Overview">
@@ -91,6 +99,8 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 <p class="f5"><strong>Want to see default AI mess from real production apps turned into clean code?</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="l0_gallery"><strong>See 3 real-world Before &amp; After examples &rarr;</strong></a></p>
 
 <!--Quickstart Walkthroughs:-->
+<details markdown="1"><summary><strong>Watch the 1–2 minute GitHub App walkthroughs (Reviewer &amp; Agent GIFs)</strong></summary>
+
 <table>
   <tr><th colspan="2">Start in 1–2 Minutes — Full GitHub Flow (Start to Finish)</th></tr>
   <tr>
@@ -103,11 +113,19 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
   </tr>
 </table>
 
+</details>
+
+<details markdown="1"><summary><strong>Why 360× faster AI typing only nets −19% to +26% in controlled studies (15× defect rework)</strong></summary>
+
 ## Why 360× Faster AI Typing Doesn't Ship Software 360× Faster
 
 **AI types 200–500 lines of code in 10–30 seconds** — work that takes a human 1–3 hours (up to **~360× faster**). Yet controlled studies put **real-world AI delivery between 19% slower and 26% faster — not 360×.** In three company trials, developers using AI completed 26% more tasks. In a separate mature-repository study, developers took 19% longer per task.
 
 **Typing first-draft code was never the bottleneck.** Once a real codebase grows, software architecture, integration, review, debugging, and **technical debt** rework eat the schedule. Peer-reviewed production studies show **low-quality code carries 15× more defects** and takes **more than twice as long to resolve** (<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="speed_paradox">see the controlled studies &amp; citations</a>).
+
+</details>
+
+<details markdown="1"><summary><strong>Recognize your project? 8 signs you hit the AI structure wall (whack-a-mole bugs, token burn, babysitting)</strong></summary>
 
 ## When Vibe Coding Hits the Wall — Recognize Your Project?
 
@@ -121,6 +139,14 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 - Telling AI to **stop repeating itself** fails on the next prompt?
 - **Bugs pile up faster than your product grows** — and every month, small changes take longer?
 
+### The AI Code Review & Babysitting Trap
+- **Catching every mistake yourself — or rubber-stamping code you can no longer explain**?
+- Quietly **given up on getting AI to follow real engineering standards**?
+
+Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wall.**
+
+</details>
+
 <!--Encapsulation: Go-Kart vs Modular Car:-->
 <table style="width: 100%; display: table;">
   <tr>
@@ -131,15 +157,11 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
   </tr>
 </table>
 
-### The AI Code Review & Babysitting Trap
-- **Catching every mistake yourself — or rubber-stamping code you can no longer explain**?
-- Quietly **given up on getting AI to follow real engineering standards**?
-
-Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wall.**
-
 ## Bigger Models Won't Fix This — Enforced AI Guardrails Will
 
 **The next frontier model won't fix this** — not the latest Fable or GPT Astra on max thinking.
+
+<details markdown="1"><summary><strong>Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short</strong></summary>
 
 **Raw models learned from billions of lines of mostly messy code and were rewarded** for passing isolated tests — **not keeping a growing product clean over months**. In long-horizon benchmarks (<a href="https://arxiv.org/abs/2603.24755" target="_blank">SlopCodeBench</a>), agent code ended up **2.0× more structurally eroded** and **2.3× more verbose** than 473 human open-source repos. **Stuffing bigger rules files** (`AGENTS.md`/`CLAUDE.md`) into context isn't real **AI guardrails** — it **adds 20%+ token cost without improving task success** (<a href="https://arxiv.org/abs/2602.11988" target="_blank">ETH Zurich</a>).
 
@@ -151,6 +173,8 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 - **Raw AI agents (Copilot, Codex, Devin):** Built for fast first drafts — they don't enforce design before coding or keep structure clean as your app grows.
 - **AI PR reviewers (CodeRabbit, Qodo):** Review *after* the wrong design, dependencies, and tests are already written — they don't enforce Clean Architecture, Rich Domain Models, or the full object-oriented/structural code-smell catalog (nor catch differently re-implemented duplicate classes across the repo), leaving expensive class and test rewrites on your queue.
 - **Static slop linters:** Catch syntax, file size, and surface rules — they can't design domain structure, write missing tests, or refactor tangled code.
+
+</details>
 
 <!--The 3 Levels of AI Coding:-->
 <table style="width: 100%; display: table;">
@@ -210,8 +234,6 @@ Want to see how it works under the hood — the 20+ year-old architecture princi
 </div>
 <p class="dw-hero-links"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="bottom_page">Get a free PR review — no install</a> (public PR URL, minutes) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="bottom_page">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="bottom_page">Ask DigitalWorker for free</a></p>
 <p class="dw-hero-links">Want a zero-install public PR review first? Use the link above. No GitHub account, devs, or coding background — or need a ZDR agreement? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#objection-answers" target="_blank" data-cta="read_full_case" data-location="bottom_page">See options &amp; turnkey setup &rarr;</a></p>
-
-[^topten]: **You don't have to become a top-10% developer — your code does.** Most software still ships as messy, under-tested code with skipped cleanup. DigitalWorker enforces clean design, thorough tests, review, and refactoring on every task — so what you ship clears a top-10% bar even if you never write a line yourself (while experienced engineers steering complex design push it further still). **Typing the code was never the hard part — the design, tests, and discipline behind it were.** The ranking is our expectation from 20 years of development experience and production use — not an independently benchmarked ranking. **Judge it against the [public demo repository](https://github.com/grandua/Digital-Worker-Demo).**
 
 <script type="application/ld+json">
 {

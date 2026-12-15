@@ -109,7 +109,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 **Typing first-draft code was never the bottleneck.** Once a real codebase grows, software architecture, integration, review, debugging, and **technical debt** rework eat the schedule. Peer-reviewed production studies show **low-quality code carries 15× more defects** and takes **more than twice as long to resolve** (<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="speed_paradox">see the controlled studies &amp; citations</a>).
 
-## When Vibe Coding Hits Technical Debt: Recognize Your Project?
+## When Vibe Coding Hits the Wall — Recognize Your Project?
 
 ### The Whack-a-Mole Bug Loop
 - Repeating the **same fix in three places** across AI-written code?
@@ -120,6 +120,16 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 - First drafts that look quick, then cleanup starts almost immediately — and every review, refactor, or attempt to understand the code gets slower?
 - Telling AI to **stop repeating itself** fails on the next prompt?
 - **Bugs pile up faster than your product grows** — and every month, small changes take longer?
+
+<!--Encapsulation: Go-Kart vs Modular Car:-->
+<table style="width: 100%; display: table;">
+  <tr>
+    <td><a href="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" target="_blank" aria-label="Enlarge: Strict Encapsulation — homemade go-kart vs modern modular car"><img src="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="Homemade go-kart with tangled wires vs modern modular car: self-contained modules hiding data and rules allow near-linear scaling"></a></td>
+  </tr>
+  <tr>
+    <td><sub><strong>Size stops being the question.</strong> DigitalWorker builds self-contained modules hiding data and rules — just like a modern modular car instead of a tangled go-kart.</sub></td>
+  </tr>
+</table>
 
 ### The AI Code Review & Babysitting Trap
 - **Catching every mistake yourself — or rubber-stamping code you can no longer explain**?
@@ -142,7 +152,15 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 - **AI PR reviewers (CodeRabbit, Qodo):** Review *after* the wrong design, dependencies, and tests are already written — they don't enforce Clean Architecture, Rich Domain Models, or the full object-oriented/structural code-smell catalog (nor catch differently re-implemented duplicate classes across the repo), leaving expensive class and test rewrites on your queue.
 - **Static slop linters:** Catch syntax, file size, and surface rules — they can't design domain structure, write missing tests, or refactor tangled code.
 
-Want the full research and technical breakdown? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the technical explanation &amp; evidence →</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">See the side-by-side comparison vs. Codex, Devin, CodeRabbit &amp; linters →</a>
+<!--The 3 Levels of AI Coding:-->
+<table style="width: 100%; display: table;">
+  <tr>
+    <td><a href="./Sells-Sheet-Images/Infographics/09-three-levels-ai-coding.png" target="_blank" aria-label="Enlarge: The 3 Levels of AI Coding — Raw AI Agents vs Prompt Rules and Cleanup Skills vs DigitalWorker"><img src="./Sells-Sheet-Images/Infographics/09-three-levels-ai-coding.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="The 3 Levels of AI Coding: Raw AI Agents vs Prompt Rules & Cleanup Skills vs DigitalWorker enforced engineering pipeline"></a></td>
+  </tr>
+  <tr>
+    <td><sub><strong>Want the research &amp; tool-by-tool breakdown?</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the controlled studies &amp; citations &rarr;</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">Compare vs. Codex, Devin, CodeRabbit &amp; linters &rarr;</a></sub></td>
+  </tr>
+</table>
 
 ## Imagine…
 

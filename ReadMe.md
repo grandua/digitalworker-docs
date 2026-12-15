@@ -56,7 +56,16 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 **Regular AI speed is fake from the first draft — cleanup is needed by minute 10. At a few thousand lines, raw AI hits the cleanup wall. DigitalWorker removes the compounding cleanup tax** — a feature costs you minutes of steering, not days of herding.
 
-Three ways to use DigitalWorker:
+<!--How It Works in 3 Steps:-->
+<table style="width: 100%; display: table;">
+  <tr>
+    <td><a href="./Sells-Sheet-Images/Infographics/00-how-dw-works-3-steps.png" target="_blank" aria-label="Enlarge: How DigitalWorker works in 3 steps — Describe the Feature, Approve 2-Min Plan, Merge Clean PR"><img src="./Sells-Sheet-Images/Infographics/00-how-dw-works-3-steps.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="How DigitalWorker works in 3 steps: 1. Describe the Feature in a plain-English GitHub Issue, 2. Approve 2-Min Plan before code exists, 3. Merge Clean PR with ~100 engineering checks passed"></a></td>
+  </tr>
+  <tr>
+    <td><sub><strong>Three ways to use DigitalWorker:</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">Install DW Agent</a> (~2 min) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="elevator_pitch">Install DW Reviewer</a> (~1 min, read-only) · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a></sub></td>
+  </tr>
+</table>
+
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">DigitalWorker Agent</a> — delegate a full task and get back **clean, modular code you can actually read and explain — at a delivery pace that holds past 50K+ lines** where regular AI agents collapse into slop. Plans and **self-reviews the design before coding** (with an optional quick human sign-off), then runs an enforced ~100-item code review and refactor pass before opening the PR. In **~8 of 10 runs**, nothing structural slips through; the rest takes a 2-minute upfront tweak, not a cleanup weekend. **Like assigning a top-10% engineer[^topten] to a well-scoped task — at AI cost.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Devin, Codex, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Codex, Devin), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**

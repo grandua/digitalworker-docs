@@ -316,7 +316,7 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 
 **Both share the same review engine — use either on its own:** **DigitalWorker Reviewer** audits pull requests you already created (with Copilot, Devin, or by hand), while **DigitalWorker Agent** writes and tests the code first, then runs that same review engine on its own work and fixes findings before opening the PR.
 
-- **DigitalWorker Agent (end-to-end implementation + review):** Takes the ticket, builds and tests in its own Git worktree, runs the same architecture and code-smell review, and refactors before handing you the PR.
+- **DigitalWorker Agent (end-to-end implementation + review):** Takes the ticket, builds and tests in its own Git worktree, runs the same architecture and code-smell review, and refactors before handing you the PR. In **~8 of 10 runs**, nothing structural slips through; the rest takes a 2-minute upfront tweak, not a cleanup weekend.
 
   <a href="#4-start-using-it-on-your-repo--github-issues" data-cta="jump_to_agent_setup" data-location="mid_page"><strong>Install the Agent on your repo — ~2 minutes, private, free trial included, no card required.</strong></a> Or watch it work first on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="mid_page">public demo repo</a> — open an issue mentioning `@digitalworker`, no permissions needed on your repos.
 

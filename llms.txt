@@ -56,27 +56,19 @@ _Auto-generated from Docs/docs-map.md, Docs/Sales/Sell-Sheet.md, and Docs/Sales/
 ---
 *Saving the world from spaghetti code.*
 
-<table>
-  <tr><th>Overview Video — 4–6× Faster on Day One, Pulling Away by Month 12</th></tr>
-  <tr>
-    <td><video controls preload="metadata" playsinline width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de; background: #0d1117;" aria-label="DigitalWorker overview video"><source src="./Videos/DW-intro.mp4" type="video/mp4"><a href="./Videos/DW-intro.mp4" target="_blank" data-cta="watch_overview_video" data-location="l0_video">Watch the DigitalWorker overview video (MP4)</a></video></td>
-  </tr>
-  <tr>
-    <td><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br><sub>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="./Videos/DW-intro.mp4" target="_blank" data-cta="open_overview_video_mp4" data-location="l0_video">Open MP4 directly</a></sub></td>
-  </tr>
-</table>
+<div class="dw-section-card">
+  <div class="dw-card-title">Overview Video — 4–6× Faster on Day One, Pulling Away by Month 12</div>
+  <div class="dw-card-media"><video controls preload="metadata" playsinline aria-label="DigitalWorker overview video"><source src="./Videos/DW-intro.mp4" type="video/mp4"><a href="./Videos/DW-intro.mp4" target="_blank" data-cta="watch_overview_video" data-location="l0_video">Watch the DigitalWorker overview video (MP4)</a></video></div>
+  <div class="dw-card-cap"><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="./Videos/DW-intro.mp4" target="_blank" data-cta="open_overview_video_mp4" data-location="l0_video">Open MP4 directly</a></div>
+</div>
 
 
-<table style="width: 100%; display: table;">
-  <tr>
-    <td><a href="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" target="_blank" aria-label="Enlarge: Proven on real production systems — 4-6x+ faster, ~104K LOC and ~6,300 tests, 2+ years without a debugger, under 5% duplication"><img src="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="Proven on real production systems: 4-6x+ faster delivery, ~104K LOC with ~6,300 automated tests, 2+ years debugger-free, and under 5% code duplication"></a></td>
-  </tr>
-  <tr>
-    <td><sub><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_strip">Verify the production-rate math, controlled studies &amp; live demo repo &rarr;</a></sub></td>
-  </tr>
-</table>
+<div class="dw-section-card">
+  <div class="dw-card-media"><a href="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" target="_blank" aria-label="Enlarge: Proven on real production systems — 4-6x+ faster, ~104K LOC and ~6,300 tests, 2+ years without a debugger, under 5% duplication"><img src="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" alt="Proven on real production systems: 4-6x+ faster delivery, ~104K LOC with ~6,300 automated tests, 2+ years debugger-free, and under 5% code duplication"></a></div>
+  <div class="dw-card-cap"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_strip">Verify the production-rate math, controlled studies &amp; live demo repo &rarr;</a></div>
+</div>
 
-<details markdown="1"><summary><strong>Why raw AI speed is expensive to own (cleanup is needed by minute 10)</strong></summary>
+<details markdown="1"><summary><span class="dw-tag">Draft #1</span>Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>
 
 **Fast to ship, expensive to own** — raw AI writes **instant legacy code you end up renting from the model. We remove the expensive part.**
 
@@ -87,16 +79,12 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 </details>
 
 
-<table style="width: 100%; display: table;">
-  <tr>
-    <td><a href="./Sells-Sheet-Images/Infographics/00-how-dw-works-3-steps.png" target="_blank" aria-label="Enlarge: How DigitalWorker works in 3 steps — Describe the Feature, Approve 2-Min Plan, Merge Clean PR"><img src="./Sells-Sheet-Images/Infographics/00-how-dw-works-3-steps.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="How DigitalWorker works in 3 steps: 1. Describe the Feature in a plain-English GitHub Issue, 2. Approve 2-Min Plan before code exists, 3. Merge Clean PR with ~100 engineering checks passed"></a></td>
-  </tr>
-  <tr>
-    <td><sub><strong>Three ways to use DigitalWorker:</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">Install DW Agent</a> (~2 min) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="elevator_pitch">Install DW Reviewer</a> (~1 min, read-only) · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a></sub></td>
-  </tr>
-</table>
+<div class="dw-section-card">
+  <div class="dw-card-media"><a href="./Sells-Sheet-Images/Infographics/00-how-dw-works-3-steps.png" target="_blank" aria-label="Enlarge: How DigitalWorker works in 3 steps — Describe the Feature, Approve 2-Min Plan, Merge Clean PR"><img src="./Sells-Sheet-Images/Infographics/00-how-dw-works-3-steps.png" alt="How DigitalWorker works in 3 steps: 1. Describe the Feature in a plain-English GitHub Issue, 2. Approve 2-Min Plan before code exists, 3. Merge Clean PR with ~100 engineering checks passed"></a></div>
+  <div class="dw-card-cap"><strong>Three ways to use DigitalWorker:</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">Install DW Agent</a> (~2 min) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="elevator_pitch">Install DW Reviewer</a> (~1 min, read-only) · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a></div>
+</div>
 
-<details markdown="1"><summary><strong>Compare your 3 options: DW Agent vs. DW Reviewer vs. Done-for-You</strong></summary>
+<details markdown="1"><summary><span class="dw-tag">Options</span>Compare your 3 options: DW Agent vs. DW Reviewer vs. Done-for-You<span class="dw-chev"></span></summary>
 
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">DigitalWorker Agent</a> — delegate a full task and get back **clean, modular code you can actually read and explain — at a delivery pace that holds past 50K+ lines** where regular AI agents collapse into slop. Plans and **self-reviews the design before coding** (with an optional quick human sign-off), then runs an enforced ~100-item code review and refactor pass before opening the PR. In **~8 of 10 runs**, nothing structural slips through; the rest takes a 2-minute upfront tweak, not a cleanup weekend. **Like assigning a top-10% engineer<sup role="doc-noteref"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#fn:2" target="_blank" class="footnote" rel="footnote">†</a></sup> to a well-scoped task — at AI cost.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Devin, Codex, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
@@ -125,7 +113,9 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 <p class="f5"><strong>Want to see default AI mess from real production apps turned into clean code?</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="l0_gallery"><strong>See 3 real-world Before &amp; After examples &rarr;</strong></a></p>
 
 
-<details markdown="1"><summary><strong>Watch the 1–2 minute GitHub App walkthroughs (Reviewer &amp; Agent GIFs)</strong></summary>
+<div class="dw-accordion-group">
+
+<details markdown="1"><summary><span class="dw-tag">Walkthrough</span>Watch the 1–2 minute GitHub App walkthroughs (Reviewer &amp; Agent GIFs)<span class="dw-chev"></span></summary>
 
 <table>
   <tr><th colspan="2">Start in 1–2 Minutes — Full GitHub Flow (Start to Finish)</th></tr>
@@ -141,7 +131,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 </details>
 
-<details markdown="1"><summary><strong>Why 360× faster AI typing only nets −19% to +26% in controlled studies (15× defect rework)</strong></summary>
+<details markdown="1"><summary><span class="dw-tag">Studies</span>Why 360× faster AI typing only nets −19% to +26% in controlled studies (15× defect rework)<span class="dw-chev"></span></summary>
 
 ## Why 360× Faster AI Typing Doesn't Ship Software 360× Faster
 
@@ -151,7 +141,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 </details>
 
-<details markdown="1"><summary><strong>Recognize your project? 8 signs you hit the AI structure wall (whack-a-mole bugs, token burn, babysitting)</strong></summary>
+<details markdown="1"><summary><span class="dw-tag">Self-Check</span>Recognize your project? 8 signs you hit the AI structure wall (whack-a-mole bugs, token burn, babysitting)<span class="dw-chev"></span></summary>
 
 ## When Vibe Coding Hits the Wall — Recognize Your Project?
 
@@ -173,21 +163,19 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 
 </details>
 
+</div>
 
-<table style="width: 100%; display: table;">
-  <tr>
-    <td><a href="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" target="_blank" aria-label="Enlarge: Strict Encapsulation — homemade go-kart vs modern modular car"><img src="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="Homemade go-kart with tangled wires vs modern modular car: self-contained modules hiding data and rules allow near-linear scaling"></a></td>
-  </tr>
-  <tr>
-    <td><sub><strong>Size stops being the question.</strong> DigitalWorker builds self-contained modules hiding data and rules — just like a modern modular car instead of a tangled go-kart.</sub></td>
-  </tr>
-</table>
+
+<div class="dw-section-card">
+  <div class="dw-card-media"><a href="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" target="_blank" aria-label="Enlarge: Strict Encapsulation — homemade go-kart vs modern modular car"><img src="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" alt="Homemade go-kart with tangled wires vs modern modular car: self-contained modules hiding data and rules allow near-linear scaling"></a></div>
+  <div class="dw-card-cap"><strong>Size stops being the question.</strong> DigitalWorker builds self-contained modules hiding data and rules — just like a modern modular car instead of a tangled go-kart.</div>
+</div>
 
 ## Bigger Models Won't Fix This — Enforced AI Guardrails Will
 
 **The next frontier model won't fix this** — not the latest Fable or GPT Astra on max thinking.
 
-<details markdown="1"><summary><strong>Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short</strong></summary>
+<details markdown="1"><summary><span class="dw-tag">Research</span>Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short<span class="dw-chev"></span></summary>
 
 **Raw models learned from billions of lines of mostly messy code and were rewarded** for passing isolated tests — **not keeping a growing product clean over months**. In long-horizon benchmarks (<a href="https://arxiv.org/abs/2603.24755" target="_blank">SlopCodeBench</a>), agent code ended up **2.0× more structurally eroded** and **2.3× more verbose** than 473 human open-source repos. **Stuffing bigger rules files** (`AGENTS.md`/`CLAUDE.md`) into context isn't real **AI guardrails** — it **adds 20%+ token cost without improving task success** (<a href="https://arxiv.org/abs/2602.11988" target="_blank">ETH Zurich</a>).
 
@@ -203,42 +191,33 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 </details>
 
 
-<table style="width: 100%; display: table;">
-  <tr>
-    <td><a href="./Sells-Sheet-Images/Infographics/09-three-levels-ai-coding.png" target="_blank" aria-label="Enlarge: The 3 Levels of AI Coding — Raw AI Agents vs Prompt Rules and Cleanup Skills vs DigitalWorker"><img src="./Sells-Sheet-Images/Infographics/09-three-levels-ai-coding.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="The 3 Levels of AI Coding: Raw AI Agents vs Prompt Rules & Cleanup Skills vs DigitalWorker enforced engineering pipeline"></a></td>
-  </tr>
-  <tr>
-    <td><sub><strong>Want the research &amp; tool-by-tool breakdown?</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the controlled studies &amp; citations &rarr;</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">Compare vs. Codex, Devin, CodeRabbit &amp; linters &rarr;</a></sub></td>
-  </tr>
-</table>
+<div class="dw-section-card">
+  <div class="dw-card-media"><a href="./Sells-Sheet-Images/Infographics/09-three-levels-ai-coding.png" target="_blank" aria-label="Enlarge: The 3 Levels of AI Coding — Raw AI Agents vs Prompt Rules and Cleanup Skills vs DigitalWorker"><img src="./Sells-Sheet-Images/Infographics/09-three-levels-ai-coding.png" alt="The 3 Levels of AI Coding: Raw AI Agents vs Prompt Rules & Cleanup Skills vs DigitalWorker enforced engineering pipeline"></a></div>
+  <div class="dw-card-cap"><strong>Want the research &amp; tool-by-tool breakdown?</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="why_section">See the controlled studies &amp; citations &rarr;</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#how-digitalworker-compares" target="_blank" data-cta="read_full_case" data-location="why_section">Compare vs. Codex, Devin, CodeRabbit &amp; linters &rarr;</a></div>
+</div>
 
-## Imagine…
-
-Copilot, Devin, and Codex type the first draft fast — **cleanup is needed by minute 10. Even when you ask for clean code and tests, they ignore half your rules and print slop as your product grows.** Try shipping **50K+ lines and thousands of tests** with them without drowning in rewrites.
-
-**Now imagine an agent you can actually trust while you sleep:**
-
-- **Never hit the wall — ship 4–6× faster than regular AI on day one and keep pulling away at month 12**, because DigitalWorker holds its delivery pace past 50K+ lines while regular AI workflows drown in compounding cleanup (**~53K lines by month five, including ~4,000 automated tests**).
-- **Tell AI *what* to build — not *how* — and it follows real engineering standards to the end.** With an **optional upfront check, you can spot where AI is about to go wrong before it writes a line** and steer key choices — with **zero step-by-step hand-holding.**
-- **2+ years without opening a debugger once** — in a DigitalWorker-built (or DigitalWorker-cleaned) codebase, the code stays so modular and well-tested that DigitalWorker **isolates and fixes 100% of those bugs for you.**
-- **Code clean enough that even AI won't break it** — high test coverage protects what works, and **you can actually explain the code you ship without reading it line-by-line.**
-- **Tests that actually catch bugs, not just run code** — the Calculator demo scores **92.9% mutation coverage** on its domain logic (Stryker.NET) (<a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#recorded-demo-results-and-recovery" target="_blank" data-cta="mutation_score" data-location="imagine_section">see the measured result →</a>).
-- **You do not fear the tangled codebase everyone's afraid to touch** — ticket by ticket, **messy vibe-coded or legacy code turns into clean, tested software architecture without breaking what works** (**200–500 lines modernized a day at AI execution cost** — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="imagine_section">see 3 real-world Before &amp; After examples</a>).
-- **You work as an architect and product lead — never an AI babysitter.** Hand off a complex feature and get it back solved, tested, reviewed, and refactored — close enough to ship in a day or two.
-
-Same 40 hours a week. **You don't get your evenings back by typing faster — you get them back when the machine stops needing you.**
-
-**It's not imagination anymore — it's reality. DigitalWorker itself was built this way** — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#2-verify-our-claims--no-account-or-setup-needed" target="_blank" data-cta="verify_claims" data-location="imagine_section">see the receipts and verify our claims →</a>
+<div class="dw-imagine-box">
+  <h2>Imagine…</h2>
+  <p>Copilot, Devin, and Codex type the first draft fast — <strong>cleanup is needed by minute 10. Even when you ask for clean code and tests, they ignore half your rules and print slop as your product grows.</strong> Try shipping <strong>50K+ lines and thousands of tests</strong> with them without drowning in rewrites.</p>
+  <p><strong>Now imagine an agent you can actually trust while you sleep:</strong></p>
+  <ul>
+    <li><strong>Never hit the wall — ship 4–6× faster than regular AI on day one and keep pulling away at month 12</strong>, because DigitalWorker holds its delivery pace past 50K+ lines while regular AI workflows drown in compounding cleanup (<strong>~53K lines by month five, including ~4,000 automated tests</strong>).</li>
+    <li><strong>Tell AI <em>what</em> to build — not <em>how</em> — and it follows real engineering standards to the end.</strong> With an <strong>optional upfront check, you can spot where AI is about to go wrong before it writes a line</strong> and steer key choices — with <strong>zero step-by-step hand-holding.</strong></li>
+    <li><strong>2+ years without opening a debugger once</strong> — in a DigitalWorker-built (or DigitalWorker-cleaned) codebase, the code stays so modular and well-tested that DigitalWorker <strong>isolates and fixes 100% of those bugs for you.</strong></li>
+    <li><strong>Code clean enough that even AI won't break it</strong> — high test coverage protects what works, and <strong>you can actually explain the code you ship without reading it line-by-line.</strong></li>
+    <li><strong>Tests that actually catch bugs, not just run code</strong> — the Calculator demo scores <strong>92.9% mutation coverage</strong> on its domain logic (Stryker.NET) (<a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#recorded-demo-results-and-recovery" target="_blank" data-cta="mutation_score" data-location="imagine_section">see the measured result →</a>).</li>
+    <li><strong>You do not fear the tangled codebase everyone's afraid to touch</strong> — ticket by ticket, <strong>messy vibe-coded or legacy code turns into clean, tested software architecture without breaking what works</strong> (<strong>200–500 lines modernized a day at AI execution cost</strong> — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="imagine_section">see 3 real-world Before &amp; After examples</a>).</li>
+    <li><strong>You work as an architect and product lead — never an AI babysitter.</strong> Hand off a complex feature and get it back solved, tested, reviewed, and refactored — close enough to ship in a day or two.</li>
+  </ul>
+  <p>Same 40 hours a week. <strong>You don't get your evenings back by typing faster — you get them back when the machine stops needing you.</strong></p>
+  <p><strong>It's not imagination anymore — it's reality. DigitalWorker itself was built this way</strong> — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#2-verify-our-claims--no-account-or-setup-needed" target="_blank" data-cta="verify_claims" data-location="imagine_section">see the receipts and verify our claims →</a></p>
+</div>
 
 
-<table style="width: 100%; display: table;">
-  <tr>
-    <td><a href="./Sells-Sheet-Images/Infographics/11-cost-token-reality.png" target="_blank" aria-label="Enlarge: Cost & Token Reality — ~$60/month (~$720/year) for ~104K clean lines and ~6,300 tests, free trial with no card required"><img src="./Sells-Sheet-Images/Infographics/11-cost-token-reality.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="Cost & Token Reality: ~$60/month (~$720/year) in AI inference built ~104K clean lines and ~6,300 tests on year-old models; free trial, prepaid from $5, pauses at $0"></a></td>
-  </tr>
-  <tr>
-    <td><sub><strong>Zero auto-charges:</strong> Free trial with no card required, then prepaid from $5 (model cost + 20%) — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#payment-options" target="_blank" data-cta="payment_options" data-location="cost_reality">see full pricing &amp; billing details &rarr;</a></sub></td>
-  </tr>
-</table>
+<div class="dw-section-card">
+  <div class="dw-card-media"><a href="./Sells-Sheet-Images/Infographics/11-cost-token-reality.png" target="_blank" aria-label="Enlarge: Cost & Token Reality — ~$60/month (~$720/year) for ~104K clean lines and ~6,300 tests, free trial with no card required"><img src="./Sells-Sheet-Images/Infographics/11-cost-token-reality.png" alt="Cost & Token Reality: ~$60/month (~$720/year) in AI inference built ~104K clean lines and ~6,300 tests on year-old models; free trial, prepaid from $5, pauses at $0"></a></div>
+  <div class="dw-card-cap"><strong>Zero auto-charges:</strong> Free trial with no card required, then prepaid from $5 (model cost + 20%) — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#payment-options" target="_blank" data-cta="payment_options" data-location="cost_reality">see full pricing &amp; billing details &rarr;</a></div>
+</div>
 
 ---
 

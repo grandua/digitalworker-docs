@@ -35,7 +35,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 </table>
 
 <!--4-Tile Proof Strip:-->
-<table>
+<table style="width: 100%; display: table;">
   <tr>
     <td><a href="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" target="_blank" aria-label="Enlarge: Proven on real production systems — 4-6x+ faster, ~104K LOC and ~6,300 tests, 2+ years without a debugger, under 5% duplication"><img src="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="Proven on real production systems: 4-6x+ faster delivery, ~104K LOC with ~6,300 automated tests, 2+ years debugger-free, and under 5% code duplication"></a></td>
   </tr>

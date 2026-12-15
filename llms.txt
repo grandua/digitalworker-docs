@@ -88,13 +88,6 @@ Three ways to use DigitalWorker:
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Codex, Devin), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
 
 
-<blockquote>
-  <p><strong>Spot the AI-code encapsulation mess hiding in your C# repo in 10 seconds — free local CLI.</strong></p>
-  <p>Run <strong>Encapsulate CLI</strong> locally to expose Feature Envy and Primitive Obsession — the broken-encapsulation smells that make AI code fight every change. Free for your own code and CI, zero accounts, zero uploads. <em>Built 100% by DigitalWorker Agent from one GitHub issue</em> (<a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="l0_cli_callout"><code>dotnet tool install -g DigitalWorker.EncapsulateCLI</code></a> · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="l0_cli_callout">install &amp; usage guide &rarr;</a>).</p>
-  <p><a href="./Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" target="_blank" aria-label="Enlarge: Encapsulate CLI output on dotnet/runtime HttpClient.cs"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" width="100%" style="max-width: 760px; border-radius: 6px; border: 1px solid #d0d7de;" alt="Encapsulate CLI running on dotnet/runtime HttpClient.cs and reporting Feature Envy findings"></a></p>
-</blockquote>
-
-
 <table data-dw-gallery="L0 Overview">
   <tr><th colspan="4">Gallery — click any image to enlarge or step through</th></tr>
   <tr>

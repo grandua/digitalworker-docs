@@ -23,6 +23,16 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 
 ---
 *Saving the world from spaghetti code.*
+<!--Overview Video:-->
+<table>
+  <tr><th>Overview Video — 4–6× Faster on Day One, Pulling Away by Month 12</th></tr>
+  <tr>
+    <td><video controls preload="metadata" playsinline width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de; background: #0d1117;" aria-label="DigitalWorker overview video"><source src="./Videos/DW-intro.mp4" type="video/mp4"><a href="./Videos/DW-intro.mp4" target="_blank" data-cta="watch_overview_video" data-location="l0_video">Watch the DigitalWorker overview video (MP4)</a></video></td>
+  </tr>
+  <tr>
+    <td><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br><sub>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="./Videos/DW-intro.mp4" target="_blank" data-cta="open_overview_video_mp4" data-location="l0_video">Open MP4 directly</a></sub></td>
+  </tr>
+</table>
 
 <!--4-Tile Proof Strip:-->
 <p><a href="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" target="_blank" aria-label="Enlarge: Proven on real production systems — 4-6x+ faster, ~104K LOC and ~6,300 tests, 2+ years without a debugger, under 5% duplication"><img src="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" width="100%" style="max-width: 820px; border-radius: 6px; border: 1px solid #d0d7de;" alt="Proven on real production systems: 4-6x+ faster delivery, ~104K LOC with ~6,300 automated tests, 2+ years debugger-free, and under 5% code duplication"></a><br><sub><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_strip">Verify the production-rate math, controlled studies &amp; live demo repo &rarr;</a></sub></p>
@@ -37,17 +47,6 @@ Three ways to use DigitalWorker:
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="elevator_pitch">DigitalWorker Agent</a> — delegate a full task and get back **clean, modular code you can actually read and explain — at a delivery pace that holds past 50K+ lines** where regular AI agents collapse into slop. Plans and **self-reviews the design before coding** (with an optional quick human sign-off), then runs an enforced ~100-item code review and refactor pass before opening the PR. In **~8 of 10 runs**, nothing structural slips through; the rest takes a 2-minute upfront tweak, not a cleanup weekend. **Like assigning a top-10% engineer[^topten] to a well-scoped task — at AI cost.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" data-cta="jump_to_reviewer_setup" data-location="elevator_pitch">DigitalWorker Reviewer</a> — runs that **same ~100-item AI code review and architectural audit on your existing pull requests** (Copilot, Devin, Codex, or your team), **catching architecture violations, duplication, and test gaps** before they merge into spaghetti — **read-only, zero write access to your code.**
 - <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" data-cta="view_services_dfy" data-location="elevator_pitch">Done-for-You Delivery</a> — new builds, **vibe code cleanup & rescue** for stalled vibe-coded apps (Lovable, Bolt, Replit, Codex, Devin), or **legacy code** rescues, delivered by an engineer running the same pipeline — **bounded diagnostic first, no blind rewrite.**
-
-<!--Overview Video:-->
-<table>
-  <tr><th>Overview Video — 4–6× Faster on Day One, Pulling Away by Month 12</th></tr>
-  <tr>
-    <td><video controls preload="metadata" playsinline width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de; background: #0d1117;" aria-label="DigitalWorker overview video"><source src="./Videos/DW-intro.mp4" type="video/mp4"><a href="./Videos/DW-intro.mp4" target="_blank" data-cta="watch_overview_video" data-location="l0_video">Watch the DigitalWorker overview video (MP4)</a></video></td>
-  </tr>
-  <tr>
-    <td><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br><sub>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="./Videos/DW-intro.mp4" target="_blank" data-cta="open_overview_video_mp4" data-location="l0_video">Open MP4 directly</a></sub></td>
-  </tr>
-</table>
 
 <!--Encapsulate CLI Magnet:-->
 <blockquote>

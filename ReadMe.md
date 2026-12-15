@@ -180,6 +180,16 @@ Same 40 hours a week. **You don't get your evenings back by typing faster — yo
 
 **It's not imagination anymore — it's reality. DigitalWorker itself was built this way** — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#2-verify-our-claims--no-account-or-setup-needed" target="_blank" data-cta="verify_claims" data-location="imagine_section">see the receipts and verify our claims →</a>
 
+<!--Cost & Token Reality:-->
+<table style="width: 100%; display: table;">
+  <tr>
+    <td><a href="./Sells-Sheet-Images/Infographics/11-cost-token-reality.png" target="_blank" aria-label="Enlarge: Cost & Token Reality — ~$60/month (~$720/year) for ~104K clean lines and ~6,300 tests, free trial with no card required"><img src="./Sells-Sheet-Images/Infographics/11-cost-token-reality.png" width="100%" style="display: block; max-width: 820px; margin: 0 auto; border-radius: 6px; border: 1px solid #d0d7de;" alt="Cost & Token Reality: ~$60/month (~$720/year) in AI inference built ~104K clean lines and ~6,300 tests on year-old models; free trial, prepaid from $5, pauses at $0"></a></td>
+  </tr>
+  <tr>
+    <td><sub><strong>Zero auto-charges:</strong> Free trial with no card required, then prepaid from $5 (model cost + 20%) — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#payment-options" target="_blank" data-cta="payment_options" data-location="cost_reality">see full pricing &amp; billing details &rarr;</a></sub></td>
+  </tr>
+</table>
+
 ---
 
 Building a throwaway weekend demo? Raw AI slop may be acceptable. **Building a real product that has to keep shipping past 50K+ lines without human rewrites? That's what DigitalWorker is built for.**
@@ -188,12 +198,18 @@ Want to see how it works under the hood — the 20+ year-old architecture princi
 
 **See it on your own code in ~60 seconds — zero risk, no card:**
 
-<div class="d-flex flex-wrap flex-items-start mt-2 mb-1">
-  <div class="mr-3 mb-1"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="d-inline-block bg-blue text-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="jump_to_mirror_review" data-location="bottom_page"><strong>Get a PR review — no install</strong></a><br><sub>Paste a public PR URL in a GitHub issue · results are public · no card</sub></div>
-  <div class="mr-3 mb-1"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" class="d-inline-block border border-blue text-blue bg-white text-bold px-3 py-2 rounded-2 no-underline f4" data-cta="view_services_dfy" data-location="bottom_page"><strong>Get Done-for-You Delivery</strong></a><br><sub>Stalled AI app or new build · bounded diagnostic first · no blind rewrite</sub></div>
+<div class="dw-cta-grid">
+  <div class="dw-cta-card dw-cta-card--primary">
+    <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_mirror_review" data-location="bottom_page">Get a PR review — no install</a>
+    <span class="dw-cta-sub">Paste a public PR URL in a GitHub issue · results are public · no card</span>
+  </div>
+  <div class="dw-cta-card">
+    <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" class="dw-cta-btn dw-cta-btn--secondary" data-cta="view_services_dfy" data-location="bottom_page">Get Done-for-You Delivery</a>
+    <span class="dw-cta-sub">Stalled AI app or new build · bounded diagnostic first · no blind rewrite</span>
+  </div>
 </div>
-<p class="mb-2"><sub><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="bottom_page">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="bottom_page">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="bottom_page">Ask DigitalWorker for free</a></sub></p>
-<p class="mb-2"><sub>Not a public repo admin? Use the no-install PR review above. No GitHub account, devs, or coding background — or need a ZDR agreement? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#objection-answers" target="_blank" data-cta="read_full_case" data-location="bottom_page">See options &amp; turnkey setup &rarr;</a></sub></p>
+<p class="dw-hero-links"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="bottom_page">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="bottom_page">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="bottom_page">Ask DigitalWorker for free</a></p>
+<p class="dw-hero-links">Not a public repo admin? Use the no-install PR review above. No GitHub account, devs, or coding background — or need a ZDR agreement? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#objection-answers" target="_blank" data-cta="read_full_case" data-location="bottom_page">See options &amp; turnkey setup &rarr;</a></p>
 
 [^topten]: **You don't have to become a top-10% developer — your code does.** Most software still ships as messy, under-tested code with skipped cleanup. DigitalWorker enforces clean design, thorough tests, review, and refactoring on every task — so what you ship clears a top-10% bar even if you never write a line yourself (while experienced engineers steering complex design push it further still). **Typing the code was never the hard part — the design, tests, and discipline behind it were.** The ranking is our expectation from 20 years of development experience and production use — not an independently benchmarked ranking. **Judge it against the [public demo repository](https://github.com/grandua/Digital-Worker-Demo).**
 

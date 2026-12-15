@@ -17,15 +17,15 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 <!--CTA bar:-->
 <div class="dw-cta-grid">
   <div class="dw-cta-card dw-cta-card--primary">
-    <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_mirror_review" data-location="header">Get a free PR review — no install</a>
-    <span class="dw-cta-sub">Paste any public PR URL · findings in minutes · free trial, no card</span>
+    <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_agent_setup" data-location="header">Install DigitalWorker Agent</a>
+    <span class="dw-cta-sub">~2 min GitHub App setup · free trial, no card</span>
   </div>
   <div class="dw-cta-card">
     <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" class="dw-cta-btn dw-cta-btn--secondary" data-cta="view_services_dfy" data-location="header">Get Done-for-You Delivery</a>
     <span class="dw-cta-sub">Stalled AI app or new build · bounded diagnostic · no blind rewrite</span>
   </div>
 </div>
-<p class="dw-hero-links"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="header">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="header">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">Ask DigitalWorker for free</a></p>
+<p class="dw-hero-links"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="header">Get a free PR review — no install</a> (public PR URL, minutes) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="header">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">Ask DigitalWorker for free</a></p>
 
 ---
 *Saving the world from spaghetti code.*
@@ -196,20 +196,20 @@ Building a throwaway weekend demo? Raw AI slop may be acceptable. **Building a r
 
 Want to see how it works under the hood — the 20+ year-old architecture principle, side-by-side comparison, live code proofs, step-by-step setup, security, and FAQ? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/" target="_blank" data-cta="read_full_case" data-location="bottom_bridge">Read the full technical explanation →</a>
 
-**See it on your own code in ~60 seconds — zero risk, no card:**
+**Try it on your own repo in ~2 minutes — zero risk, no card:**
 
 <div class="dw-cta-grid">
   <div class="dw-cta-card dw-cta-card--primary">
-    <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_mirror_review" data-location="bottom_page">Get a PR review — no install</a>
-    <span class="dw-cta-sub">Paste a public PR URL in a GitHub issue · results are public · no card</span>
+    <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_agent_setup" data-location="bottom_page">Install DigitalWorker Agent</a>
+    <span class="dw-cta-sub">~2 min GitHub App setup · free trial, no card</span>
   </div>
   <div class="dw-cta-card">
     <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#done-for-you-delivery" target="_blank" class="dw-cta-btn dw-cta-btn--secondary" data-cta="view_services_dfy" data-location="bottom_page">Get Done-for-You Delivery</a>
     <span class="dw-cta-sub">Stalled AI app or new build · bounded diagnostic first · no blind rewrite</span>
   </div>
 </div>
-<p class="dw-hero-links"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="bottom_page">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="bottom_page">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="bottom_page">Ask DigitalWorker for free</a></p>
-<p class="dw-hero-links">Not a public repo admin? Use the no-install PR review above. No GitHub account, devs, or coding background — or need a ZDR agreement? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#objection-answers" target="_blank" data-cta="read_full_case" data-location="bottom_page">See options &amp; turnkey setup &rarr;</a></p>
+<p class="dw-hero-links"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="bottom_page">Get a free PR review — no install</a> (public PR URL, minutes) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="bottom_page">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="bottom_page">Ask DigitalWorker for free</a></p>
+<p class="dw-hero-links">Want a zero-install public PR review first? Use the link above. No GitHub account, devs, or coding background — or need a ZDR agreement? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#objection-answers" target="_blank" data-cta="read_full_case" data-location="bottom_page">See options &amp; turnkey setup &rarr;</a></p>
 
 [^topten]: **You don't have to become a top-10% developer — your code does.** Most software still ships as messy, under-tested code with skipped cleanup. DigitalWorker enforces clean design, thorough tests, review, and refactoring on every task — so what you ship clears a top-10% bar even if you never write a line yourself (while experienced engineers steering complex design push it further still). **Typing the code was never the hard part — the design, tests, and discipline behind it were.** The ranking is our expectation from 20 years of development experience and production use — not an independently benchmarked ranking. **Judge it against the [public demo repository](https://github.com/grandua/Digital-Worker-Demo).**
 

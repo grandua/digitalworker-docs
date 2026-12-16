@@ -1,0 +1,29 @@
+﻿name: Check collapsible tracking names
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install HTML parser
+        run: npm install --no-save --no-package-lock node-html-parser@6.1.13
+      - name: Test tracking-name checker
+        run: node --test scripts/check-details-names.test.js
+      - name: Install GitHub Pages dependencies
+        run: gem install github-pages --no-document
+      - name: Build site
+        run: jekyll build
+      - name: Check tracking names
+        run: node scripts/check-details-names.js _site

@@ -42,7 +42,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
   <div class="dw-card-cap"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_strip">Verify the production-rate math, controlled studies &amp; live demo repo &rarr;</a></div>
 </div>
 
-<details data-details-id="why_raw_ai_speed_is_expensive_to_own_cleanup_is_neede" markdown="1"><summary><span class="dw-tag">Draft #1</span>Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>
+<details data-details-id="why_raw_ai_speed_is_expensive_to_own_cleanup_is_needed_by_mi" markdown="1"><summary><span class="dw-tag">Draft #1</span>Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>
 
 **Fast to ship, expensive to own** — raw AI writes **instant legacy code you end up renting from the model. We remove the expensive part.**
 

@@ -5,6 +5,7 @@ url: https://agiledigitalworker.com
 # When blank, _includes/giscus.html falls back cleanly to mailto:info@agiledigitalworker.com.
 tally_feedback_url: ""
 plugins:
+  - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-redirect-from
 defaults:

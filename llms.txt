@@ -68,6 +68,10 @@ _Auto-generated from Docs/docs-map.md, Docs/Sales/Sell-Sheet.md, and Docs/Sales/
   <div class="dw-card-cap"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_strip">Verify the production-rate math, controlled studies &amp; live demo repo &rarr;</a></div>
 </div>
 
+<blockquote style="background: #f6f8fa; border-left: 3px solid #9a6700; border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 18px 0;">
+  <p style="margin: 0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, even frontier models on max thinking default to anti-Agile, architecturally incompetent code. As the mess compounds, every month burns more tokens, more review, and more debugging time. <strong>Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads &rarr;</a></strong></p>
+</blockquote>
+
 <details data-details-id="why_raw_ai_speed_is_expensive_to_own_cleanup_is_needed_by_mi" markdown="1"><summary><span class="dw-tag">Draft #1</span>Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>
 
 **Fast to ship, expensive to own** — raw AI writes **instant legacy code you end up renting from the model. We remove the expensive part.**
@@ -174,6 +178,8 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 ## Bigger Models Won't Fix This — Enforced AI Guardrails Will
 
 **The next frontier model won't fix this** — not the latest Fable or GPT Astra on max thinking.
+
+<p><strong>Left unguarded, they still default to anti-Agile, architecturally incompetent code</strong> — making every next change slower and more expensive, and burning more tokens, review, and debugging time each month. <strong>Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="bigger_models_won_t_fix_this_enforced_ai">read the developer threads &rarr;</a></strong></p>
 
 <details data-details-id="research_tool_breakdown_why_slopcodebench_eth_zu" markdown="1"><summary><span class="dw-tag">Research</span>Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short<span class="dw-chev"></span></summary>
 
@@ -321,6 +327,58 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 - **Guiding AI to convert its spaghetti code and broken architecture takes hard manual labor, technical knowledge, and skill** — reviewing, fixing, re-prompting — not just more AI usage. Every extra pass eats into the time you saved on the first draft.[^3]
 - **<u><big>Slop hurts your AI more than it hurts you: AI reads every line now — clean, encapsulated code is what lets it navigate, reuse, and extend without breaking things; its smaller context window and lower complexity ceiling mean it chokes on mess faster than any human</big></u>**[^6]
 - **AI output stays a first draft forever on its own:** each edit looks consistent in isolation while the whole grows model-less — files without boundaries, dependencies nobody designed — until **you cannot explain your own codebase. You did not write it, you cannot read it: you are renting it from the model.**
+
+<a id="developers-keep-reporting-the-same-pattern"></a>
+### Developers keep reporting the same pattern
+
+<details open data-details-id="developers_keep_reporting_the_same_pattern" markdown="1"><summary><span class="dw-tag">Market evidence</span> Cost, messy architecture, review burden, and slower changes — in developers' own threads<span class="dw-chev"></span></summary>
+
+These threads are **market evidence, not controlled studies.** Across Reddit, Hacker News, and GitHub, developers independently report the same compounding costs: fragile architecture, review overload, slower changes, endless debugging, and rising token or subscription bills. *(Engagement counts are approximate and may change.)*
+
+#### Messy architecture, fragile code, and the maintenance cliff
+
+| Discussion | What developers report | Popularity / recency |
+|---|---|---|
+| <a href="https://news.ycombinator.com/item?id=50438318" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">AI usage generates a fragile codebase</a> | Brittle, overfitted AI code; duplicated policy; localized fixes that break when anything around them changes. | 648 points / 624 comments; Nov 2026 |
+| <a href="https://news.ycombinator.com/item?id=50895419" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Technical Review at Oxide</a> | Comments explicitly name bad abstraction choices, sprawling complexity, trial-and-error programming, and compounding technical debt. | 513 points / 181 comments; Dec 2026 |
+| <a href="https://www.reddit.com/r/vibecoding/comments/1tfpdvt/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Vibe coding feels amazing until an experienced developer reviews your code</a> | Author says the first draft looked fast until an experienced developer reviewed it and exposed hidden architecture, state-management, and folder-structure defects. | 616 upvotes / 380 comments; May 2026 |
+| <a href="https://www.reddit.com/r/webdev/comments/1vnx44m/has_anyone_actually_maintained_a_vibe_coded/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Has anyone actually maintained a vibe coded code-base</a> | Maintenance cliff: dependencies added because the model suggested them, inconsistent patterns, and decisions nobody can explain. | 268 upvotes / 130 comments; Aug 2026 |
+| <a href="https://www.reddit.com/r/ClaudeAI/comments/1vxtnrd/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Claude Code writes working code, but the architecture is often messy</a> | Working output with messy architecture; comments independently prescribe upfront design, modularization, and mechanical enforcement. | 23 upvotes / 48 comments; Aug 2026 |
+
+#### Cost, token burn, and paying more
+
+| Discussion | What developers report | Popularity / recency |
+|---|---|---|
+| <a href="https://www.reddit.com/r/ClaudeCode/comments/1ym6r1o/paying_nearly_100month_for_an_increasingly/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Paying nearly €100/month for an increasingly unusable experience</a> | Tasks that used to take minutes now take hours; repeated corrections; the author considers a cheaper competing model. | ~148 upvotes / 83 comments; Dec 2026 |
+| <a href="https://github.com/anthropics/claude-code/issues/116200" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Usage limits reached much faster since Dec 10, 2026 with parallel agents and subagents</a> | Same workload suddenly burns through usage limits much faster; multiple users report the same pattern. | Opened Dec 10, 2026; active through Dec 17 |
+| <a href="https://github.com/anthropics/claude-code/issues/38335" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Claude Max plan session limits exhausted abnormally fast since March 23, 2026</a> | Users report the same workload consuming 80–100% of quota in one go, with hundreds of confirmations. | 477+ thumbs-up; opened Mar 2026 |
+| <a href="https://www.reddit.com/r/ClaudeAI/comments/1vy5ayu/has_anyone_migrated_from_claude_max_x20_to_claude/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Has anyone migrated from Claude Max x20 to Claude Teams/Enterprise?</a> | Heavy user reports monthly token use spiking and pressure toward higher monthly spend. | 8 upvotes / 34 comments; Aug 2026 |
+
+#### Slower delivery, review burden, and defect cleanup
+
+| Discussion | What developers report | Popularity / recency |
+|---|---|---|
+| <a href="https://news.ycombinator.com/item?id=50538303" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Harvard researchers find AI coding agents shifted the bottleneck to code review</a> | Generation speed moves cost into review and human understanding instead of eliminating it. | 334 points / 471 comments; Nov 2026 |
+| <a href="https://news.ycombinator.com/item?id=45588283" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">I am a programmer, not a rubber-stamp that approves Copilot generated code</a> | LLM code pushes review and maintenance burden downstream; velocity gained by the author is lost by the next maintainer. | 239 points / 280 comments; Oct 2025 |
+| <a href="https://news.ycombinator.com/item?id=47401734" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Speed at the cost of quality: Study of use of Cursor AI in open source projects</a> | Study of Cursor AI on open-source repos: short-term speed gains traded off against rising code complexity and diminishing velocity. | 148 points / 81 comments; Mar 2026 |
+| <a href="https://news.ycombinator.com/item?id=41315138" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">I'm tired of fixing customers' AI generated code</a> | Evergreen cleanup thread: customers bring AI-generated code that looks plausible but needs expert repair. | 541 points / 330 comments; Aug 2024 |
+| <a href="https://www.reddit.com/r/dotnet/comments/1u7qal2/aigenerated_code_is_showing_up_in_prs_and_nobody/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">AI-generated code is showing up in PRs and nobody can answer the most basic review question</a> | .NET developers cannot tell why files were touched; mismatched PR descriptions slow every merge. | 66 upvotes / 39 comments; Jun 2026 |
+
+<details data-details-id="even_more_ai_slop_discussions" markdown="1"><summary><span class="dw-tag">More threads</span> 5 more developer discussions (comprehension debt, spaghetti code, scaling walls)<span class="dw-chev"></span></summary>
+
+| Discussion | What developers report | Popularity / recency |
+|---|---|---|
+| <a href="https://news.ycombinator.com/item?id=45423917" target="_blank" data-cta="external_discussion_thread" data-location="even_more_ai_slop_discussions">Comprehension debt: A ticking time bomb of LLM-generated code</a> | Teams lose the mental model of software they did not write and cannot safely change what they no longer understand. | 532 points / 338 comments; Sep 2025 |
+| <a href="https://www.reddit.com/r/Anthropic/comments/1rnc7ta/anyone_else_suddenly_hitting_claude_limits_much/" target="_blank" data-cta="external_discussion_thread" data-location="even_more_ai_slop_discussions">Anyone else suddenly hitting Claude limits much faster than usual despite being on Max?</a> | Users report hitting limits after only a few prompts and changing work patterns because quota drains faster. | ~50 upvotes / 40 comments; Mar 2026 |
+| <a href="https://www.reddit.com/r/ClaudeCode/comments/1twglng/" target="_blank" data-cta="external_discussion_thread" data-location="even_more_ai_slop_discussions">Conspiracy theory: Claude prefers to write spaghetti code</a> | Duplicated code across many places and symptom-level fixes instead of root-cause repair. | Jun 2026 |
+| <a href="https://www.reddit.com/r/ExperiencedDevs/comments/1q9la70/" target="_blank" data-cta="external_discussion_thread" data-location="even_more_ai_slop_discussions">The flood of AI-generated slop is just inevitable</a> | Experienced developers discuss PRs full of slop and the verification gap when reviewers cannot critically evaluate code they do not understand. | Jan 2026 |
+| <a href="https://www.reddit.com/r/ClaudeAI/comments/1umfnu3/my_codebase_has_grown_larger_than_i_can_handle/" target="_blank" data-cta="external_discussion_thread" data-location="even_more_ai_slop_discussions">My codebase has grown larger than I can handle</a> | A fast-moving solo builder hits the comprehension and architecture wall; comments recommend domain boundaries, guardrails, documentation, and experienced human review. | 8 upvotes / 78 comments; Jul 2026 |
+
+</details>
+
+*Recognize your own codebase? [See how DigitalWorker prevents this &rarr;](#the-solution-what-we-claim-as-possible) or [try it free on your repo &rarr;](#getting-started--four-ways-in).*
+
+</details>
 
 <details data-details-id="see_all_underlying_engineering_evidence" markdown="1"><summary>See all underlying engineering evidence</summary>
 

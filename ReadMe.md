@@ -42,6 +42,10 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
   <div class="dw-card-cap"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_strip">Verify the production-rate math, controlled studies &amp; live demo repo &rarr;</a></div>
 </div>
 
+<blockquote style="background: #f6f8fa; border-left: 3px solid #9a6700; border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 18px 0;">
+  <p style="margin: 0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, even frontier models on max thinking default to anti-Agile, architecturally incompetent code. As the mess compounds, every month burns more tokens, more review, and more debugging time. <strong>Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads &rarr;</a></strong></p>
+</blockquote>
+
 <details data-details-id="why_raw_ai_speed_is_expensive_to_own_cleanup_is_needed_by_mi" markdown="1"><summary><span class="dw-tag">Draft #1</span>Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>
 
 **Fast to ship, expensive to own** — raw AI writes **instant legacy code you end up renting from the model. We remove the expensive part.**
@@ -148,6 +152,8 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 ## Bigger Models Won't Fix This — Enforced AI Guardrails Will
 
 **The next frontier model won't fix this** — not the latest Fable or GPT Astra on max thinking.
+
+<p><strong>Left unguarded, they still default to anti-Agile, architecturally incompetent code</strong> — making every next change slower and more expensive, and burning more tokens, review, and debugging time each month. <strong>Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="bigger_models_won_t_fix_this_enforced_ai">read the developer threads &rarr;</a></strong></p>
 
 <details data-details-id="research_tool_breakdown_why_slopcodebench_eth_zu" markdown="1"><summary><span class="dw-tag">Research</span>Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short<span class="dw-chev"></span></summary>
 

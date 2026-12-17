@@ -191,6 +191,20 @@ Digital Worker supports two task-management options:
    - `dw-done` — task completed successfully; summary and pull request link posted in a comment.
    - `dw-blocked` — task denied, failed, or blocked; reason posted where publication is possible.
 
+#### 3. Repository data retention (ZDR)
+
+During GitHub Issues onboarding you choose how long Digital Worker keeps this repository's local data:
+
+| Choice | Mode | Behavior |
+| --- | --- | --- |
+| `1` | Keep clone (no ZDR, default) | The clone, worktrees and logs stay on the host for reuse and failure recovery. Fastest — later tasks reuse the existing clone. |
+| `2` | ZDR after success | After each successful task, Digital Worker deletes the local clone, all worktrees (including other issues' unfinished work), logs, uploaded files, and its transient job/onboarding records for this repository. |
+| `3` | ZDR strict | Same deletion, but after every task outcome — success or failure. Resume is disabled for failed tasks, and on failure details are limited to what was posted on your issue; internal diagnostic artifacts are not retained. |
+
+Both deletion options preserve only the repository's DigitalWorker configuration files (`appsettings*.json`), so onboarding answers and settings survive. The next task re-clones automatically — allow roughly 0.5–10 minutes for the first run after a wipe (longer for large repositories). Re-upload attachments after a wipe: the uploaded-files directory is deleted too. Content already posted to your GitHub repository (comments, pull requests) is unaffected.
+
+**Changing the mode:** your operator edits `RepoRetention` in the repository's `.DigitalWorker/Config/appsettings.json` — `Keep`, `DeleteOnSuccess`, or `DeleteOnStop` — and the next task picks it up. If a wipe cannot be fully verified, Digital Worker posts a warning on the issue and notifies the operator instead of claiming deletion.
+
 ---
 
 ### Option B: Using DigitalWorker via Trello Board
@@ -270,7 +284,7 @@ When Digital Worker finishes a card:
 
 ## What You Do Not Need to Do
 
-- **You do not need to install software or configure each developer's machine.** After you answer the three first-time onboarding questions, Digital Worker configures the repository and execution environment.
+- **You do not need to install software or configure each developer's machine.** After you answer the first-time onboarding questions, Digital Worker configures the repository and execution environment.
 - **You do not need to provide an AI model API key or subscription — BYOK ("bring your own key") is not offered.** We provide the AI infrastructure and model routing. Digital Worker routes through managed model gateways (a separate Zero Data Retention agreement is available on request).
 - **You do not need to run any commands.** All execution is handled by Digital Worker.
 - **You do not need to create branches or pull requests.** Digital Worker creates isolated Git worktrees, commits changes, pushes branches, and opens PRs automatically.

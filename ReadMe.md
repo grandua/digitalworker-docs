@@ -37,7 +37,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 </div>
 
 <blockquote class="dw-blockquote-primary">
-  <p style="margin: 0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, <strong>even frontier models</strong> on max thinking <strong>default to <strong>anti-Agile, architecturally incompetent code</strong>. As the mess compounds, every month burns more tokens, more review, and more debugging time.</strong> Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads &rarr;</a></p>
+  <p style="margin: 0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, <strong>even frontier models</strong> on max thinking <strong>default to anti-Agile, architecturally incompetent code. As the mess compounds, every month burns more tokens, more review, and more debugging time.</strong> Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads &rarr;</a></p>
 </blockquote>
 
 <details data-details-id="why_raw_ai_speed_is_expensive_to_own_cleanup_is_needed_by_mi" markdown="1"><summary><span class="dw-tag">Draft #1</span>Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>

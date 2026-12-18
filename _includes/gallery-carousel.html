@@ -1,7 +1,44 @@
-<!-- Progressive-enhancement user-controlled lightbox & story carousel for table[data-dw-gallery] -->
+<!-- Progressive-enhancement user-controlled lightbox & story carousel for [data-dw-gallery] -->
 <style>
   table[data-dw-gallery] th {
     position: relative;
+  }
+  .dw-gallery-box {
+    border: 1px solid #d0d7de;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(31, 35, 40, 0.04);
+    margin: 16px 0;
+  }
+  .dw-gallery-header {
+    background: #f6f8fa;
+    border-bottom: 1px solid #d0d7de;
+    padding: 10px 14px;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .dw-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    padding: 14px;
+  }
+  .dw-gallery-item a img,
+  table[data-dw-gallery] td a img {
+    cursor: zoom-in;
+    border-radius: 4px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .dw-gallery-item a:hover img,
+  table[data-dw-gallery] td a:hover img {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(31, 35, 40, 0.15);
+  }
+  .dw-gallery-cap {
+    margin-top: 8px;
+    font-size: 13.5px;
+    line-height: 1.45;
   }
   .dw-gallery-header-wrap {
     display: flex;
@@ -26,15 +63,6 @@
   .dw-gallery-open-btn:hover {
     background: #f3f4f6;
     border-color: #0969da;
-  }
-  table[data-dw-gallery] td a img {
-    cursor: zoom-in;
-    border-radius: 4px;
-    transition: transform 0.15s ease, box-shadow 0.15s ease;
-  }
-  table[data-dw-gallery] td a:hover img {
-    transform: translateY(-1px);
-    box-shadow: 0 2px 8px rgba(31, 35, 40, 0.15);
   }
   .dw-carousel-backdrop {
     position: fixed;
@@ -283,9 +311,31 @@
     }
   }
 
-  function extractSlides(table) {
+  function extractSlides(container) {
     var slides = [];
-    var rows = Array.prototype.slice.call(table.querySelectorAll('tr'));
+    if (container.tagName !== 'TABLE') {
+      var items = container.querySelectorAll('.dw-gallery-item');
+      for (var i = 0; i < items.length; i++) {
+        var anchor = items[i].querySelector('a');
+        var img = items[i].querySelector('img');
+        if (!img) continue;
+        var capEl = items[i].querySelector('.dw-gallery-cap');
+        var capHtml = capEl ? capEl.innerHTML : (img.alt || '');
+        var shortLabel = capEl && capEl.querySelector('strong')
+          ? capEl.querySelector('strong').textContent
+          : ('Step ' + (slides.length + 1));
+        slides.push({
+          anchor: anchor,
+          src: img.getAttribute('src') || '',
+          href: (anchor && anchor.getAttribute('href')) || img.getAttribute('src') || '',
+          alt: img.getAttribute('alt') || shortLabel,
+          captionHtml: capHtml,
+          shortLabel: shortLabel
+        });
+      }
+      return slides;
+    }
+    var rows = Array.prototype.slice.call(container.querySelectorAll('tr'));
     for (var r = 0; r < rows.length; r++) {
       var imgCells = rows[r].querySelectorAll('td');
       if (!imgCells.length || !rows[r].querySelector('img')) continue;
@@ -418,20 +468,20 @@
   });
 
   function initGalleries() {
-    var tables = document.querySelectorAll('table[data-dw-gallery]');
-    tables.forEach(function (table) {
-      if (table.dataset.dwGalleryInit) return;
-      table.dataset.dwGalleryInit = '1';
-      var galleryName = table.getAttribute('data-dw-gallery') || 'Gallery';
-      var slides = extractSlides(table);
+    var galleries = document.querySelectorAll('[data-dw-gallery]');
+    galleries.forEach(function (gallery) {
+      if (gallery.dataset.dwGalleryInit) return;
+      gallery.dataset.dwGalleryInit = '1';
+      var galleryName = gallery.getAttribute('data-dw-gallery') || 'Gallery';
+      var slides = extractSlides(gallery);
       if (!slides.length) return;
 
-      var th = table.querySelector('th');
-      if (th) {
+      var header = gallery.querySelector('th, .dw-gallery-header');
+      if (header) {
         var wrap = document.createElement('div');
         wrap.className = 'dw-gallery-header-wrap';
         var titleSpan = document.createElement('span');
-        titleSpan.innerHTML = th.innerHTML;
+        titleSpan.innerHTML = header.innerHTML;
         var openBtn = document.createElement('button');
         openBtn.type = 'button';
         openBtn.className = 'dw-gallery-open-btn';
@@ -441,8 +491,8 @@
         });
         wrap.appendChild(titleSpan);
         wrap.appendChild(openBtn);
-        th.innerHTML = '';
-        th.appendChild(wrap);
+        header.innerHTML = '';
+        header.appendChild(wrap);
       }
 
       slides.forEach(function (slide, idx) {

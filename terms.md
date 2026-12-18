@@ -7,7 +7,7 @@ description: "End User License Agreement and Terms of Service governing DigitalW
 
 # Terms of Service & End User License Agreement (EULA)
 
-**Effective Date:** December 9, 2026  
+**Effective Date:** December 18, 2026  
 **Provider:** Agile Design llc ("Agile Design", "we", "us") — New York, NY, USA  
 **Contact:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com)
 

@@ -7,7 +7,7 @@ description: "How Agile Design LLC collects, processes, and deletes GitHub, Trel
 
 # Privacy Policy — DigitalWorker
 
-**Effective Date:** December 9, 2026  
+**Effective Date:** December 18, 2026  
 **Controller:** Agile Design llc ("Agile Design", "we", "us") — New York, NY, USA  
 **Contact:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com)  
 **Scope:** **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps, and optional Trello workflows.

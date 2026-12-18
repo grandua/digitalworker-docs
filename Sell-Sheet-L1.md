@@ -935,7 +935,7 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
           "name": "What permissions and data retention options does DigitalWorker require?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "DigitalWorker Reviewer is strictly read-only — it comments on pull requests and has no write access to your repository. DigitalWorker Agent works in its own isolated Git worktree and opens pull requests; it never writes directly to main, you control every merge, and either GitHub App uninstalls in one click. Standard usage routes via managed OpenRouter gateways; Zero Data Retention (ZDR) is available under a separate signed ZDR agreement."
+            "text": "DigitalWorker Reviewer is strictly read-only — it comments on pull requests and has no write access to your repository. DigitalWorker Agent works in its own isolated Git worktree and opens pull requests; it never writes directly to main, you control every merge, and either GitHub App uninstalls in one click. Inference API Zero Data Retention (ZDR) is always on (requests route through OpenRouter to ZDR-eligible endpoints only), and task-level ZDR on DigitalWorker's side is built in — during GitHub Issues onboarding, choose ZDR (see our Privacy Policy and Terms of Service)."
           }
         },
         {

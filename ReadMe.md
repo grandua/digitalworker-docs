@@ -36,9 +36,32 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
   <div class="dw-card-cap"><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" data-cta="watch_intro_video_youtube" data-location="l0_video">Watch on YouTube</a></div>
 </div>
 
+<!-- Raw AI is messy-->
 <blockquote class="dw-blockquote-primary">
   <p style="margin: 0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, <strong>even frontier models</strong> on max thinking <strong>default to anti-Agile, architecturally incompetent code. As the mess compounds, every month burns more tokens, more review, and more debugging time.</strong> Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads &rarr;</a></p>
 </blockquote>
+
+<!--Two Bold Claims. Here Are the Receipts.-->
+## Two Bold Claims. Here Are the Receipts.
+
+<div class="dw-section-card">
+  <div class="dw-card-title">1. Why 4–6× Faster <em>to Ship</em> on Day One Is Actually Conservative</div>
+
+**4–6× faster *to ship* — not to type.** AI already types 200–500 lines in 10–30 seconds (up to **~360× faster** than a human), yet controlled studies put real-world AI delivery between **19% slower and 26% faster** because **99% of that typing speed vanishes into minute-10 cleanup, debugging, and re-prompting.** DigitalWorker doesn't type faster than Claude or Codex — it just **stops throwing away the 99%**.
+
+| Baseline *(5-mo greenfield: ~53K net-final LOC &divide; 100 days = <strong>530 LOC/day</strong>)* | Modeled pace | DW advantage |
+|---|---:|---:|
+| **Fastest human baseline** *(near Code Complete 25K/yr ceiling)* | 100 lines/day | **5.30× faster** |
+| **Regular AI** *(company trials' +26.08% task gain)* | 126 lines/day | **4.20× faster** |
+| **Regular AI** *(METR's 19%-slower mature-repo result)* | 84 lines/day | **6.31× faster** |
+
+**Why 530 lines/day isn't AI slop — the anti-garbage receipts:**
+- **Happy users in production** — ~104K lines &amp; ~6,300 tests across two real commercial systems in one year, not toy benchmarks.
+- **2+ years without opening a debugger once** — modular boundaries and high test coverage let AI isolate and fix 100% of bugs.
+- **Under 5% duplication** · **~$60/month in AI inference** (speed came from zero rework, not $1,000/mo token brute force).
+- **Live 50K+ code walkthrough for skeptics:** <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_pillar_1">See full math &amp; controlled studies &rarr;</a>
+
+</div>
 
 <details data-details-id="why_raw_ai_speed_is_expensive_to_own_cleanup_is_needed_by_mi" markdown="1"><summary><span class="dw-tag">Draft #1</span>Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>
 
@@ -106,16 +129,6 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
     <td><strong>DW Agent (~2 min, free trial)</strong><br><sub>Install App &rarr; confirm install &rarr; open Issue with <code>@digitalworker</code> &rarr; approve plan &rarr; merge tested PR &amp; inspect clean code · <a href="https://github.com/apps/digitalworker-agent" target="_blank" data-cta="view_agent_app" data-location="l0_quickstart"><strong>View DW Agent on GitHub</strong></a> · <a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue27_example" data-location="l0_quickstart">See Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr29_example" data-location="l0_quickstart">PR #29</a></sub></td>
   </tr>
 </table>
-
-</details>
-
-<details data-details-id="why_360_faster_ai_typing_only_nets_19_to_26_in_contro" markdown="1"><summary><span class="dw-tag">Studies</span>Why 360× faster AI typing only nets −19% to +26% in controlled studies (15× defect rework)<span class="dw-chev"></span></summary>
-
-## Why 360× Faster AI Typing Doesn't Ship Software 360× Faster
-
-**AI types 200–500 lines of code in 10–30 seconds** — work that takes a human 1–3 hours (up to **~360× faster**). Yet controlled studies put **real-world AI delivery between 19% slower and 26% faster — not 360×.** In three company trials, developers using AI completed 26% more tasks. In a separate mature-repository study, developers took 19% longer per task.
-
-**Typing first-draft code was never the bottleneck.** Once a real codebase grows, software architecture, integration, review, debugging, and **technical debt** rework eat the schedule. Peer-reviewed production studies show **low-quality code carries 15× more defects** and takes **more than twice as long to resolve** (<a href="https://agiledigitalworker.com/Sell-Sheet-L1/#problem-youre-doing-ai-coding-slow" target="_blank" data-cta="read_full_case" data-location="speed_paradox">see the controlled studies &amp; citations</a>).
 
 </details>
 

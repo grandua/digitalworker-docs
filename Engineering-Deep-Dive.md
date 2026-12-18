@@ -123,20 +123,23 @@ The included **free trial credit** covers a typical bounded task — larger task
 
 ## Evaluate it against your own standard
 
-Start without an account by browsing the public source and task history. To run the recorded domain/API suites, install the .NET 10 SDK:
+If you use an AI coding agent to inspect the result, give it a balanced task (includes the clone &amp; test commands — requires the .NET 10 SDK):
+
+> Clone `https://github.com/grandua/Digital-Worker-Demo.git` and run the recorded domain/API suites (`dotnet test Calculator/SciCalc.slnx`, `dotnet test UrlShortener/UrlShortener.slnx`, `dotnet test Encapsulate.slnx`). Inspect the requirements, source, tests, and PR/fix history. Assess correctness, clarity, cohesion, duplication, encapsulation, architecture, and maintainability. Identify strengths, defects, missing requirements, and test gaps with file references. Inspect `Calculator/Domain/SciCalc.Domain/` and `Calculator/Presentation/SciCalc.Maui.UnitTests/`. State which checks you ran and which you could not. Explain what work remains before you would accept or extend it. Distinguish evidence from assumptions; high coverage is not proof of correctness.
+
+<details data-details-id="run_demo_test_suites_manually" markdown="1"><summary>Run the test suites manually (.NET 10 SDK)</summary>
 
 ```bash
 git clone https://github.com/grandua/Digital-Worker-Demo.git
 cd Digital-Worker-Demo
 dotnet test Calculator/SciCalc.slnx
 dotnet test UrlShortener/UrlShortener.slnx
+dotnet test Encapsulate.slnx
 ```
 
 The Calculator domain/test solution needs no MAUI workloads. The <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Calculator/SciCalc.App.slnx" target="_blank" data-cta="demo_app_code" data-location="demo_code">full app solution</a> requires them; the <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Calculator/Presentation/SciCalc.Maui/README.md" target="_blank" data-cta="demo_app_code" data-location="demo_code">SciCalc guide</a> explains the setup. The commands above do not imply every presentation/device check has run.
 
-If you use an AI coding agent to inspect the result, give it a balanced task:
-
-> Inspect the requirements, source, tests, and PR/fix history at https://github.com/grandua/Digital-Worker-Demo. Assess correctness, clarity, cohesion, duplication, architecture, and maintainability. Identify strengths, defects, missing requirements, and test gaps with file references. Inspect Calculator/Domain/SciCalc.Domain/ and Calculator/Presentation/SciCalc.Maui.UnitTests/. State which checks you ran and which you could not. Explain what work remains before you would accept or extend it. Distinguish evidence from assumptions; high coverage is not proof of correctness.
+</details>
 
 Double-check the findings; your existing AI-agent costs may apply. For your own trial, define acceptance criteria first, then record the delivered behavior, quality of the design, human interventions, cost, and work still required.
 

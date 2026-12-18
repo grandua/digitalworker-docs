@@ -264,8 +264,6 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 <a id="speed-math"></a>
 #### Where does 4–6× come from?
 
-**4–6× faster *to ship* — not to type.** AI already types 200–500 lines in 10–30 seconds (up to **~360× faster** than a human), yet controlled studies put real-world AI delivery between **19% slower and 26% faster** because **99% of that typing speed vanishes into minute-10 cleanup, debugging, and re-prompting.**[^3] DigitalWorker doesn't type faster than Claude or Codex — it just **stops throwing away the 99%**.
-
 One of our developers built two real production systems in one year using the workflow DigitalWorker Agent now automates. **AI wrote the application code and tests — virtually none by hand.** We made design decisions, reviewed changes, and approved releases.
 
 | Production record | Lines remaining | Automated tests |
@@ -274,7 +272,7 @@ One of our developers built two real production systems in one year using the wo
 | Commercial system | ~51,000 | ~2,300+ |
 | Both systems over one year | **~104,000** | **~6,300** |
 
-**The 3-line napkin math** (from the 5-month greenfield milestone: `~53,000 surviving lines ÷ 100 working days = 530 lines/day`, with deleted rewrites counting as zero):
+**The calculation** (from the 5-month greenfield milestone: `~53,000 surviving lines ÷ 100 working days = 530 lines/day`, with deleted rewrites counting as zero):
 
 | Baseline | Assumed or modeled pace | DigitalWorker advantage at 530 lines/day |
 |---|---:|---:|
@@ -282,13 +280,7 @@ One of our developers built two real production systems in one year using the wo
 | **Regular AI** *(company trials' +26.08% task gain)*[^3] | 126 lines/day | **4.20× faster** |
 | **Regular AI** *(METR's 19%-slower mature-repo result)*[^3] | 84 lines/day | **6.31× faster** |
 
-**Why 530 lines/day isn't AI slop — the anti-garbage receipts:**
-- **Happy users in production** — real commercial software in daily use, not toy benchmarks.
-- **2+ years without opening a debugger once** — modular boundaries and high test coverage let AI isolate and fix 100% of bugs.
-- **Under 5% duplication** across ~104K lines.
-- **~$60/month in AI inference** built ~104K lines and ~6,300 tests on year-old models — proving the speed came from eliminating rework, not burning $1,000/mo on brute-force token swarms.
-- **Constant pace past 50K+ lines:** the ~51K-line commercial system sustained **~85 commits/month for nearly a year** at constant effort — while raw AI workflows slow down under compounding cleanup, widening the gap.
-- **Live 50K+ code walkthrough for skeptics:** <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="verify_claims">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.
+**Quality &amp; scale receipts:** real commercial systems serving happy users in production, under 5% duplication across &#126;104K lines, 2+ years without opening a debugger once, **&#126;$60/month in AI inference on year-old models**, &#126;85 commits/month sustained for nearly a year at constant effort on the &#126;51K-line commercial system, and a <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="verify_claims">live 50K+ codebase walkthrough</a> on video call.
 
 <details data-details-id="how_we_estimated_4_6_from_published_research" markdown="1"><summary><strong>How we counted, published research &amp; sensitivity checks</strong></summary>
 
@@ -698,7 +690,7 @@ Want an engineer running the DigitalWorker pipeline on your codebase instead of 
 <a id="payment-options"></a>
 ### Payment options (Self-Serve Agent & Reviewer)
 
-Both products include **free trial credit** (no card required). Beyond the trial, one payment link covers every self-serve purchase: <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="payment_section">top up your balance</a> ($5 minimum top-up). Usage costs **model cost plus 20%**, prepaid — **nothing is ever charged automatically; work pauses at zero.** One prepaid pool serves both Reviewer and Agent under the same GitHub customer account (Trello boards use a separate balance pool). Full mechanics — business fields, personalized links, Trello balance: <a href="https://agiledigitalworker.com/user-guide/#trial-credit-and-paid-conversion" target="_blank" data-cta="user_guide" data-location="payment_section">User Guide</a>.
+Both products include **free trial credit** (no card required). Beyond the trial, one payment link covers every self-serve purchase: <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="payment_section">top up your balance</a> ($5 minimum top-up). Usage costs **model cost plus 20%**, prepaid — **nothing is ever charged automatically; work pauses at zero.** In production, building &#126;104K clean lines and &#126;6,300 automated tests over one year cost roughly **$60/month ($720/year)** in AI inference on year-old models. One prepaid pool serves both Reviewer and Agent under the same GitHub customer account (Trello boards use a separate balance pool). Full mechanics — business fields, personalized links, Trello balance: <a href="https://agiledigitalworker.com/user-guide/#trial-credit-and-paid-conversion" target="_blank" data-cta="user_guide" data-location="payment_section">User Guide</a>.
 
 ### Quick answers
 

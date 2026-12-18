@@ -264,7 +264,9 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 <a id="speed-math"></a>
 #### Where does 4–6× come from?
 
-One of our developers built both systems using the workflow DigitalWorker Agent now automates. AI wrote the application code and tests — virtually none by hand. We made design decisions, reviewed changes and approved releases.
+**4–6× faster *to ship* — not to type.** AI already types 200–500 lines in 10–30 seconds (up to **~360× faster** than a human), yet controlled studies put real-world AI delivery between **19% slower and 26% faster** because **99% of that typing speed vanishes into minute-10 cleanup, debugging, and re-prompting.**[^3] DigitalWorker doesn't type faster than Claude or Codex — it just **stops throwing away the 99%**.
+
+One of our developers built two real production systems in one year using the workflow DigitalWorker Agent now automates. **AI wrote the application code and tests — virtually none by hand.** We made design decisions, reviewed changes, and approved releases.
 
 | Production record | Lines remaining | Automated tests |
 |---|---:|---:|
@@ -272,21 +274,27 @@ One of our developers built both systems using the workflow DigitalWorker Agent 
 | Commercial system | ~51,000 | ~2,300+ |
 | Both systems over one year | **~104,000** | **~6,300** |
 
-**How we counted.** Our founder reported **under 5% duplication** across the year’s work. We counted C# source lines in each finished codebase, including test files. We skipped blank lines, lines containing only braces, build output, Designer files and migrations. If AI rewrote a 100-line class five times and 80 lines remained, the count is **80**. Deleted code and earlier versions contribute zero.
+**The 3-line napkin math** (from the 5-month greenfield milestone: `~53,000 surviving lines ÷ 100 working days = 530 lines/day`, with deleted rewrites counting as zero):
 
-**The headline is a modeled comparison.** Our founder reports that the greenfield production system reached ~53,000 lines by month five — over 10,000 lines per month on average. At 20 working days per month, 53,000 ÷ (5 × 20) gives **530 lines per day** for the comparison. Both systems were built during the same 12-month period.
-
-**Does 4–6× still hold if we start with the highest historical rate?** Steve McConnell’s historical figures top out at 25,000 lines per staff-year.[^mcconnell] Even starting there, our two AI scenarios still give **about 4× and 6×** for the five-month project.
-
-<details data-details-id="how_we_estimated_4_6_from_published_research" markdown="1"><summary><strong>How we estimated 4–6× from published research</strong></summary>
-
-Using two published productivity results as reference points, the comparison lands around 4–6×. The studies measured tasks completed and time per task. To model the comparison, we applied those effects to a hypothetical developer writing 100 lines per day. The 84 and 126 figures below are our calculations. Neither study measured lines per day or tested DigitalWorker.
-
-| Scenario | Assumed or modeled lines per day | DW advantage at 530 lines/day |
+| Baseline | Assumed or modeled pace | DigitalWorker advantage at 530 lines/day |
 |---|---:|---:|
-| Fast manual baseline | 100 | 5.30× |
-| AI with the company trials’ gain[^3] | 126 | **4.20×** |
-| AI with METR’s mature-repo result[^3] | 84 | **6.31×** |
+| **Fastest human baseline** *(near McConnell's 25K/yr ceiling)*[^mcconnell] | 100 lines/day | **5.30× faster** |
+| **Regular AI** *(company trials' +26.08% task gain)*[^3] | 126 lines/day | **4.20× faster** |
+| **Regular AI** *(METR's 19%-slower mature-repo result)*[^3] | 84 lines/day | **6.31× faster** |
+
+**Why 530 lines/day isn't AI slop — the anti-garbage receipts:**
+- **Happy users in production** — real commercial software in daily use, not toy benchmarks.
+- **2+ years without opening a debugger once** — modular boundaries and high test coverage let AI isolate and fix 100% of bugs.
+- **Under 5% duplication** across ~104K lines.
+- **~$60/month in AI inference** built ~104K lines and ~6,300 tests on year-old models — proving the speed came from eliminating rework, not burning $1,000/mo on brute-force token swarms.
+- **Constant pace past 50K+ lines:** the ~51K-line commercial system sustained **~85 commits/month for nearly a year** at constant effort — while raw AI workflows slow down under compounding cleanup, widening the gap.
+- **Live 50K+ code walkthrough for skeptics:** <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="verify_claims">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.
+
+<details data-details-id="how_we_estimated_4_6_from_published_research" markdown="1"><summary><strong>How we counted, published research &amp; sensitivity checks</strong></summary>
+
+**How we counted.** We counted C# source lines in each finished codebase, including test files. We skipped blank lines, lines containing only braces, build output, Designer files and migrations. If AI rewrote a 100-line class five times and 80 lines remained, the count is **80**. Deleted code and earlier versions contribute zero.
+
+**The headline is a modeled comparison.** Using two published productivity results as reference points, the comparison lands around 4–6×. The studies measured tasks completed and time per task. To model the comparison, we applied those effects to a hypothetical developer writing 100 lines per day. The 84 and 126 figures above are our calculations. Neither study measured lines per day or tested DigitalWorker. At 20 working days per month, 53,000 ÷ (5 × 20) gives **530 lines per day** for the five-month greenfield milestone. Both systems were built during the same 12-month period.
 
 **Why start at 100 lines a day?** That gives the developer using regular AI a strong starting point before we apply either study’s result. At 240 working days a year, 100 lines a day is 24,000 lines per staff-year. That’s close to the highest rate for the smallest projects and above the upper end for a 100,000-line project.
 
@@ -303,13 +311,11 @@ Our ~53,000-line system falls between the 10,000 and 100,000 rows. McConnell giv
 - **Company trials.** With 26.08% more tasks completed, 100 × 1.2608 gives 126.08 lines/day. Divide 530 by 126.08 to get **4.20×**.
 - **Mature repositories.** Taking 19% longer per task means about 16% fewer tasks per day. Divide 100 by 1.19 to get 84.03 lines/day. Divide 530 by 84.03 to get **6.31×**.
 
-**Check the high end.** Substitute 25,000 ÷ 240 (about 104.17 lines a day) for 100 in both calculations. The ratios fall to **4.04× and 6.05×**. A lower starting rate raises the ratios by construction. A slower project may also involve harder work, so a larger ratio alone tells us little about delivery speed.
+**Check the high end.** Substitute 25,000 ÷ 240 (about 104.17 lines a day) for 100 in both calculations. Even starting at Steve McConnell’s highest historical rate, the ratios are **4.04× and 6.05×** (and **5.09×** vs. the 104.17 manual baseline). A lower starting rate raises the ratios by construction. A slower project may also involve harder work, so a larger ratio alone tells us little about delivery speed.
 
-The key assumption is that a percentage change in task throughput translates into the same percentage change in lines of code. Tools, team experience and project size affect the result. [METR’s later update](https://metr.org/blog/2026-02-24-uplift-update/) suggests newer tools may save more time.
+**Why day one? Why would the lead grow?** Cleanup starts with the first draft; the commercial system sustained ~85 commits per month for nearly a year at constant effort, so if cleanup slows the other team, a steady pace widens the gap. The comparison uses project averages and doesn’t measure the gap on two specific dates. The key assumption is that a percentage change in task throughput translates into the same percentage change in lines of code. Tools, team experience and project size affect the result. [METR’s later update](https://metr.org/blog/2026-02-24-uplift-update/) suggests newer tools may save more time.
 
 </details>
-
-**Why day one?** Cleanup starts with the first draft. **Why would the lead grow?** The commercial system sustained ~85 commits per month for nearly a year at constant effort. If cleanup slows the other team, a steady pace widens the gap. The comparison uses project averages. It doesn’t measure the gap on two specific dates.
 
 #### Inspect the public demo
 

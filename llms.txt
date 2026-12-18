@@ -107,8 +107,10 @@ _Auto-generated from Docs/docs-map.md, Docs/Sales/Sell-Sheet.md, and Docs/Sales/
     <li><strong>Happy users in production</strong> — ~104K lines &amp; ~6,300 tests across two real commercial systems in one year, not toy benchmarks.</li>
     <li><strong>2+ years without opening a debugger once</strong> — modular boundaries and high test coverage let AI isolate and fix 100% of bugs.</li>
     <li><strong>Under 5% duplication</strong> · <strong>~$60/month in AI inference</strong> (speed came from zero rework, not $1,000/mo token brute force).</li>
-    <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_pillar_1">See full math &amp; controlled studies &rarr;</a></li>
+    <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.</li>
   </ul>
+
+  <div class="dw-card-cap"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_pillar_1"><strong>See full math, counting rules &amp; controlled studies &rarr;</strong></a></div>
 
 </div>
 

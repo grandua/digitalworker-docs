@@ -73,48 +73,71 @@ _Auto-generated from Docs/docs-map.md, Docs/Sales/Sell-Sheet.md, and Docs/Sales/
 <div class="dw-section-card">
   <div class="dw-card-title">1. Why 4–6× Faster <em>to Ship</em> on Day One Is Actually Conservative</div>
 
-**4–6× faster *to ship* — not to type.** AI already types 200–500 lines in 10–30 seconds (up to **~360× faster** than a human), yet controlled studies put real-world AI delivery between **19% slower and 26% faster** because **99% of that typing speed vanishes into minute-10 cleanup, debugging, and re-prompting.** DigitalWorker doesn't type faster than Claude or Codex — it just **stops throwing away the 99%**.
+  <p><strong>4–6× faster <em>to ship</em> — not to type.</strong> AI already types 200–500 lines in 10–30 seconds (up to <strong>~360× faster</strong> than a human), yet controlled studies put real-world AI delivery between <strong>19% slower and 26% faster</strong> because <strong>99% of that typing speed vanishes into minute-10 cleanup, debugging, and re-prompting.</strong> DigitalWorker doesn't type faster than Claude or Codex — it just <strong>stops throwing away the 99%</strong>.</p>
 
-| Baseline *(5-mo greenfield: ~53K net-final LOC &divide; 100 days = <strong>530 LOC/day</strong>)* | Modeled pace | DW advantage |
-|---|---:|---:|
-| **Fastest human baseline** *(near Code Complete 25K/yr ceiling)* | 100 lines/day | **5.30× faster** |
-| **Regular AI** *(company trials' +26.08% task gain)* | 126 lines/day | **4.20× faster** |
-| **Regular AI** *(METR's 19%-slower mature-repo result)* | 84 lines/day | **6.31× faster** |
+  <table style="width: 100%; border-collapse: collapse; margin: 12px 0;">
+    <thead>
+      <tr>
+        <th style="text-align: left;">Baseline <em>(5-mo greenfield: ~53K net-final LOC &divide; 100 days = <strong>530 LOC/day</strong>)</em></th>
+        <th style="text-align: right;">Modeled pace</th>
+        <th style="text-align: right;">DW advantage</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Fastest human baseline</strong> <em>(near Code Complete 25K/yr ceiling)</em></td>
+        <td style="text-align: right;">100 lines/day</td>
+        <td style="text-align: right;"><strong>5.30× faster</strong></td>
+      </tr>
+      <tr>
+        <td><strong>Regular AI</strong> <em>(company trials' +26.08% task gain)</em></td>
+        <td style="text-align: right;">126 lines/day</td>
+        <td style="text-align: right;"><strong>4.20× faster</strong></td>
+      </tr>
+      <tr>
+        <td><strong>Regular AI</strong> <em>(METR's 19%-slower mature-repo result)</em></td>
+        <td style="text-align: right;">84 lines/day</td>
+        <td style="text-align: right;"><strong>6.31× faster</strong></td>
+      </tr>
+    </tbody>
+  </table>
 
-**Why 530 lines/day isn't AI slop — the anti-garbage receipts:**
-- **Happy users in production** — ~104K lines &amp; ~6,300 tests across two real commercial systems in one year, not toy benchmarks.
-- **2+ years without opening a debugger once** — modular boundaries and high test coverage let AI isolate and fix 100% of bugs.
-- **Under 5% duplication** · **~$60/month in AI inference** (speed came from zero rework, not $1,000/mo token brute force).
-- **Live 50K+ code walkthrough for skeptics:** <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_pillar_1">See full math &amp; controlled studies &rarr;</a>
+  <p style="margin-bottom: 6px;"><strong>Why 530 lines/day isn't AI slop — the anti-garbage receipts:</strong></p>
+  <ul style="margin-top: 0;">
+    <li><strong>Happy users in production</strong> — ~104K lines &amp; ~6,300 tests across two real commercial systems in one year, not toy benchmarks.</li>
+    <li><strong>2+ years without opening a debugger once</strong> — modular boundaries and high test coverage let AI isolate and fix 100% of bugs.</li>
+    <li><strong>Under 5% duplication</strong> · <strong>~$60/month in AI inference</strong> (speed came from zero rework, not $1,000/mo token brute force).</li>
+    <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_pillar_1">See full math &amp; controlled studies &rarr;</a></li>
+  </ul>
 
 </div>
 
 <div class="dw-section-card">
   <div class="dw-card-title">2. Why It Keeps Pulling Away at Month 12 (We Didn't Invent Physics)</div>
 
-**Step 1 — The proven principle:** Keeping data and the business rules that change it together inside self-contained objects (true OOP / a **Rich Domain Model**) is how software engineering has kept complex business systems maintainable for decades. Instead of changes rippling across dozens of files, effort stays near-linear as business logic grows more complex (Martin Fowler's flat Domain Model curve).
+  <p><strong>Step 1 — The proven principle:</strong> Keeping data and the business rules that change it together inside self-contained objects (true OOP / a <strong>Rich Domain Model</strong>) is how software engineering has kept complex business systems maintainable for decades. Instead of changes rippling across dozens of files, effort stays near-linear as business logic grows more complex (Martin Fowler's flat Domain Model curve).</p>
 
-**Step 2 — Verify DigitalWorker actually builds it (unlike raw AI's tangled procedures):**
+  <p><strong>Step 2 — Verify DigitalWorker actually builds it (unlike raw AI's tangled procedures):</strong></p>
 
-<table style="width: 100%; border-collapse: collapse; margin: 12px 0;">
-  <tr>
-    <td width="50%" style="vertical-align: top; padding: 6px;">
-      <a href="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" target="_blank" aria-label="Enlarge: Strict Encapsulation — homemade go-kart vs modern modular car" data-cta="enlarge_05_go_kart_vs_modular_car" data-location="encapsulation_go_kart_vs_modular_car"><img src="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" width="100%" alt="Homemade go-kart with tangled wires vs modern modular car: self-contained modules hiding data and rules allow near-linear scaling" style="border-radius: 6px; border: 1px solid #d0d7de;"></a>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 12px 0;">
+    <div>
+      <a href="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" target="_blank" aria-label="Enlarge: Strict Encapsulation — homemade go-kart vs modern modular car" data-cta="enlarge_05_go_kart_vs_modular_car" data-location="encapsulation_go_kart_vs_modular_car"><img src="./Sells-Sheet-Images/Infographics/05-go-kart-vs-modular-car.png" width="100%" alt="Homemade go-kart with tangled wires vs modern modular car: self-contained modules hiding data and rules allow near-linear scaling" style="display: block; border-radius: 6px; border: 1px solid #d0d7de;"></a>
       <div class="dw-card-cap"><strong>Why modularity scales:</strong> self-contained modules hiding data and rules keep changes local and effort steady past 50K+ lines — just like a modern modular car instead of a tangled go-kart.</div>
-    </td>
-    <td width="50%" style="vertical-align: top; padding: 6px;">
-      <a href="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" target="_blank" aria-label="Enlarge: Rich Domain Model of underwriting Core Domain Objects generated by DigitalWorker instruction sets" data-cta="enlarge_underwriting_model_core_class_diagram" data-location="proof_pillar_2"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" width="100%" alt="Class diagram of underwriting Core Domain Objects generated by DigitalWorker instruction sets. Note that data, UML associations, and domain behavior methods are together inside cohesive classes, unlike in Anemic Domain Models." style="border-radius: 6px; border: 1px solid #d0d7de;"></a>
+    </div>
+    <div>
+      <a href="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" target="_blank" aria-label="Enlarge: Rich Domain Model of underwriting Core Domain Objects generated by DigitalWorker instruction sets" data-cta="enlarge_underwriting_model_core_class_diagram" data-location="proof_pillar_2"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" width="100%" alt="Class diagram of underwriting Core Domain Objects generated by DigitalWorker instruction sets. Note that data, UML associations, and domain behavior methods are together inside cohesive classes, unlike in Anemic Domain Models." style="display: block; border-radius: 6px; border: 1px solid #d0d7de;"></a>
       <div class="dw-card-cap"><strong>DW's actual output (private commercial underwriting system — Rich Domain Model):</strong> each class owns both its data and the rules that change it, rather than empty data bags with logic scattered across service scripts.</div>
-    </td>
-  </tr>
-</table>
+    </div>
+  </div>
 
-- **See raw AI mess cleaned up in a real production codebase:** <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="proof_pillar_2">3 real-world Before &amp; After diffs &rarr;</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_pillar_2">Read developer threads on raw AI's maintenance cliff &rarr;</a>
-- **Inspect our public demo repo (Calculator, URL Shortener, Encapsulate CLI):** <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="demo_repo" data-location="proof_pillar_2">browse the source on GitHub &rarr;</a> — or don't read C# or class diagrams? <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#evaluate-it-against-your-own-standard" target="_blank" data-cta="deep_dive" data-location="proof_pillar_2">Paste this 30-second prompt into your own AI</a> to audit its encapsulation.
+  <ul>
+    <li><strong>See raw AI mess cleaned up in a real production codebase:</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="proof_pillar_2">3 real-world Before &amp; After diffs &rarr;</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_pillar_2">Read developer threads on raw AI's maintenance cliff &rarr;</a></li>
+    <li><strong>Inspect our public demo repo (Calculator, URL Shortener, Encapsulate CLI):</strong> <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="demo_repo" data-location="proof_pillar_2">browse the source on GitHub &rarr;</a> — or don't read C# or class diagrams? <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#evaluate-it-against-your-own-standard" target="_blank" data-cta="deep_dive" data-location="proof_pillar_2">Paste this 30-second prompt into your own AI</a> to audit its encapsulation.</li>
+  </ul>
 
-<blockquote class="dw-blockquote-primary" style="margin: 12px 0 0;">
-  <p style="margin: 0;"><strong>Why this widens the gap at month 12 — slop hurts your AI more than it hurts you:</strong> Humans can hold a messy mental map for a while; an LLM has a bounded context window. At month 12 with DigitalWorker, the AI is still reading one tiny self-contained object at a time (<strong>~85 commits/month sustained for nearly a year</strong> on a ~51K-line commercial system; <strong>~53K lines by month five</strong> on a second) — while raw AI is drowning in 40 tangled files and burning 5&times; the tokens to break yesterday's features.</p>
-</blockquote>
+  <blockquote class="dw-blockquote-primary" style="margin: 12px 0 0;">
+    <p style="margin: 0;"><strong>Why this widens the gap at month 12 — slop hurts your AI more than it hurts you:</strong> Humans can hold a messy mental map for a while; an LLM has a bounded context window. At month 12 with DigitalWorker, the AI is still reading one tiny self-contained object at a time (<strong>~85 commits/month sustained for nearly a year</strong> on a ~51K-line commercial system; <strong>~53K lines by month five</strong> on a second) — while raw AI is drowning in 40 tangled files and burning 5&times; the tokens to break yesterday's features.</p>
+  </blockquote>
 
 </div>
 
@@ -149,21 +172,27 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 </details>
 
 
-<table data-dw-gallery="L0 Overview">
-  <tr><th colspan="4">Gallery — click any image to enlarge or step through</th></tr>
-  <tr>
-    <td width="25%"><a href="./Sells-Sheet-Images/encapsulate-hero-pipeline.jpg" target="_blank" aria-label="Enlarge: Illustrative DigitalWorker Agent run from Issue 27 to PR 29" data-cta="enlarge_encapsulate_hero_pipeline" data-location="gallery_l0_overview"><img src="./Sells-Sheet-Images/encapsulate-hero-pipeline.jpg" width="100%" alt="3-step DigitalWorker pipeline schematic from GitHub Issue 27 through Agent HIGH architecture review to merged PR 29 with 127 passing tests"></a></td>
-    <td width="25%"><a href="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" target="_blank" aria-label="Enlarge: Rich Domain Model of underwriting Core Domain Objects generated by DigitalWorker instruction sets" data-cta="enlarge_underwriting_model_core_class_diagram" data-location="gallery_l0_overview"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" width="100%" alt="Class diagram of underwriting Core Domain Objects generated by DigitalWorker instruction sets. Note that data, UML associations, and domain behavior methods are together inside cohesive classes, unlike in Anemic Domain Models."></a></td>
-    <td width="25%"><a href="./Sells-Sheet-Images/DigitalWorker-Agent/Code-Before-After/encapsulate-codeunit-feature-envy-before-after.png" target="_blank" aria-label="Enlarge: Before and After Feature Envy HIGH encapsulated into Rich Domain Model" data-cta="enlarge_encapsulate_codeunit_feature_envy_before" data-location="gallery_l0_overview"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/Code-Before-After/encapsulate-codeunit-feature-envy-before-after.png" width="100%" alt="Before and After comparison of Data/CodeUnit.cs showing Feature Envy HIGH TODO refactored into Domain/Receiver.EnviedFrom"></a></td>
-    <td width="25%"><a href="./Sells-Sheet-Images/DigitalWorker-Reviewer/GitHub-PR-Review/pr16-inline-critical-comment.png" target="_blank" aria-label="Enlarge: Read-only Reviewer catching a CRITICAL architecture violation inline" data-cta="enlarge_pr16_inline_critical_comment" data-location="gallery_l0_overview"><img src="./Sells-Sheet-Images/DigitalWorker-Reviewer/GitHub-PR-Review/pr16-inline-critical-comment.png" width="100%" alt="DigitalWorker Reviewer flagging a CRITICAL controller-owned database and domain logic violation inline on a mirrored OrchardCore PR"></a></td>
-  </tr>
-  <tr>
-    <td><strong>1. Agent: Task &rarr; Clean PR</strong><br><sub>Illustrative typical run — actual results vary by task</sub><br><sub>Plain GitHub Issue (or optional Trello card) &rarr; design check &rarr; <code>HIGH</code> architecture refactor &rarr; tested PR</sub></td>
-    <td><strong>2. Agent Output: Rich Domain Model</strong><br><sub>Underwriting Core Domain Objects generated by DW instruction sets — unlike an Anemic Domain Model, objects hold data, associations &amp; behavior together</sub></td>
-    <td><strong>3. Agent: Before &amp; After Architecture</strong><br><sub><code>Feature Envy -- HIGH</code> in <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Encapsulate/Data/CodeUnit.cs" target="_blank" data-cta="view_source_on_github" data-location="gallery_l0_overview"><code>CodeUnit.cs</code></a> moved into <code>Receiver.EnviedFrom</code> (<a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr_29" data-location="gallery_l0_overview">PR #29</a>)</sub></td>
-    <td><strong>4. Reviewer: Read-Only <code>CRITICAL</code> Catch</strong><br><sub>Flags controller-owned DB &amp; domain rules inline on <a href="https://github.com/grandua/dw-public-reviews/pull/16/files#r4528822383" target="_blank" data-cta="view_pr_16" data-location="gallery_l0_overview">OrchardCore PR #16 mirror</a> — zero write access</sub></td>
-  </tr>
-</table>
+<div class="dw-gallery-box" data-dw-gallery="L0 Overview">
+  <div class="dw-gallery-header">Gallery — click any image to enlarge or step through</div>
+  <div class="dw-gallery-grid">
+    <div class="dw-gallery-item">
+      <a href="./Sells-Sheet-Images/encapsulate-hero-pipeline.jpg" target="_blank" aria-label="Enlarge: Illustrative DigitalWorker Agent run from Issue 27 to PR 29" data-cta="enlarge_encapsulate_hero_pipeline" data-location="gallery_l0_overview"><img src="./Sells-Sheet-Images/encapsulate-hero-pipeline.jpg" width="100%" alt="3-step DigitalWorker pipeline schematic from GitHub Issue 27 through Agent HIGH architecture review to merged PR 29 with 127 passing tests"></a>
+      <div class="dw-gallery-cap"><strong>1. Agent: Task &rarr; Clean PR</strong><br><sub>Illustrative typical run — actual results vary by task</sub><br><sub>Plain GitHub Issue (or optional Trello card) &rarr; design check &rarr; <code>HIGH</code> architecture refactor &rarr; tested PR</sub></div>
+    </div>
+    <div class="dw-gallery-item">
+      <a href="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" target="_blank" aria-label="Enlarge: Rich Domain Model of underwriting Core Domain Objects generated by DigitalWorker instruction sets" data-cta="enlarge_underwriting_model_core_class_diagram" data-location="gallery_l0_overview"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" width="100%" alt="Class diagram of underwriting Core Domain Objects generated by DigitalWorker instruction sets. Note that data, UML associations, and domain behavior methods are together inside cohesive classes, unlike in Anemic Domain Models."></a>
+      <div class="dw-gallery-cap"><strong>2. Agent Output: Rich Domain Model</strong><br><sub>Underwriting Core Domain Objects generated by DW instruction sets — unlike an Anemic Domain Model, objects hold data, associations &amp; behavior together</sub></div>
+    </div>
+    <div class="dw-gallery-item">
+      <a href="./Sells-Sheet-Images/DigitalWorker-Agent/Code-Before-After/encapsulate-codeunit-feature-envy-before-after.png" target="_blank" aria-label="Enlarge: Before and After Feature Envy HIGH encapsulated into Rich Domain Model" data-cta="enlarge_encapsulate_codeunit_feature_envy_before" data-location="gallery_l0_overview"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/Code-Before-After/encapsulate-codeunit-feature-envy-before-after.png" width="100%" alt="Before and After comparison of Data/CodeUnit.cs showing Feature Envy HIGH TODO refactored into Domain/Receiver.EnviedFrom"></a>
+      <div class="dw-gallery-cap"><strong>3. Agent: Before &amp; After Architecture</strong><br><sub><code>Feature Envy -- HIGH</code> in <a href="https://github.com/grandua/Digital-Worker-Demo/blob/main/Encapsulate/Data/CodeUnit.cs" target="_blank" data-cta="view_source_on_github" data-location="gallery_l0_overview"><code>CodeUnit.cs</code></a> moved into <code>Receiver.EnviedFrom</code> (<a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr_29" data-location="gallery_l0_overview">PR #29</a>)</sub></div>
+    </div>
+    <div class="dw-gallery-item">
+      <a href="./Sells-Sheet-Images/DigitalWorker-Reviewer/GitHub-PR-Review/pr16-inline-critical-comment.png" target="_blank" aria-label="Enlarge: Read-only Reviewer catching a CRITICAL architecture violation inline" data-cta="enlarge_pr16_inline_critical_comment" data-location="gallery_l0_overview"><img src="./Sells-Sheet-Images/DigitalWorker-Reviewer/GitHub-PR-Review/pr16-inline-critical-comment.png" width="100%" alt="DigitalWorker Reviewer flagging a CRITICAL controller-owned database and domain logic violation inline on a mirrored OrchardCore PR"></a>
+      <div class="dw-gallery-cap"><strong>4. Reviewer: Read-Only <code>CRITICAL</code> Catch</strong><br><sub>Flags controller-owned DB &amp; domain rules inline on <a href="https://github.com/grandua/dw-public-reviews/pull/16/files#r4528822383" target="_blank" data-cta="view_pr_16" data-location="gallery_l0_overview">OrchardCore PR #16 mirror</a> — zero write access</sub></div>
+    </div>
+  </div>
+</div>
 
 
 <p class="f5"><strong>Want to see default AI mess from real production apps turned into clean code?</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="l0_gallery"><strong>See 3 real-world Before &amp; After examples &rarr;</strong></a></p>
@@ -173,17 +202,19 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 <details data-details-id="watch_the_1_2_minute_github_app_walkthroughs_revi" markdown="1"><summary><span class="dw-tag">Walkthrough</span>Watch the 1–2 minute GitHub App walkthroughs (Reviewer &amp; Agent GIFs)<span class="dw-chev"></span></summary>
 
-<table>
-  <tr><th colspan="2">Start in 1–2 Minutes — Full GitHub Flow (Start to Finish)</th></tr>
-  <tr>
-    <td width="50%"><a href="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Reviewer 1-minute quickstart walkthrough" data-cta="enlarge_dw_reviewer_quickstart" data-location="quickstart_walkthroughs"><img src="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" width="100%" alt="7-step walkthrough: install DW Reviewer GitHub App, select repo, confirm in Installed GitHub Apps, comment @digitalworker review on PR #16, receive Score C summary and inline CRITICAL design finding"></a></td>
-    <td width="50%"><a href="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Agent 2-minute quickstart walkthrough" data-cta="enlarge_dw_agent_quickstart" data-location="quickstart_walkthroughs"><img src="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" width="100%" alt="8-step walkthrough: install DW Agent GitHub App, select repo, confirm DW Agent in Installed GitHub Apps, open Issue #27 with @digitalworker, review and approve upfront plan, verify 127/127 tests and dw-done label, merge PR #29, inspect clean domain code in Files changed"></a></td>
-  </tr>
-  <tr>
-    <td><strong>DW Reviewer (~1 min, read-only)</strong><br><sub>Install App &rarr; pick repo &rarr; confirm install &rarr; comment <code>@digitalworker review</code> &rarr; get PR score &amp; inline findings · <a href="https://github.com/apps/digitalworker-reviewer" target="_blank" data-cta="view_reviewer_app" data-location="l0_quickstart"><strong>View DW Reviewer on GitHub</strong></a> · <a href="https://github.com/grandua/dw-public-reviews/pull/16" target="_blank" data-cta="view_pr16_example" data-location="l0_quickstart">See PR #16</a></sub></td>
-    <td><strong>DW Agent (~2 min, free trial)</strong><br><sub>Install App &rarr; confirm install &rarr; open Issue with <code>@digitalworker</code> &rarr; approve plan &rarr; merge tested PR &amp; inspect clean code · <a href="https://github.com/apps/digitalworker-agent" target="_blank" data-cta="view_agent_app" data-location="l0_quickstart"><strong>View DW Agent on GitHub</strong></a> · <a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue27_example" data-location="l0_quickstart">See Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr29_example" data-location="l0_quickstart">PR #29</a></sub></td>
-  </tr>
-</table>
+<div class="dw-gallery-box">
+  <div class="dw-gallery-header">Start in 1–2 Minutes — Full GitHub Flow (Start to Finish)</div>
+  <div class="dw-gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+    <div class="dw-gallery-item">
+      <a href="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Reviewer 1-minute quickstart walkthrough" data-cta="enlarge_dw_reviewer_quickstart" data-location="quickstart_walkthroughs"><img src="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" width="100%" alt="7-step walkthrough: install DW Reviewer GitHub App, select repo, confirm in Installed GitHub Apps, comment @digitalworker review on PR #16, receive Score C summary and inline CRITICAL design finding"></a>
+      <div class="dw-gallery-cap"><strong>DW Reviewer (~1 min, read-only)</strong><br><sub>Install App &rarr; pick repo &rarr; confirm install &rarr; comment <code>@digitalworker review</code> &rarr; get PR score &amp; inline findings · <a href="https://github.com/apps/digitalworker-reviewer" target="_blank" data-cta="view_reviewer_app" data-location="l0_quickstart"><strong>View DW Reviewer on GitHub</strong></a> · <a href="https://github.com/grandua/dw-public-reviews/pull/16" target="_blank" data-cta="view_pr16_example" data-location="l0_quickstart">See PR #16</a></sub></div>
+    </div>
+    <div class="dw-gallery-item">
+      <a href="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Agent 2-minute quickstart walkthrough" data-cta="enlarge_dw_agent_quickstart" data-location="quickstart_walkthroughs"><img src="./Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" width="100%" alt="8-step walkthrough: install DW Agent GitHub App, select repo, confirm DW Agent in Installed GitHub Apps, open Issue #27 with @digitalworker, review and approve upfront plan, verify 127/127 tests and dw-done label, merge PR #29, inspect clean domain code in Files changed"></a>
+      <div class="dw-gallery-cap"><strong>DW Agent (~2 min, free trial)</strong><br><sub>Install App &rarr; confirm install &rarr; open Issue with <code>@digitalworker</code> &rarr; approve plan &rarr; merge tested PR &amp; inspect clean code · <a href="https://github.com/apps/digitalworker-agent" target="_blank" data-cta="view_agent_app" data-location="l0_quickstart"><strong>View DW Agent on GitHub</strong></a> · <a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue27_example" data-location="l0_quickstart">See Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr29_example" data-location="l0_quickstart">PR #29</a></sub></div>
+    </div>
+  </div>
+</div>
 
 </details>
 

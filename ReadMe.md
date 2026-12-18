@@ -36,7 +36,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
   <div class="dw-card-cap"><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" data-cta="watch_intro_video_youtube" data-location="l0_video">Watch on YouTube</a></div>
 </div>
 
-<blockquote style="background: #f6f8fa; border-left: 3px solid #9a6700; border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 18px 0;">
+<blockquote class="dw-blockquote-primary">
   <p style="margin: 0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, even frontier models on max thinking default to anti-Agile, architecturally incompetent code. As the mess compounds, every month burns more tokens, more review, and more debugging time. <strong>Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads &rarr;</a></strong></p>
 </blockquote>
 

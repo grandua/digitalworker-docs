@@ -198,12 +198,12 @@ During GitHub Issues onboarding you choose how long Digital Worker keeps this re
 | Choice | Mode | Behavior |
 | --- | --- | --- |
 | `1` | Keep clone (no ZDR, default) | The clone, worktrees and logs stay on the host for reuse and failure recovery. Fastest — later tasks reuse the existing clone. |
-| `2` | ZDR after success | After each successful task, Digital Worker deletes the local clone, all worktrees (including other issues' unfinished work), logs, uploaded files, and its transient job/onboarding records for this repository. |
+| `2` | ZDR after success | After each successful task, Digital Worker deletes the local clone, all worktrees (including other issues' unfinished work), logs, uploaded files, and prior completed issue job payloads and onboarding records for this repository. |
 | `3` | ZDR strict | Same deletion, but after every task outcome — success or failure. Resume is disabled for failed tasks, and on failure details are limited to what was posted on your issue; internal diagnostic artifacts are not retained. |
 
-Both deletion options preserve only the repository's DigitalWorker configuration files (`appsettings*.json`), so onboarding answers and settings survive. The next task re-clones automatically — allow roughly 0.5–10 minutes for the first run after a wipe (longer for large repositories). Re-upload attachments after a wipe: the uploaded-files directory is deleted too. Content already posted to your GitHub repository (comments, pull requests) is unaffected.
+Pending and claimed jobs keep their issue payloads. The closing job also keeps its payload until a later wipe or operator cleanup. Empty delivery receipts prevent duplicate execution for 30 days after payload removal. A later redelivery can run again. Repository names ending in `.Files` or `.checkout-change` are reserved for host storage and cannot be onboarded. Both deletion options preserve only the repository's DigitalWorker configuration files (`appsettings*.json`), so onboarding answers and settings survive. The next task re-clones automatically — allow roughly 0.5–10 minutes for the first run after a wipe (longer for large repositories). Re-upload attachments after a wipe: the uploaded-files directory is deleted too. Content already posted to your GitHub repository (comments, pull requests) is unaffected.
 
-**Changing the mode:** your operator edits `RepoRetention` in the repository's `.DigitalWorker/Config/appsettings.json` — `Keep`, `DeleteOnSuccess`, or `DeleteOnStop` — and the next task picks it up. If a wipe cannot be fully verified, Digital Worker posts a warning on the issue and notifies the operator instead of claiming deletion.
+**Changing the mode:** your operator edits `RepoRetention` in the repository's `.DigitalWorker/Config/appsettings.json` — `Keep`, `DeleteOnSuccess`, or `DeleteOnStop` — between runs. Check the environment-specific appsettings file as well. Its value takes precedence on the next task. If a wipe cannot be fully verified, Digital Worker posts a warning on the issue and notifies the operator instead of claiming deletion.
 
 ---
 

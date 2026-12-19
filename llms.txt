@@ -133,7 +133,7 @@ _Auto-generated from Docs/docs-map.md, Docs/Sales/Sell-Sheet.md, and Docs/Sales/
     </details>
     <details data-details-id="loc_bloat_myth_not_measuring_boilerplate">
       <summary><span class="dw-tag">LOC Myth</span> "Everyone knows AI bloats LOC — aren't you just measuring verbose boilerplate?"<span class="dw-chev"></span></summary>
-      <p>Yes — raw AI bloats code by <strong>2.3&times;</strong> (<a href="https://arxiv.org/abs/2603.24755" target="_blank" data-cta="view_research_paper" data-location="proof_pillar_1">SlopCodeBench</a>). That's why we never count raw drafts or rewrites: if AI rewrites a 100-line class five times and 80 clean lines survive, we count <strong>80</strong>. Our 530 lines/day is <strong>post-refactor, under-5%-duplication production code</strong> (including ~4,000 automated tests) running for real users.</p>
+      <p>Yes — raw AI bloats code by <strong>2.3&times;</strong> compared to human code (<a href="https://arxiv.org/abs/2603.24755" target="_blank" data-cta="view_research_paper" data-location="proof_pillar_1">SlopCodeBench</a>). That's why we never count raw drafts or rewrites: if AI rewrites a 100-line class five times and 80 clean lines survive, we count <strong>80</strong>. Our 530 lines/day is <strong>post-refactor, under-5%-duplication production code</strong> (including ~4,000 automated tests) running for real users.</p>
     </details>
   </div>
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="680" height="460" fill="#ffffff"/>
+  <!-- Axes -->
+  <line x1="72" y1="392" x2="648" y2="392" stroke="#333" stroke-width="2"/>
+  <line x1="72" y1="392" x2="72" y2="28" stroke="#333" stroke-width="2"/>
+  <!-- Design Payoff Line -->
+  <line x1="72" y1="255" x2="640" y2="255" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <text x="638" y="247" font-size="12" fill="#57606a" text-anchor="end" font-style="italic">Design Payoff Line (~2K LOC crossover)</text>
+  <!-- No Design (Raw AI): starts faster, flattens into a wall -->
+  <path d="M 72 392 C 130 300 205 245 310 222 C 420 204 530 198 640 195" fill="none" stroke="#c62828" stroke-width="3.5"/>
+  <!-- Good Design (what DigitalWorker enforces): steady linear pull-away -->
+  <path d="M 72 392 C 155 362 230 300 315 225 C 420 138 530 75 640 38" fill="none" stroke="#2e7d32" stroke-width="3.5"/>
+  <!-- Widening gap annotation -->
+  <line x1="560" y1="194" x2="560" y2="74" stroke="#0969da" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="550" y="138" font-size="12.5" fill="#0969da" font-weight="700" text-anchor="end">Lead keeps</text>
+  <text x="550" y="154" font-size="12.5" fill="#0969da" font-weight="700" text-anchor="end">widening</text>
+  <!-- Curve labels -->
+  <text x="545" y="45" font-size="15" fill="#2e7d32" font-weight="700" text-anchor="end">Good Design (what DigitalWorker enforces)</text>
+  <text x="545" y="62" font-size="12" fill="#2e7d32" font-style="italic" text-anchor="end">(keeps shipping linearly past month 12)</text>
+  <text x="638" y="182" font-size="15" fill="#c62828" font-weight="700" text-anchor="end">No Design (Raw AI Slop)</text>
+  <text x="638" y="218" font-size="12" fill="#c62828" font-style="italic" text-anchor="end">(hits the cleanup wall)</text>
+  <!-- Axis labels -->
+  <text x="360" y="430" font-size="16" fill="#333" font-weight="600" text-anchor="middle">Time (Months 1 → 12+)</text>
+  <text x="28" y="210" font-size="16" fill="#333" font-weight="600" text-anchor="middle" transform="rotate(-90 28 210)">Cumulative Features Shipped</text>
+  <!-- Attribution -->
+  <text x="648" y="453" font-size="11" fill="#888" text-anchor="end">Adapted from M. Fowler, Design Stamina Hypothesis (martinfowler.com)</text>
+</svg>

@@ -258,9 +258,9 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI structure wal
 
 </div>
 
-## Bigger Models Won't Fix This — Enforced AI Guardrails Will
+## Bigger Models Alone Won't Fix This — Enforced AI Guardrails Will
 
-**The next frontier model won't fix this** — not the latest Fable or GPT Astra on max thinking. **See why bigger models and `AGENTS.md` files still fail in controlled benchmarks — and where existing AI tools stop short:**
+**Intelligence isn't the bottleneck — unguarded process is.** Even senior engineers write spaghetti without design, tests, and review; bigger models on max thinking just print it faster. **See why frontier models and `AGENTS.md` files still fail in controlled benchmarks — and where existing AI tools stop short:**
 
 <details data-details-id="research_tool_breakdown_why_slopcodebench_eth_zu" markdown="1"><summary><span class="dw-tag">Research</span>Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short<span class="dw-chev"></span></summary>
 

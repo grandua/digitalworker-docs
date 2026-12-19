@@ -45,7 +45,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 ## Two Bold Claims. Here Are the Receipts.
 
 <div class="dw-section-card">
-  <div class="dw-card-title">1. Why 4–6× Faster <em>to Ship</em> on Day One Is Actually Conservative</div>
+  <div class="dw-card-title">1. The Math Behind 4–6× Faster <em>to Ship</em> (Production Pace vs. Published AI Benchmarks)</div>
 
   <p><strong>4–6× faster <em>to ship</em> — not to type.</strong> AI already types 200–500 lines in 10–30 seconds (up to <strong>~360× faster</strong> than a human), yet controlled studies put real-world AI delivery between <strong>19% slower and 26% faster</strong> because <strong>99% of that typing speed vanishes into minute-10 cleanup, debugging, and re-prompting.</strong> DigitalWorker doesn't type faster than Claude or Codex — it just <strong>stops throwing away the 99%</strong>.</p>
 
@@ -76,7 +76,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
     </tbody>
   </table>
 
-  <p style="margin: -6px 0 10px;"><small>Modeled comparison: by month 5 at ~53K LOC the repo reached mature-project scale, so bracketing Cui et al. (+26%) and METR (&minus;19% mature-repo) spans both early and mature AI benchmarks.</small></p>
+  <p style="margin: -6px 0 10px;"><small>Modeled benchmark comparison — not a lab RCT. By month 5 at ~53K LOC the repo reached mature-project scale, so bracketing Cui et al. (+26%) and METR (&minus;19% mature-repo) spans both early and mature AI benchmarks. <strong>Judge it on a clean module or greenfield ticket</strong> (~2 min setup, free trial, no card) — and compare <strong>your hands-on time to a mergeable PR</strong>, not first-draft typing speed.</small></p>
 
   <div class="dw-accordion-group" style="margin-top: 12px;">
     <details data-details-id="why_530_lines_day_isnt_ai_slop_anti_garbage_receipts">

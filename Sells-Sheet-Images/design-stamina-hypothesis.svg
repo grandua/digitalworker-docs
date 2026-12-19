@@ -8,12 +8,12 @@
   <text x="638" y="247" font-size="12" fill="#57606a" text-anchor="end" font-style="italic">Design Payoff Line (~2K LOC crossover)</text>
   <!-- No Design (Raw AI): starts faster, flattens into a wall -->
   <path d="M 72 392 C 130 300 205 245 310 222 C 420 204 530 198 640 195" fill="none" stroke="#c62828" stroke-width="3.5"/>
-  <!-- Good Design (what DigitalWorker enforces): steady linear pull-away -->
-  <path d="M 72 392 C 155 362 230 300 315 225 C 420 138 530 75 640 38" fill="none" stroke="#2e7d32" stroke-width="3.5"/>
+  <!-- Good Design (what DigitalWorker enforces): straight linear climb -->
+  <line x1="72" y1="392" x2="640" y2="42" stroke="#2e7d32" stroke-width="3.5"/>
   <!-- Widening gap annotation -->
-  <line x1="560" y1="194" x2="560" y2="74" stroke="#0969da" stroke-width="2" stroke-dasharray="4,3"/>
-  <text x="550" y="138" font-size="12.5" fill="#0969da" font-weight="700" text-anchor="end">Lead keeps</text>
-  <text x="550" y="154" font-size="12.5" fill="#0969da" font-weight="700" text-anchor="end">widening</text>
+  <line x1="560" y1="196" x2="560" y2="92" stroke="#0969da" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="550" y="140" font-size="12.5" fill="#0969da" font-weight="700" text-anchor="end">Lead keeps</text>
+  <text x="550" y="156" font-size="12.5" fill="#0969da" font-weight="700" text-anchor="end">widening</text>
   <!-- Curve labels -->
   <text x="545" y="45" font-size="15" fill="#2e7d32" font-weight="700" text-anchor="end">Good Design (what DigitalWorker enforces)</text>
   <text x="545" y="62" font-size="12" fill="#2e7d32" font-style="italic" text-anchor="end">(keeps shipping linearly past month 12)</text>

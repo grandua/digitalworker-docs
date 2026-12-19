@@ -78,16 +78,17 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 
   <p style="margin: -6px 0 10px;"><small>Modeled comparison: by month 5 at ~53K LOC the repo reached mature-project scale, so bracketing Cui et al. (+26%) and METR (&minus;19% mature-repo) spans both early and mature AI benchmarks.</small></p>
 
-  <p style="margin-bottom: 6px;"><strong>Why 530 lines/day isn't AI slop — the anti-garbage receipts:</strong></p>
-  <ul style="margin-top: 0;">
-    <li><strong>Happy users in production</strong> — ~104K lines &amp; ~6,300 tests <strong>built concurrently by 1 developer</strong> across two real commercial systems in one year, not toy benchmarks.</li>
-    <li><strong>Built from 1 ticket, open-source &amp; live on NuGet:</strong> <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="proof_pillar_1">Encapsulate CLI</a> (132 unit tests) generated end-to-end from a single GitHub issue (<a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue_27" data-location="proof_pillar_1">Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr_29" data-location="proof_pillar_1">PR #29</a>).</li>
-    <li><strong>2+ years without opening a debugger once</strong> — in our own production use, modular boundaries and high test coverage let AI isolate and fix every bug without us ever stepping through code (we only review high-level design and answer AI questions in chat/TODOs).</li>
-    <li><strong>Under 5% duplication</strong> · <strong>~$60/month in AI inference</strong> (from minimized rework, not $1,000/mo token brute force).</li>
-    <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.</li>
-  </ul>
-
   <div class="dw-accordion-group" style="margin-top: 12px;">
+    <details data-details-id="why_530_lines_day_isnt_ai_slop_anti_garbage_receipts">
+      <summary><span class="dw-tag">Receipts</span> Why 530 lines/day isn't AI slop — the anti-garbage receipts<span class="dw-chev"></span></summary>
+      <ul style="margin-top: 6px;">
+        <li><strong>Happy users in production</strong> — ~104K lines &amp; ~6,300 tests <strong>built concurrently by 1 developer</strong> across two real commercial systems in one year, not toy benchmarks.</li>
+        <li><strong>Built from 1 ticket, open-source &amp; live on NuGet:</strong> <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="proof_pillar_1">Encapsulate CLI</a> (132 unit tests) generated end-to-end from a single GitHub issue (<a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue_27" data-location="proof_pillar_1">Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr_29" data-location="proof_pillar_1">PR #29</a>).</li>
+        <li><strong>2+ years without opening a debugger once</strong> — in our own production use, modular boundaries and high test coverage let AI isolate and fix every bug without us ever stepping through code (we only review high-level design and answer AI questions in chat/TODOs).</li>
+        <li><strong>Under 5% duplication</strong> · <strong>~$60/month in AI inference</strong> (from minimized rework, not $1,000/mo token brute force).</li>
+        <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.</li>
+      </ul>
+    </details>
     <details data-details-id="day_one_slower_upfront_planning_tdd_100_checks">
       <summary><span class="dw-tag">Day-1 FAQ</span> "Wait — doesn't upfront planning, TDD, and a ~100-item review make Day One <em>slower</em>?"<span class="dw-chev"></span></summary>
       <p>Only if you measure typing speed instead of <strong>shipping speed</strong>. Raw AI automates typing (the 1% that wasn't the bottleneck) and dumps the slow 99% onto <strong>your plate</strong> — hunting bad assumptions in messy code, re-prompting, and fixing regressions. DigitalWorker moves that work <strong>off your plate and onto the AI's plate</strong>. On clean/greenfield code you feel the pace immediately; on an already tangled repo, DW untangles it ticket by ticket without breaking what works.</p>

@@ -117,9 +117,9 @@ _Auto-generated from Docs/docs-map.md, Docs/Sales/Sell-Sheet.md, and Docs/Sales/
 <div class="dw-section-card">
   <div class="dw-card-title">2. Why It Keeps Pulling Away at Month 12 (We Didn't Invent Physics)</div>
 
-  <p><strong>Step 1 — The proven principle:</strong> Keeping data and the business rules that change it together inside self-contained objects (true OOP / a <strong>Rich Domain Model</strong>) is how software engineering has kept complex business systems maintainable for decades. Instead of changes rippling across dozens of files, effort stays near-linear as business logic grows more complex (Martin Fowler's flat Domain Model curve).</p>
+  <p><strong>Step 1 — Why big software doesn't collapse:</strong> Every OS, browser, and framework scales one way: <strong>self-contained parts</strong> that lock their own data and rules together, so one edit can't break three other features <em>(strict encapsulation — Martin Fowler's flat Domain Model curve)</em>. <strong>You never have to architect or understand it. DigitalWorker builds and enforces it automatically.</strong></p>
 
-  <p><strong>Step 2 — Verify DigitalWorker actually builds it (unlike raw AI's tangled procedures):</strong></p>
+  <p><strong>Step 2 — Verify DigitalWorker actually builds it:</strong></p>
 
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 12px 0;">
     <div>

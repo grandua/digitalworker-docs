@@ -63,6 +63,8 @@ The mechanism treats human-era and AI-era code identically: procedural sprawl an
 
 Both systems in our recorded demos were clean builds, not inherited rescues — the capability claim here is the method applied to legacy code, and the honest evaluation is a bounded ticket on your own worst file. Depth is greatest for C# today; other stacks are scoped case by case.
 
+We apply the same discipline to ourselves: since December 17, 2026, our own agent instruction sets run our open-source <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="deep_dive_dogfooding">Encapsulate CLI</a> as an automated Feature Envy / Primitive Obsession check on .NET changes — the same free tool available to you on NuGet.
+
 ## What beautiful, maintainable code looks like
 
 Beauty here is concrete: intent is legible, responsibilities are cohesive, and implementation details stay behind the concepts that own them. That makes future changes easier to reason about.

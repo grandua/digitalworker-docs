@@ -309,7 +309,7 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI maintenance c
 <!--Cost & Token Reality:-->
 <div class="dw-section-card">
   <div class="dw-card-media"><a href="./Sells-Sheet-Images/Infographics/11-cost-token-reality.png" target="_blank" aria-label="Enlarge: Cost & Token Reality — ~$60/month (~$720/year) for ~104K clean lines and ~6,300 tests, free trial with no card required" data-cta="enlarge_11_cost_token_reality" data-location="cost_token_reality"><img src="./Sells-Sheet-Images/Infographics/11-cost-token-reality.png" alt="Cost & Token Reality: ~$60/month (~$720/year) in AI inference built ~104K clean lines and ~6,300 tests on year-old models; free trial, prepaid from $5, pauses at $0"></a></div>
-  <div class="dw-card-cap"><strong>Zero auto-charges:</strong> Free trial with no card required, then prepaid from $5 (model cost + 20%) — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#payment-options" target="_blank" data-cta="payment_options" data-location="cost_reality">see full pricing &amp; billing details &rarr;</a></div>
+  <div class="dw-card-cap"><strong>Zero auto-charges:</strong> about $3 a workday in our own production use — free trial with no card required, then prepaid from $5 (model cost + 20%) — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#payment-options" target="_blank" data-cta="payment_options" data-location="cost_reality">see full pricing &amp; billing details &rarr;</a></div>
 </div>
 
 ---

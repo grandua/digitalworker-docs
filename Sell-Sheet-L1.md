@@ -205,7 +205,7 @@ These threads are **market evidence, not controlled studies.** Across Reddit, Ha
 </div>
 
 <a id="how-digitalworker-compares"></a>
-## How DigitalWorker Compares to Other AI Coding & Review Tools
+## How Does DigitalWorker Compare to Other AI Coding & Review Tools?
 
 Most AI developer tools either generate code fast without architectural discipline, or lint/review code only *after* messy PRs flood your queue. DigitalWorker enforces engineering structure **both upfront** (before code is written) **and during deep architectural review and refactoring**:
 
@@ -280,7 +280,7 @@ One of our developers built two real production systems in one year using the wo
 | **Regular AI** *(company trials' +26.08% task gain)*[^3] | 126 lines/day | **4.20× faster** |
 | **Regular AI** *(METR's 19%-slower mature-repo result)*[^3] | 84 lines/day | **6.31× faster** |
 
-**Quality &amp; scale receipts:** real commercial systems serving happy users in production, under 5% duplication across &#126;104K lines, 2+ years without opening a debugger once, **&#126;$60/month in AI inference on year-old models** (from minimized rework), &#126;85 commits/month sustained for nearly a year at constant effort on the &#126;51K-line commercial system, and a <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="verify_claims">live 50K+ codebase walkthrough</a> on video call.
+**Quality &amp; scale receipts:** real commercial systems serving happy users in production, under 5% duplication across &#126;104K lines, 2+ years without opening a debugger once, **&#126;$60/month — about $3 a workday — in AI inference on year-old models** (from minimized rework), &#126;85 commits/month sustained for nearly a year at constant effort on the &#126;51K-line commercial system, and a <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="verify_claims">live 50K+ codebase walkthrough</a> on video call.
 
 <details data-details-id="why_upfront_planning_tdd_100_checks_faster_day_one" markdown="1"><summary><strong>Why upfront planning, test-first TDD, and ~100 checks make Day One faster (not slower)</strong></summary>
 
@@ -377,7 +377,7 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 ---
 <a id="two-products-one-engineering-standard"></a>
 
-### How Reviewer and Agent differ
+### How Do Reviewer and Agent Differ?
 
 **Both share the same review engine — use either on its own:** **DigitalWorker Reviewer** audits pull requests you already created (with Copilot, Devin, or by hand), while **DigitalWorker Agent** writes and tests the code first, then runs that same review engine on its own work and fixes findings before opening the PR.
 
@@ -417,7 +417,7 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 </table>
 
 <a id="why-its-different"></a>
-### How DigitalWorker is different from any other AI coding agent or PR reviewer
+### How Is DigitalWorker Different from Any Other AI Coding Agent or PR Reviewer?
 
 - **A combination found nowhere else that we know of** — the AI follows a rigorous engineering process precisely instead of improvising, and applies the discipline a senior engineer would.
   <details data-details-id="a_combination_found_nowhere_else_that_we_know_details" markdown="1"><summary>Show details</summary>
@@ -700,7 +700,7 @@ Want an engineer running the DigitalWorker pipeline on your codebase instead of 
 <a id="payment-options"></a>
 ### Payment options (Self-Serve Agent & Reviewer)
 
-Both products include **free trial credit** (no card required). Beyond the trial, one payment link covers every self-serve purchase: <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="payment_section">top up your balance</a> ($5 minimum top-up). Usage costs **model cost plus 20%**, prepaid — **nothing is ever charged automatically; work pauses at zero.** In production, building &#126;104K clean lines and &#126;6,300 automated tests over one year cost roughly **$60/month ($720/year)** in AI inference on year-old models. One prepaid pool serves both Reviewer and Agent under the same GitHub customer account (Trello boards use a separate balance pool). Full mechanics — business fields, personalized links, Trello balance: <a href="https://agiledigitalworker.com/user-guide/#trial-credit-and-paid-conversion" target="_blank" data-cta="user_guide" data-location="payment_section">User Guide</a>.
+Both products include **free trial credit** (no card required). Beyond the trial, one payment link covers every self-serve purchase: <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="payment_section">top up your balance</a> ($5 minimum top-up). Usage costs **model cost plus 20%**, prepaid — **nothing is ever charged automatically; work pauses at zero.** In production, building &#126;104K clean lines and &#126;6,300 automated tests over one year cost roughly **$60/month — about $3 a workday — in AI inference on year-old models.** One prepaid pool serves both Reviewer and Agent under the same GitHub customer account (Trello boards use a separate balance pool). Full mechanics — business fields, personalized links, Trello balance: <a href="https://agiledigitalworker.com/user-guide/#trial-credit-and-paid-conversion" target="_blank" data-cta="user_guide" data-location="payment_section">User Guide</a>.
 
 ### Quick answers
 

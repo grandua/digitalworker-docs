@@ -18,7 +18,7 @@
   <text x="545" y="45" font-size="15" fill="#2e7d32" font-weight="700" text-anchor="end">Good Design (what DigitalWorker enforces)</text>
   <text x="545" y="62" font-size="12" fill="#2e7d32" font-style="italic" text-anchor="end">(keeps shipping linearly past month 12)</text>
   <text x="638" y="182" font-size="15" fill="#c62828" font-weight="700" text-anchor="end">No Design (Raw AI Slop)</text>
-  <text x="638" y="218" font-size="12" fill="#c62828" font-style="italic" text-anchor="end">(hits the cleanup wall)</text>
+  <text x="638" y="218" font-size="12" fill="#c62828" font-style="italic" text-anchor="end">(falls off the maintenance cliff)</text>
   <!-- Axis labels -->
   <text x="360" y="430" font-size="16" fill="#333" font-weight="600" text-anchor="middle">Time (Months 1 → 12+)</text>
   <text x="28" y="210" font-size="16" fill="#333" font-weight="600" text-anchor="middle" transform="rotate(-90 28 210)">Cumulative Features Shipped</text>

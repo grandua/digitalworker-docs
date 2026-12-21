@@ -41,4 +41,4 @@ To report AI-generated content or app behavior **to GitHub**, use the `⋯` menu
 
 ---
 
-**Related:** [Privacy Policy](/privacy/) · [Terms of Service & EULA](/terms/) · [DigitalWorker Home](/)
+**Related:** [Privacy Policy](/privacy/) · [Terms of Service & EULA](/terms/) · [DigitalWorker Home](../../../../..)

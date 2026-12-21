@@ -12,7 +12,7 @@ description: "Why regular AI delivery speed is fake from the first draft, and ho
 
 <div class="dw-hero-callout">
   <p><strong>DigitalWorker</strong> is a multi-role team of AI coding agents that builds and evolves clean software of any size — <strong>4–6× faster than regular AI on day one, pulling further ahead by month 12</strong> (<a href="#speed-math" data-cta="verify_claims" data-location="header">production-rate math</a>). Tight Agile engineering loops — just-enough design, test-first implementation, and <strong>continuous review and refactoring</strong> — keep each business rule in one place, <strong>prevent AI slop, and untangle legacy spaghetti</strong>. Start with our <strong>read-only AI code reviewer</strong> on your PRs, run the agent team, or bring in our engineers anytime.</p>
-  <p><strong>Proven on real production systems — not toy demos:</strong> One of our developers used the workflow DigitalWorker Agent now automates to build two production systems in one year: <strong>~104K lines and ~6,300 automated tests. AI wrote the code and tests — virtually none by hand.</strong></p>
+  <p><strong>Proven on real production systems — not toy demos:</strong> One of our developers used the process DigitalWorker Agent now automates to build two production systems in one year: <strong>~104K lines and ~6,300 automated tests. AI wrote the code and tests — virtually none by hand.</strong></p>
 </div>
 
 <!--CTA bar:-->
@@ -264,7 +264,7 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 <a id="speed-math"></a>
 #### Where does 4–6× come from?
 
-One of our developers built two real production systems in one year using the workflow DigitalWorker Agent now automates. **AI wrote the application code and tests — virtually none by hand.** We made design decisions, reviewed changes, and approved releases.
+One of our developers built two real production systems in one year using the process and the instruction engine DigitalWorker Agent now automates. **AI wrote the application code and tests — virtually none by hand.** We made design decisions, reviewed changes, and approved releases.
 
 | Production record | Lines remaining | Automated tests |
 |---|---:|---:|
@@ -576,7 +576,7 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 
 ### Our Production Experience
 
-**We've used the workflow DigitalWorker Agent now automates every day for 2 years.** With that process, **we've completed several production projects**, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting; AI wrote the code and tests — virtually none by hand. **All of them run smoothly in production today.**
+**We've used the process DigitalWorker Agent now automates every day for 2 years.** With it, **we've completed several production projects**, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting; AI wrote the code and tests — virtually none by hand. **All of them run smoothly in production today.**
 
 In our own production work, **the greenfield codebase reached approximately 53,000 lines by month five, averaging over 10,000 lines per month, including the code for about 4,000 automated tests.** During the same 12-month period, **we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.**
 
@@ -748,7 +748,7 @@ Developers, architects, CTOs, and product teams working on software codebases la
 
 <details data-details-id="what_s_the_story_behind_digitalworker_agent" markdown="1"><summary><strong>What's the story behind DigitalWorker Agent?</strong></summary>
 
-We've used the workflow DigitalWorker Agent now automates every day for 2 years. With that process, we've completed several production projects, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting; AI wrote the code and tests — virtually none by hand. All of them run smoothly in production today. In our own production work, the greenfield codebase reached approximately 53,000 lines by month five, averaging over 10,000 lines per month, including the code for about 4,000 automated tests. During the same 12-month period, we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort — <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#4-production-velocity--inspectable-receipts" target="_blank" data-cta="blog" data-location="quick_answers">inspect the receipts</a>.
+We've used the process DigitalWorker Agent now automates every day for 2 years. With it, we've completed several production projects, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting; AI wrote the code and tests — virtually none by hand. All of them run smoothly in production today. In our own production work, the greenfield codebase reached approximately 53,000 lines by month five, averaging over 10,000 lines per month, including the code for about 4,000 automated tests. During the same 12-month period, we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort — <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#4-production-velocity--inspectable-receipts" target="_blank" data-cta="blog" data-location="quick_answers">inspect the receipts</a>.
 
 </details>
 
@@ -797,6 +797,15 @@ Yes — <a href="mailto:info@agiledigitalworker.com?subject=Public-Safe%20Task%2
 <details data-details-id="what_does_digitalworker_replace_or_augment" markdown="1"><summary><strong>What does DigitalWorker replace or augment?</strong></summary>
 
 Any AI coding agents and copilots at any autonomy level; code review tools — local, CI, AI-driven or not; and operational procedures or checklists where AI automation kept skipping instructions. **Not replaced:** light human oversight on large or prompt-heavy work, and deterministic quality tools — static analysis, linters, security checks, NDepend/SonarQube.
+
+</details>
+
+<details data-details-id="what_are_the_real_limits_and_trade_offs" markdown="1"><summary><strong>What are the real limits and trade-offs?</strong></summary>
+
+- **Light human checkpoints remain yours:** in our production use, that means reviewing roughly **5–10%** of the Agent's upfront plan and class design (and changing even less), doing a quick check of class structure and overall size in the final diff, and running a brief smoke end-to-end check after AI executes the full end-to-end test plan.
+- **Longer per-run wall time than chat-first coding:** a single run takes longer than a quick chat prompt because the agent executes upfront design, test-first implementation, ~100-item review, and refactoring before opening a PR — you pay minutes of machine time up front to avoid hours of human rework.
+- **Non-deterministic LLM judgment:** model judgment is not deterministic, which is why DigitalWorker pairs enforced checklists with deterministic compiler/test/coverage gates and bounded human checkpoints.
+- **No screenshot-based visual UX verification yet:** the agent works from code, tests, and text, it does not take rendered screenshots for self-verification yet (see [Current limitations](https://agiledigitalworker.com/user-guide/#current-limitations)).
 
 </details>
 

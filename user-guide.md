@@ -322,6 +322,10 @@ When Digital Worker finishes a card:
 
 ## Current limitations
 
+- **Light human review and smoke testing remain yours.** In production use, expect to review roughly 5–10% of the upfront plan and class design (changing even less), do a quick check of class structure and overall diff size before merging, and run a brief smoke end-to-end check after AI executes the full end-to-end test plan.
+- **Runs take longer per task than chat-first coding.** Because Digital Worker spends time on upfront design, test-first implementation, ~100-item review, and refactoring before opening a PR, individual runs take longer than an interactive chat turn (see [How long does a task take?](#how-long-does-a-task-take) below).
+- **Runs consume real tokens.** Every run draws down your free trial or prepaid credit balance; work pauses automatically at $0 with no auto-charges (see [Trial Credit and Paid Conversion](#trial-credit-and-paid-conversion)).
+- **LLM judgment is not deterministic.** Enforced checklists, deterministic compiler/test/coverage checks, and bounded human checkpoints reduce drift, but do not guarantee a defect-free pull request.
 - **Visual UX verification by AI using screenshots is not currently supported.** Tasks that require rendering or visually verifying a UI are not supported; the agent works from code, tests, and text, not from rendered screenshots. You can still request UX/design planning (layout, interaction copy, information architecture) and code-level UI changes, but the agent cannot visually verify the rendered result.
 
 ---

@@ -13,6 +13,8 @@ description: "End User License Agreement and Terms of Service governing DigitalW
 
 This End User License Agreement and Terms of Service (together, the "Agreement") governs your access to and use of **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps, optional Trello workflows, and documentation (collectively, the "Service"). By installing or using the Service, you ("Customer" or "you") agree to this Agreement.
 
+> **Standalone Tools Notice:** Command-line tools distributed separately — currently **Encapsulate CLI** (`DigitalWorker.EncapsulateCLI`) — are not the Service. They are licensed under the Agile Design LLC Source-Available License (see the [LICENSE](https://github.com/grandua/Digital-Worker-Demo/blob/main/LICENSE) in the official repository), run entirely on your machine with no telemetry or data collection, and are not governed by this Agreement.
+
 > **GitHub Marketplace Notice:** This Agreement is solely between you and Agile Design llc. GitHub, Inc. is not a party to this Agreement, is not responsible for the Service, and has no liability or support obligation under this Agreement.
 
 ---

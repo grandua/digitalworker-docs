@@ -12,6 +12,8 @@ description: "How Agile Design LLC collects, processes, and deletes GitHub, Trel
 **Contact:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com)  
 **Scope:** **DigitalWorker Reviewer**, **DigitalWorker Agent**, related GitHub Apps, and optional Trello workflows.
 
+**Standalone Local Tools:** Command-line tools distributed separately under the Agile Design LLC Source-Available License — currently **Encapsulate CLI** (`DigitalWorker.EncapsulateCLI`) — are not part of the Service described in this Policy. They run entirely on your machine, make no network connections, and collect no Personal Data, usage statistics, or telemetry of any kind; your source code never leaves your machine. They are governed by their own [LICENSE](https://github.com/grandua/Digital-Worker-Demo/blob/main/LICENSE), not this Policy.
+
 Agile Design llc is solely responsible for the collection, processing, privacy, security, and integrity of Personal Data collected by DigitalWorker. GitHub, Inc. does not control and is not responsible for Agile Design llc's handling of data transmitted to DigitalWorker.
 
 ---

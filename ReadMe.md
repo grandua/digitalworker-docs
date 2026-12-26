@@ -349,6 +349,7 @@ Want to see how it works under the hood — the 20+ year-old architecture princi
         "addressCountry": "US"
       },
       "sameAs": [
+        "https://agiledesignlab.com/",
         "https://www.linkedin.com/company/agile-design-llc/",
         "https://twitter.com/AgileDesignLLC"
       ]

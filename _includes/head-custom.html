@@ -556,6 +556,70 @@
     background-size: 22px 22px;
   }
 }
+
+/* Step 1.4: Top Jump TOC pill bar, inline CLI callout, and readable typography/measure */
+.markdown-body.dw-l1-prose {
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+.markdown-body.dw-l1-prose > p:not(.dw-hero-links):not(.f5):not(.dw-compare-sub):not(.dw-compare-footnote):not(.dw-compare-cta),
+.markdown-body.dw-l1-prose > ul,
+.markdown-body.dw-l1-prose > ol {
+  max-width: 78ch;
+}
+.dw-toc-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 14px 0 18px;
+  padding: 10px 14px;
+  background: #f6f8fa;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.dw-toc-bar__label {
+  font-weight: 600;
+  color: #57606a;
+  margin-right: 2px;
+}
+.dw-toc-bar a {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  color: #0969da;
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.dw-toc-bar a:hover {
+  background: #ddf4ff;
+  border-color: #0969da;
+  text-decoration: none;
+}
+.dw-cli-inline {
+  margin: 14px 0 18px;
+  padding: 10px 14px;
+  background: #f6f8fa;
+  border-left: 3px solid #0969da;
+  border-radius: 0 6px 6px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+@media (max-width: 600px) {
+  .markdown-body.dw-l1-prose {
+    font-size: 15px;
+  }
+  .dw-toc-bar {
+    padding: 8px 10px;
+    gap: 5px 6px;
+    font-size: 12.5px;
+  }
+}
 </style>
 <!-- DigitalWorker entity schema for AI-search/GEO: Organization + products.
      sameAs URLs verified live 2026-11-15 (curl) + Listings/listings-log.md.

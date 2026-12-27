@@ -10,7 +10,7 @@
     {% include head-custom.html %}
   </head>
   <body>
-    <div class="container-lg px-3 mt-5 mb-0 markdown-body">
+    <div class="container-lg px-3 mt-5 mb-0 markdown-body{% if page.url == "/Sell-Sheet-L1/" %} dw-l1-prose{% endif %}">
       {% if site.title and site.title != page.title %}
       <header class="mb-3">
         <a class="f4 text-bold no-underline" href="{{ "/" | relative_url }}">

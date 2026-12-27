@@ -205,18 +205,186 @@ These threads are **market evidence, not controlled studies.** Across Reddit, Ha
 </div>
 
 <a id="how-digitalworker-compares"></a>
-## How Does DigitalWorker Compare to Other AI Coding & Review Tools?
+## How Does DigitalWorker Compare to Other AI Coding & Review Approaches?
 
-Most AI developer tools either generate code fast without architectural discipline, or lint/review code only *after* messy PRs flood your queue. DigitalWorker enforces engineering structure **both upfront** (before code is written) **and during deep architectural review and refactoring**:
+DigitalWorker ships two standalone GitHub apps built on the same ~100-item engineering standard. Compare each against the approach you use today:
 
-| Capability | Raw AI Coding Agents<br>*(Copilot, Codex, Devin)* | Downstream AI PR Reviewers<br>*(CodeRabbit, Qodo, etc.)* | Static Hook & Slop Linters<br>*(aislop, Codictator, static CI)* | **DigitalWorker**<br>*(Agent or Reviewer; Optional DFY)* |
-|---|---|---|---|---|
-| **Architecture and class design gate before code generation** | Manual, chat-driven; drifts mid-task | No (reviews after PR is written) | No (blocks mechanical violations only) | **Yes — architecture & class design reviewed by AI and surfaced to you in a dry run before code** |
-| **Rich Domain Model & Clean Architecture output** | No — defaults to procedural / Anemic Domain Models | Comments only; does not architect or write domain models | No (does not generate or enforce domain models) | **Yes — encapsulates data + behavior; reuses existing classes** |
-| **Enforced test-first TDD & anti-gaming gates** | Frequently skips or weakens tests under pressure | No (reviews after tests are written) | No — checks syntax/style hooks only; cannot enforce TDD | **Yes — Instruction Engine + compiler/test/coverage gates** |
-| **Deep architectural review & refactoring pass** | Minimal; repeats duplication across tasks | Downstream diff comments; queue volume still grows | Surface residue, file size, secrets only | **Yes — ~100-item checklist review + autonomous refactoring (Agent) or read-only PR audit (Reviewer)** |
-| **Public PR evaluation before repository installation or authorization** | No — requires local IDE/CLI setup, repo indexing, local or GitHub repo install | No — repo install required | No AI PR review (CLI install or public scan only) | **Yes — free zero-install public PR mirror** |
-| **Optional Done-for-You delivery on same pipeline** | No | No | No | **Yes — bounded diagnostic + incremental tested PR slices** |
+<h3 class="dw-compare-heading"><span class="dw-tag">Table 1</span> Building &amp; Refactoring Code: DW Agent vs. Alternatives</h3>
+<p class="dw-compare-sub">For developers, founders, and architects handing feature builds, bug fixes, or messy-code cleanup to an AI agent.</p>
+<p class="dw-compare-scroll-hint">Swipe horizontally to compare all columns &rarr;</p>
+<div class="dw-compare-wrap">
+  <table class="dw-compare">
+    <colgroup>
+      <col style="width:21%;">
+      <col style="width:22%;">
+      <col style="width:29%;">
+      <col style="width:28%;">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>What Matters</th>
+        <th>Raw AI Coding Agents<span class="th-sub">Copilot, Codex, Devin</span></th>
+        <th>Skills &amp; Rules Files<span class="th-sub">AGENTS.md, CLAUDE.md, Ponytail, Poteto (pstack)*</span></th>
+        <th class="dw-col-hl">DigitalWorker Agent<span class="th-sub">GitHub app · optional Done-for-You</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="cap-cell"><abbr title="Known in software design as a Rich Domain Model: each object owns its own data and business rules together, instead of passive data bags manipulated by scattered scripts.">Well-encapsulated model</abbr> &amp; Clean Architecture</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Even the 1st draft defaults to scattered scripts (everything depends on everything)</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> <strong>Ponytail:</strong> keeps whatever structure already exists. <strong>Poteto:</strong> favors data structures over branching — neither enforces encapsulation or Clean Architecture with dependency-inverted layers</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Enforces Clean Architecture</strong> with dependency-inverted layers and keeps data + rules together inside cohesive objects</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Duplicated classes</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Invents new helper/service classes instead of reusing existing ones</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No duplicate class check at all</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Checks existing classes before creating new ones</strong> and merges duplicates</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Design checklist before coding</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No design checklist; jumps straight to code with silent guesses</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No class-design checklist (<strong>Ponytail:</strong> list callers/scope only; <strong>Poteto:</strong> pick a playbook — neither reviews class design before coding)</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Written design &amp; trade-offs reviewed before coding</strong> — optional 2-min human approval</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">How rules are enforced</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Improvises from training data; no enforced engineering rules</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Advisory text files only — the model chooses whether to follow them (ETH Zurich: no general task gain, +20% cost)</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Enforced multi-stage instruction engine</strong> — steps and checks fire automatically at every stage</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Tests written first &amp; quality gates</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No test-first gate; often skips, weakens, or fakes tests</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> <strong>Ponytail:</strong> not test-first (leaves 1 small check for non-trivial code). <strong>Poteto:</strong> advisory test-first skill (skippable if mocks feel heavy). Neither blocks bad code</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Hard gates at every stage</strong> — failing tests before coding, build/test/coverage checks, and anti-gaming checks</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Test &amp; <abbr title="Checks whether tests actually catch injected bugs (flipped conditions, missing checks), not just whether lines ran.">mutation coverage</abbr> visibility</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No visibility or threshold gate</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No coverage or mutation gate during your task <em>(Ponytail runs mutation checks only in its own offline benchmarks)</em></td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Coverage &amp; mutation-testing checks built in</strong> (e.g. Calculator domain: 92.9% killed mutants)</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Code-smell review coverage</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Minimal; leaves bloated methods and duplication behind</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> <strong>&lt;50% of classic code smells</strong> (focused on bloat, dead code, scattered checks — misses full object-oriented &amp; coupling catalog)</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>~100-item catalog</strong> covering object-oriented design, coupling, bloat, architecture, enterprise patterns &amp; naming</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Refactoring pass</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Rarely refactors unless explicitly asked</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> <strong>Ponytail:</strong> trims/flattens bloat. <strong>Poteto:</strong> behavior-preserving refactor playbook — both advisory, neither enforces a full ~100-item cleanup pass</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Dedicated plan, execute &amp; re-verify refactoring pass</strong> before handing off the change</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Holds pace past 50K+ lines</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Falls off the maintenance cliff; endless fix loops</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Cleaner than bare prompting, but advisory rules weaken as files &amp; context grow</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Proven on ~53K &amp; ~51K production lines</strong> — under 5% duplication, 2+ yrs debugger-free</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Done-for-You delivery option</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> DIY prompt maintenance</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Fixed-scope audit + incremental tested changes</strong> on the same pipeline</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p class="dw-compare-footnote">*<strong>About the skills:</strong> <em>Ponytail</em> trims bloat and over-engineering; <em>Poteto (<code>pstack</code>)</em> keeps agent instructions lean and adds structured playbooks (including refactoring and an optional test-first skill). Both beat bare prompting — yet neither improves encapsulation or code-growth scalability, and both remain advisory Markdown files rather than an enforced delivery pipeline. <strong>Rich Domain Model</strong> = each object owns its own data and business rules together.</p>
+<p class="dw-compare-cta">&rarr; <a href="#get-digitalworker-agent" data-cta="jump_to_agent_setup" data-location="comparison_table_agent"><strong>Install DW Agent (~2 min, free trial, no card)</strong></a> · <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr_29" data-location="comparison_table_agent">Inspect live Issue #27 &rarr; PR #29</a></p>
+
+<h3 class="dw-compare-heading"><span class="dw-tag dw-tag--green">Table 2</span> Reviewing Existing Pull Requests: DW Reviewer vs. Alternatives</h3>
+<p class="dw-compare-sub">Read-only, zero write access (comments only) — for developers keeping Copilot, Codex, Cursor, or human authors.</p>
+<p class="dw-compare-scroll-hint">Swipe horizontally to compare all columns &rarr;</p>
+<div class="dw-compare-wrap">
+  <table class="dw-compare dw-compare--5">
+    <colgroup>
+      <col style="width:19%;">
+      <col style="width:18%;">
+      <col style="width:20%;">
+      <col style="width:20%;">
+      <col style="width:23%;">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>What It Checks</th>
+        <th>Static Linters &amp; Hooks<span class="th-sub">aislop, Codictator, static CI</span></th>
+        <th>Skills Used for Review<span class="th-sub">Ponytail review, Poteto (pstack)*</span></th>
+        <th>AI Review Bots<span class="th-sub">CodeRabbit, Qodo, etc.</span></th>
+        <th class="dw-col-hl">DigitalWorker Reviewer<span class="th-sub">Read-only GitHub app</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="cap-cell"><abbr title="Checks for Rich Domain Model vs. Anemic Domain Model: data and business rules living together inside cohesive objects instead of empty data bags plus scattered scripts.">Well-encapsulated model</abbr> audit</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Cannot judge data &amp; rule ownership</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> <strong>Poteto:</strong> checks data-shape modeling; <strong>Ponytail:</strong> no encapsulation audit</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No standard audit for passive data bags vs. encapsulated objects</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Audits encapsulation &amp; domain ownership</strong> across every change</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Clean Architecture &amp; dependency-inverted layers</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Surface rules &amp; file size only</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No Clean Architecture / layer-inversion rules</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Only if you manually write custom architecture rules (mostly diff-focused)</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Fully checks Clean Architecture</strong> with dependency-inverted layers out of the box</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Code-smell catalog coverage</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Mechanical surface checks only</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> <strong>&lt;50% of classic smells</strong> (bloat, dead code, scattered branches)</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Ad-hoc diff observations; no structured full catalog</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>~100-item structured catalog</strong> with severity tags &amp; A–F score</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Repo-wide duplicated code</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Exact/copy-paste clones only</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Checks nearby helpers; no full-repo semantic scan</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> <strong>CodeRabbit:</strong> diff neighborhood only. <strong>Qodo:</strong> repo-wide search, though re-generated logic still slips through</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Checks repo-wide &amp; re-implemented duplicate logic</strong></td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Duplicated classes</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Cannot detect equivalent classes</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No duplicate class check at all</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Does not search for duplicate classes re-built differently</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Flags duplicate classes</strong> re-implemented under different names</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Missing tests &amp; test gaps</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No behavioral gap analysis</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> <strong>Ponytail:</strong> checks 1 small test exists. <strong>Poteto:</strong> verification focus; no coverage gate</td>
+        <td><span class="dw-st dw-st-yes">&#10003;</span> <strong>Qodo:</strong> strong test-gap detection. <strong>CodeRabbit:</strong> lighter branch coverage checks</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Flags missing tests, weak assertions &amp; untested paths</strong></td>
+      </tr>
+      <tr>
+        <td class="cap-cell"><abbr title="Martin Fowler's Patterns of Enterprise Application Architecture (PEAA): proven patterns for organizing business logic, data access, and layering.">Enterprise architecture patterns</abbr></td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No enterprise-pattern checklist</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> No standard enterprise-pattern audit</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Checks proven enterprise patterns</strong> (e.g. business rules vs. scripts)</td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Naming &amp; readability</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Formatting/lint rules only</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Anti-slop &amp; clarity checks</td>
+        <td><span class="dw-st dw-st-yes">&#10003;</span> Good inline naming &amp; style comments</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Audits naming clarity &amp; domain vocabulary</strong></td>
+      </tr>
+      <tr>
+        <td class="cap-cell">Try on a real PR before installing</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Requires local tool or scan</td>
+        <td><span class="dw-st dw-st-part">&#9680;</span> Must install skill locally</td>
+        <td><span class="dw-st dw-st-no">&#10005;</span> Repository install required</td>
+        <td class="dw-col-hl"><span class="dw-st dw-st-yes">&#10003;</span> <strong>Free zero-install public PR test</strong> — results in minutes</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p class="dw-compare-footnote"><em>Enterprise architecture patterns</em> = proven design patterns from Martin Fowler's <em>Patterns of Enterprise Application Architecture</em> (organizing business rules, data access, and layer boundaries). Read-only by design: zero write access to your code, comments only, 1-click uninstall.</p>
+<p class="dw-compare-cta">&rarr; <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="comparison_table_reviewer"><strong>Install DW Reviewer (~1 min, read-only, free trial)</strong></a> · <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="comparison_table_reviewer">Try free on a public PR (no install)</a> · <a href="https://github.com/grandua/dw-public-reviews/pull/16" target="_blank" data-cta="view_pr_16" data-location="comparison_table_reviewer">Inspect OrchardCore PR #16 mirror</a></p>
 
 <a id="imagine"></a>
 <div class="dw-imagine-box">

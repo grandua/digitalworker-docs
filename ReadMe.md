@@ -17,7 +17,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 <!--CTA bar:-->
 <div class="dw-cta-grid">
   <div class="dw-cta-card dw-cta-card--primary">
-    <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_agent_setup" data-location="header">Install DigitalWorker Agent</a>
+    <a href="https://agiledigitalworker.com/install-agent/" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_agent_setup" data-location="header">Install DigitalWorker Agent</a>
     <span class="dw-cta-sub">~2 min GitHub App setup · free trial, no card</span>
   </div>
   <div class="dw-cta-card">
@@ -25,8 +25,8 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
     <span class="dw-cta-sub">Stalled AI app or new build · bounded diagnostic · no blind rewrite</span>
   </div>
 </div>
-<p class="dw-hero-links"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="header">Get a free PR review — no install</a> (public PR URL, minutes) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="header">Run Encapsulate CLI</a> (free local scan — no telemetry) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">Ask DigitalWorker for free</a></p>
-<p class="dw-hero-links"><strong>Written for:</strong> vibe coders and AI-agent users tired of babysitting AI and cleaning up its slop.</p>
+<p class="dw-hero-links"><a href="https://agiledigitalworker.com/free-pr-review/" data-cta="jump_to_mirror_review" data-location="header">Get a free PR review — no install</a> (public PR URL, minutes) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a></p>
+<p class="dw-hero-links"><strong>Written for:</strong> vibe coders and AI-agent users tired of babysitting AI and cleaning up its slop. <strong>Senior developer or architect?</strong> <a href="https://agiledigitalworker.com/Sell-Sheet-L1/" data-cta="read_full_case" data-location="header_fast_lane">Jump straight to the full technical case, code diffs &amp; tool comparisons &rarr;</a></p>
 
 ---
 *Saving the world from spaghetti code.*
@@ -174,7 +174,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
         <li><strong>Built from 1 ticket, open-source &amp; live on NuGet:</strong> <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="proof_pillar_1">Encapsulate CLI</a> (132 unit tests) generated end-to-end from a single GitHub issue (<a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue_27" data-location="proof_pillar_1">Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr_29" data-location="proof_pillar_1">PR #29</a>) — and since Dec 17, 2026 it <strong>polices DigitalWorker's own C# output</strong> on every change. The CLI itself is fully local — <strong>no telemetry, no network calls, nothing leaves your machine</strong>.</li>
         <li><strong>2+ years without opening a debugger once</strong> — in our own production use, modular boundaries and high test coverage let AI isolate and fix every bug without us ever stepping through code (we only review high-level design and answer AI questions in chat/TODOs).</li>
         <li><strong>Under 5% duplication</strong> · <strong>~$60/month in AI inference</strong> (from minimized rework, not $1,000/mo token brute force).</li>
-        <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.</li>
+        <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" data-cta="book_scoping_call" data-location="proof_pillar_1">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.</li>
       </ul>
     </details>
     <details data-details-id="day_one_slower_upfront_planning_tdd_100_checks">
@@ -247,7 +247,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
     <p style="margin: 0;"><strong>With clean boundaries, codebase size stops being a maintenance cliff — there is no "too big for AI" anymore.</strong> Raw AI is drowning in 40 tangled files, <strong>burning your tokens in fix loops</strong> to break what already worked.</p>
   </blockquote>
 
-  <div class="dw-card-cap" style="margin-top: 12px;"><strong>Don't take our word for it — test it on one real task today:</strong> every week on unguarded AI adds more spaghetti to untangle later. <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="proof_pillar_2"><strong>Install DW Agent (~2 min, free trial, no card, PR-only)</strong></a> or <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="proof_pillar_2"><strong>get a zero-install public PR review in minutes &rarr;</strong></a></div>
+  <div class="dw-card-cap" style="margin-top: 12px;"><strong>Don't take our word for it — test it on one real task today:</strong> every week on unguarded AI adds more spaghetti to untangle later. <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="proof_pillar_2"><strong>Install DW Agent (~2 min, free trial, no card, PR-only)</strong></a> or <a href="https://agiledigitalworker.com/free-pr-review/" target="_blank" data-cta="jump_to_mirror_review" data-location="proof_pillar_2"><strong>get a zero-install public PR review in minutes &rarr;</strong></a></div>
 
 </div>
 
@@ -340,7 +340,7 @@ Want to see how it works under the hood — the 20+ year-old architecture princi
 
 <div class="dw-cta-grid">
   <div class="dw-cta-card dw-cta-card--primary">
-    <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_agent_setup" data-location="bottom_page">Install DigitalWorker Agent</a>
+    <a href="https://agiledigitalworker.com/install-agent/" class="dw-cta-btn dw-cta-btn--primary" data-cta="jump_to_agent_setup" data-location="bottom_page">Install DigitalWorker Agent</a>
     <span class="dw-cta-sub">~2 min GitHub App setup · free trial, no card</span>
   </div>
   <div class="dw-cta-card">
@@ -348,7 +348,7 @@ Want to see how it works under the hood — the 20+ year-old architecture princi
     <span class="dw-cta-sub">Stalled AI app or new build · bounded diagnostic first · no blind rewrite</span>
   </div>
 </div>
-<p class="dw-hero-links"><a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="bottom_page">Get a free PR review — no install</a> (public PR URL, minutes) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="bottom_page">Run Encapsulate CLI</a> (free local scan — no telemetry) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="bottom_page">Ask DigitalWorker for free</a></p>
+<p class="dw-hero-links"><a href="https://agiledigitalworker.com/free-pr-review/" data-cta="jump_to_mirror_review" data-location="bottom_page">Get a free PR review — no install</a> (public PR URL, minutes) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="bottom_page">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="bottom_page">Inspect live demo repo</a></p>
 <p class="dw-hero-links">Want a zero-install public PR review first? Use the link above. No GitHub account, devs, or coding background? <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#objection-answers" target="_blank" data-cta="read_full_case" data-location="bottom_page">See options &amp; turnkey setup &rarr;</a></p>
 
 <script type="application/ld+json">

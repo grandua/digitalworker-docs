@@ -413,6 +413,86 @@
   font-weight: 600;
   color: #1f2328;
   background: #fcfcfd;
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  box-shadow: 2px 0 6px rgba(31, 35, 40, 0.06);
+}
+.markdown-body table.dw-compare thead th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  box-shadow: 2px 0 6px rgba(31, 35, 40, 0.06);
+}
+.dw-compare-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 6px;
+}
+.dw-compare-tab,
+.dw-compare-tab-all {
+  appearance: none;
+  border: 1px solid #d0d7de;
+  background: #f6f8fa;
+  color: #24292f;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.3;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.dw-compare-tab:hover,
+.dw-compare-tab-all:hover {
+  border-color: #0969da;
+  color: #0969da;
+}
+.dw-compare-tab.is-active,
+.dw-compare-tab-all.is-active {
+  background: #0969da;
+  border-color: #0969da;
+  color: #ffffff;
+}
+.dw-compare-tab-all {
+  margin-left: auto;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 6px 11px;
+  background: #ffffff;
+  color: #57606a;
+}
+.dw-compare-tabs-root.dw-tabs-ready .dw-compare-panel {
+  display: none;
+}
+.dw-compare-tabs-root.dw-tabs-ready .dw-compare-panel.is-active {
+  display: block;
+}
+.dw-compare-switch-note {
+  display: none;
+  font-size: 13px;
+  color: #57606a;
+  margin: -4px 0 12px;
+}
+.dw-compare-tabs-root.dw-tabs-ready .dw-compare-switch-note {
+  display: block;
+}
+.dw-compare-inline-switch {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #0969da;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.dw-compare-inline-switch:hover {
+  color: #0550ae;
 }
 .markdown-body table.dw-compare abbr {
   text-decoration: underline dotted #57606a;
@@ -734,11 +814,52 @@
     });
   }
 
+  function initCompareTabs() {
+    document.querySelectorAll('.dw-compare-tabs-root').forEach(function (root) {
+      if (root.dataset.dwTabsInit) return;
+      root.dataset.dwTabsInit = '1';
+      root.classList.add('dw-tabs-ready');
+      var btns = root.querySelectorAll('[data-dw-tab-btn]');
+      var panels = root.querySelectorAll('[data-dw-tab-panel]');
+      function activate(key) {
+        btns.forEach(function (b) {
+          var on = b.getAttribute('data-dw-tab-btn') === key;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        panels.forEach(function (p) {
+          var show = key === 'both' || p.getAttribute('data-dw-tab-panel') === key;
+          p.classList.toggle('is-active', show);
+        });
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          activate(b.getAttribute('data-dw-tab-btn'));
+        });
+      });
+      root.querySelectorAll('[data-dw-tab-switch]').forEach(function (sw) {
+        sw.addEventListener('click', function () {
+          var key = sw.getAttribute('data-dw-tab-switch');
+          var selectedButton = Array.prototype.find.call(btns, function (button) {
+            return button.getAttribute('data-dw-tab-btn') === key;
+          });
+          if (!selectedButton) return;
+          selectedButton.focus({ preventScroll: true });
+          activate(key);
+          if (typeof root.scrollIntoView === 'function') {
+            root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+    });
+  }
+
   function onDomReady() {
     document.querySelectorAll('details[open]').forEach(markSuppressedOpen);
     domReady = true;
     injectMailtoUtms();
     openDetailsForHash();
+    initCompareTabs();
   }
 
   if (document.readyState === 'loading') {

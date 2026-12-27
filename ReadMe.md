@@ -33,7 +33,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 <!--Overview Video:-->
 <div class="dw-section-card">
   <div class="dw-card-title">Overview Video — 4–6× Faster on Day One, Pulling Away by Month 12</div>
-  <div class="dw-card-media"><a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" data-cta="watch_intro_video_youtube" data-location="l0_video" aria-label="Watch the DigitalWorker overview video on YouTube"><img src="https://agiledigitalworker.com/Videos/DW-intro.png" width="100%" alt="DigitalWorker overview video — watch on YouTube" style="display: block; border-radius: 6px; border: 1px solid #d0d7de;"></a></div>
+  <div class="dw-card-media"><a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" class="dw-video-thumb" data-cta="watch_intro_video_youtube" data-location="l0_video" aria-label="Watch the DigitalWorker overview video on YouTube"><img src="https://agiledigitalworker.com/Videos/DW-intro.png" width="100%" alt="DigitalWorker overview video — watch on YouTube" style="display: block; border-radius: 6px; border: 1px solid #d0d7de;"></a></div>
   <div class="dw-card-cap"><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" data-cta="watch_intro_video_youtube" data-location="l0_video">Watch on YouTube</a></div>
 </div>
 
@@ -92,7 +92,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
       </ul>
     </details>
     <details data-details-id="day_one_slower_upfront_planning_tdd_100_checks">
-      <summary><span class="dw-tag">Day-1 FAQ</span> "Wait — doesn't upfront planning, TDD, and a ~100-item review make Day One <em>slower</em>?"<span class="dw-chev"></span></summary>
+      <summary><span class="dw-tag">Day-1 FAQ</span> <span>"Wait — doesn't upfront planning, TDD, and a ~100-item review make Day One <em>slower</em>?"</span><span class="dw-chev"></span></summary>
       <p>Only if you measure typing speed instead of <strong>shipping speed</strong>. In METR's controlled trial, experienced developers thought AI made them ~20% faster — it actually made them <strong>19% slower</strong>. Raw AI automates typing (the 1% that wasn't the bottleneck) and dumps the slow 99% onto <strong>your plate</strong> — hunting bad assumptions in messy code, re-prompting, and fixing regressions. DigitalWorker moves that work <strong>off your plate and onto the AI's plate</strong>. On clean/greenfield code you feel the pace immediately; on an already tangled repo, DW untangles it ticket by ticket without breaking what works.</p>
       <details data-details-id="day_one_sub_upfront_planning" style="margin: 8px 0 8px 14px;">
         <summary>How does upfront planning save hours on Day One?<span class="dw-chev"></span></summary>
@@ -165,7 +165,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 
 </div>
 
-<details data-details-id="why_raw_ai_speed_is_expensive_to_own_cleanup_is_needed_by_mi" markdown="1"><summary><span class="dw-tag">Hidden Cost</span>Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>
+<details data-details-id="why_raw_ai_speed_is_expensive_to_own_cleanup_is_needed_by_mi" markdown="1"><summary><span class="dw-tag">Hidden Cost</span> Why raw AI speed is expensive to own (cleanup is needed by minute 10)<span class="dw-chev"></span></summary>
 
 **Fast to ship, expensive to own** — raw AI writes **instant legacy code you end up renting from the model. We remove the expensive part.**
 
@@ -224,7 +224,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 <!--Quickstart Walkthroughs:-->
 <div class="dw-accordion-group">
 
-<details data-details-id="watch_the_1_2_minute_github_app_walkthroughs_revi" markdown="1"><summary><span class="dw-tag">Walkthrough</span>Watch the 1–2 minute GitHub App walkthroughs (Reviewer &amp; Agent GIFs)<span class="dw-chev"></span></summary>
+<details data-details-id="watch_the_1_2_minute_github_app_walkthroughs_revi" markdown="1"><summary><span class="dw-tag">Walkthrough</span> Watch the 1–2 minute GitHub App walkthroughs (Reviewer &amp; Agent GIFs)<span class="dw-chev"></span></summary>
 
 <div class="dw-gallery-box">
   <div class="dw-gallery-header">Start in 1–2 Minutes — Full GitHub Flow (Start to Finish)</div>
@@ -242,7 +242,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 </details>
 
-<details data-details-id="recognize_your_project_8_signs_you_hit_the_ai_stru" markdown="1"><summary><span class="dw-tag">Self-Check</span>Recognize your project? 8 signs you hit the AI maintenance cliff (whack-a-mole bugs, token burn, babysitting)<span class="dw-chev"></span></summary>
+<details data-details-id="recognize_your_project_8_signs_you_hit_the_ai_stru" markdown="1"><summary><span class="dw-tag">Self-Check</span> Recognize your project? 8 signs you hit the AI maintenance cliff (whack-a-mole bugs, token burn, babysitting)<span class="dw-chev"></span></summary>
 
 ## When Vibe Coding Hits the AI Maintenance Cliff — Recognize Your Project?
 
@@ -270,7 +270,7 @@ Sound like 3 or more? **You didn't prompt wrong — you hit the AI maintenance c
 
 **Intelligence isn't the bottleneck — unguarded process is.** Even senior engineers write spaghetti without design, tests, and review; bigger models on max thinking just print it faster. **See why frontier models and `AGENTS.md` files still fail in controlled benchmarks — and where existing AI tools stop short:**
 
-<details data-details-id="research_tool_breakdown_why_slopcodebench_eth_zu" markdown="1"><summary><span class="dw-tag">Research</span>Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short<span class="dw-chev"></span></summary>
+<details data-details-id="research_tool_breakdown_why_slopcodebench_eth_zu" markdown="1"><summary><span class="dw-tag">Research</span> Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short<span class="dw-chev"></span></summary>
 
 **Raw models learned from billions of lines of mostly messy code and were rewarded** for passing isolated tests — **not keeping a growing product clean over months**. In long-horizon benchmarks (<a href="https://arxiv.org/abs/2603.24755" target="_blank" data-cta="view_research_paper" data-location="bigger_models_won_t_fix_this_enforced_ai">SlopCodeBench</a>), agent code ended up **2.0× more structurally eroded** and **2.3× more verbose** than 473 human open-source repos. **Stuffing bigger rules files** (`AGENTS.md`/`CLAUDE.md`) into context isn't real **AI guardrails** — it **adds 20%+ token cost without improving task success** (<a href="https://arxiv.org/abs/2602.11988" target="_blank" data-cta="view_research_paper" data-location="bigger_models_won_t_fix_this_enforced_ai">ETH Zurich</a>).
 

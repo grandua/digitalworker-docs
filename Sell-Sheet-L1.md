@@ -101,7 +101,9 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 - **Left to itself, AI reimplements rather than integrates — generating a set of new duplicated classes for every slightly different use case instead of reusing what already exists, because proper integration with an existing system is the harder task.**
 - Without **working** architectural guardrails, **AI prints technical debt at machine speed** — **rules files like `AGENTS.md` and `CLAUDE.md` are advisory, not enforced:** an ETH Zurich study (`arXiv:2602.11988`) found repository-level context files do not generally improve task success rates while increasing inference cost by over 20% on average,[^7] and in long multi-step tasks agents still drop engineering standards and drift back to slop.
 - **Guiding AI to convert its spaghetti code and broken architecture takes hard manual labor, technical knowledge, and skill** — reviewing, fixing, re-prompting — not just more AI usage. That's where the ~360× typing speedup dies: controlled studies land between 19% slower and 26% faster.[^3]
-- **<u><big>Slop hurts your AI more than it hurts you: AI reads every line now — clean, encapsulated code is what lets it navigate, reuse, and extend without breaking things; its smaller context window and lower complexity ceiling mean it chokes on mess faster than any human</big></u>**[^6]
+<blockquote class="dw-blockquote-primary">
+  <p style="margin: 0;"><strong>Slop hurts your AI more than it hurts you:</strong> AI reads every line now — clean, encapsulated code is what lets it navigate, reuse, and extend without breaking things; its smaller context window and lower complexity ceiling mean it chokes on mess faster than any human.[^6]</p>
+</blockquote>
 - **AI output stays a first draft forever on its own:** each edit looks consistent in isolation while the whole grows model-less — files without boundaries, dependencies nobody designed — until **you cannot explain your own codebase. You did not write it, you cannot read it: you are renting it from the model.**
 
 <a id="developers-keep-reporting-the-same-pattern"></a>
@@ -478,11 +480,15 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 
 **See the task and the resulting pull request:** compare the <a href="https://trello.com/b/6a03d01d53cf7bb95f8325dd/digital-worker-demo" target="_blank" data-cta="demo_board" data-location="proof_section"><strong>source task cards</strong></a> with the <a href="https://github.com/grandua/Digital-Worker-Demo/pulls?q=is%3Apr+is%3Aclosed" target="_blank" data-cta="demo_prs" data-location="proof_section"><strong>generated code and pull-request/fix history</strong></a>. Two demo applications, generated from task cards, with <abbr title="light human review for a few selected parts">spot-reviews</abbr> and external defect feedback disclosed.
 
+<div class="dw-table-scroll" markdown="1">
+
 | Task → delivered result | Evidence |
 |---|---|
 | **Encapsulate CLI** (<a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="proof_table">NuGet tool</a>) — generated from <a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue_27" data-location="you_make_the_decisions_that_matter_build">Issue #27</a> | **132 unit tests** · Rich Domain Model (<code>Receiver</code>, <code>SmellFinding</code>, <code>CallSite</code>) · <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr_29" data-location="you_make_the_decisions_that_matter_build">PR #29</a> + dogfooding <a href="https://github.com/grandua/Digital-Worker-Demo/pull/33" target="_blank" data-cta="view_pr_33" data-location="you_make_the_decisions_that_matter_build">PR #33</a> · since Dec 17, 2026 our own agent instruction sets run it automatically on C# changes · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="proof_table">run locally</a> |
 | **Scientific Calculator** — generated from Trello task cards | **1,040 LOC + 1,613 LOC of tests (230 domain unit tests)** · Rich Domain Model · external-review defects fixed autonomously via a fix card |
 | **URL Shortener API** — generated from task cards | **209 LOC + 187 LOC of tests (40 unit tests)** · Clean Architecture · Entity Framework data access · requirements traceability |
+
+</div>
 
 **Human involvement on both: fast spot-reviews only.**
 
@@ -494,19 +500,27 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 
 One of our developers built two real production systems in one year using the process and the instruction engine DigitalWorker Agent now automates. **AI wrote the application code and tests — virtually none by hand.** We made design decisions, reviewed changes, and approved releases.
 
+<div class="dw-table-scroll" markdown="1">
+
 | Production record | Lines remaining | Automated tests |
 |---|---:|---:|
 | Greenfield system by month five | ~53,000 | ~4,000 |
 | Commercial system | ~51,000 | ~2,300+ |
 | Both systems over one year | **~104,000** | **~6,300** |
 
+</div>
+
 **The calculation** (from the 5-month greenfield milestone: `~53,000 surviving lines ÷ 100 working days = 530 lines/day`, with deleted rewrites counting as zero):
+
+<div class="dw-table-scroll" markdown="1">
 
 | Baseline | Assumed or modeled pace | DigitalWorker advantage at 530 lines/day |
 |---|---:|---:|
 | **Fastest human baseline** *(near McConnell's 25K/yr ceiling)*[^mcconnell] | 100 lines/day | **5.30× faster** |
 | **Regular AI** *(company trials' +26.08% task gain)*[^3] | 126 lines/day | **4.20× faster** |
 | **Regular AI** *(METR's 19%-slower mature-repo result)*[^3] | 84 lines/day | **6.31× faster** |
+
+</div>
 
 <a id="check-your-own-pace"></a>
 <!--Check Your Own Pace:-->
@@ -545,6 +559,8 @@ DigitalWorker is **4–6× faster to ship**, not 4–6× faster to emit an unrev
 
 **Why start at 100 lines a day?** That gives the developer using regular AI a strong starting point before we apply either study’s result. At 240 working days a year, 100 lines a day is 24,000 lines per staff-year. That’s close to the highest rate for the smallest projects and above the upper end for a 100,000-line project.
 
+<div class="dw-table-scroll" markdown="1">
+
 | Project size in lines | Historical lines per staff-year[^mcconnell] | Lines per working day, rounded |
 |---:|---:|---:|
 | 1,000 | 2,500–25,000 | 10–104 |
@@ -552,6 +568,8 @@ DigitalWorker is **4–6× faster to ship**, not 4–6× faster to emit an unrev
 | 100,000 | 1,000–20,000 | 4–83 |
 | 1 million | 700–10,000 | 3–42 |
 | 10 million | 300–5,000 | 1–21 |
+
+</div>
 
 Our ~53,000-line system falls between the 10,000 and 100,000 rows. McConnell gives no exact rate for that size. We use the same 100-line baseline in both scenarios.
 
@@ -890,6 +908,16 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 - **Codebase is already messy / vibe-coded / legacy?** **DigitalWorker Agent** works incrementally on brownfield/AI-slop repos, ticket by ticket, no rewrite required. Or <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" data-cta="book_scoping_call" data-location="self_filter"><strong>book a 15-min call to scope your modernization</strong></a>.
 - **Stack isn't C# / `.NET` (or uses custom rules)?** DigitalWorker works across stacks, and its Instruction Engine runs your own custom Markdown rules and checklists too.
 - **Not sure whether DigitalWorker fits your setup or how to begin?** <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" data-cta="book_scoping_call" data-location="self_filter"><strong>Book a free 15-min scoping call</strong></a> or <a href="mailto:info@agiledigitalworker.com?subject=DigitalWorker%20Setup%20Question" data-cta="email_services" data-location="self_filter">email us your question</a>.
+
+<div class="dw-section-card" id="security-and-permissions-summary">
+  <div class="dw-card-title">Security, Permissions &amp; Zero Data Retention (At a Glance)</div>
+  <ul style="margin: 8px 0 0 18px;">
+    <li><strong>Built-in Zero Data Retention (ZDR):</strong> Inference API ZDR is always on (OpenRouter ZDR-eligible endpoints only), and task-level ZDR on DigitalWorker's side is selectable during onboarding (<a href="https://agiledigitalworker.com/privacy/" target="_blank">Privacy Policy</a> · <a href="https://agiledigitalworker.com/terms/" target="_blank">Terms</a>).</li>
+    <li><strong>Read-only Reviewer:</strong> Comments on PRs only — zero write access to your code, 1-click uninstall.</li>
+    <li><strong>Isolated-branch Agent:</strong> Works in its own Git worktree and opens PRs only — never pushes to <code>main</code>; you decide what merges.</li>
+    <li><strong>Zero-risk trial:</strong> Free trial credit included, no card required, nothing auto-charged — work pauses at $0.</li>
+  </ul>
+</div>
 
 <a id="getting-started--four-ways-in"></a>
 ## Getting Started

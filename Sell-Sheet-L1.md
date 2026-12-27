@@ -508,6 +508,23 @@ One of our developers built two real production systems in one year using the pr
 | **Regular AI** *(company trials' +26.08% task gain)*[^3] | 126 lines/day | **4.20× faster** |
 | **Regular AI** *(METR's 19%-slower mature-repo result)*[^3] | 84 lines/day | **6.31× faster** |
 
+<a id="check-your-own-pace"></a>
+<!--Check Your Own Pace:-->
+<div class="dw-section-card">
+  <div class="dw-card-title"><strong>Don't trust our 530?</strong> Check your own pace in 10 seconds</div>
+  <p>Run this in your repo (Bash or PowerShell). It shows how much your code grew in the last five months. Swap in your own file extensions:</p>
+  <pre style="margin: 8px 0 12px;"><code style="white-space: pre-wrap; overflow-wrap: anywhere;">git diff --shortstat $(git rev-list -1 --first-parent --before='5 months ago' HEAD) HEAD -- '*.cs' '*.ts' '*.js' '*.py'</code></pre>
+  <p><strong>(insertions − deletions) ÷ 100 working days ÷ number of developers = your lines per day.</strong> Ours: <strong>530</strong>. Git also counts blank and brace-only lines, which we leave out, so your number gets a head start.</p>
+  <p><strong>Already above 530?</strong> Check how much of it is duplicated, tested, and easy to change. Ours is under 5% duplication, with ~4,000 automated tests.</p>
+  <details data-details-id="check_your_own_pace_fair_comparison">
+    <summary><span class="dw-tag">Fair Test</span> No output, or an older codebase? How to compare fairly<span class="dw-chev"></span></summary>
+    <p><strong>No output:</strong> your repo is probably younger than five months. Count everything in it instead, then divide by the working days since you started:</p>
+    <pre style="margin: 8px 0 12px;"><code style="white-space: pre-wrap; overflow-wrap: anywhere;">git diff --shortstat 4b825dc642cb6eb9a060e54bf8d69288fbee4904 HEAD -- '*.cs' '*.ts' '*.js' '*.py'</code></pre>
+    <p><strong>Older codebase:</strong> our 530 comes from a new system's first five months, so a new project is the fairest match. Maintenance and cleanup can add few lines, or even remove them, and still be great work. Leave out generated and vendored code. Lines of code are a rough measure of pace, not of value.</p>
+  </details>
+  <div class="dw-card-cap" style="margin-top: 12px;"><strong>Want a faster pace without the mess?</strong> <a href="#get-digitalworker-agent" data-cta="jump_to_agent_setup" data-location="own_pace_check">Try DW Agent on one real ticket &rarr;</a> (~2 min setup, free trial, no card)</div>
+</div>
+
 **Quality &amp; scale receipts:** real commercial systems serving happy users in production, under 5% duplication across &#126;104K lines, 2+ years without opening a debugger once, **&#126;$60/month — about $3 a workday — in AI inference on year-old models** (from minimized rework), &#126;85 commits/month sustained for nearly a year at constant effort on the &#126;51K-line commercial system, and a <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough" data-cta="email_services" data-location="verify_claims">live 50K+ codebase walkthrough</a> on video call.
 
 <details data-details-id="why_upfront_planning_tdd_100_checks_faster_day_one" markdown="1"><summary><strong>Why upfront planning, test-first TDD, and ~100 checks make Day One faster (not slower)</strong></summary>

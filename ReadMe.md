@@ -10,8 +10,8 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 </div>
 
 <div class="dw-hero-callout">
-  <p><strong>DigitalWorker</strong> is a team of AI coding agents and a read-only AI code reviewer for GitHub that build and evolve clean software of any size — <strong>4–6× faster than regular AI on day one, pulling further ahead by month 12</strong> (<a href="#speed-receipts" data-cta="jump_to_speed_receipts" data-location="header">production-rate math</a>). Tight Agile engineering loops — just-enough upfront design, test-first implementation, and continuous ~100-item review and refactoring — keep every business rule in one place, <strong>prevent AI slop, and untangle legacy spaghetti</strong>.</p>
-  <p><strong>Proven on real production systems — not toy demos:</strong> ~104K lines and ~6,300 automated tests across two production systems in one year — <strong>AI wrote the code and tests, virtually none by hand.</strong></p>
+  <p><strong>DigitalWorker</strong> is a team of AI coding agents and a read-only AI code reviewer for GitHub that build and evolve clean software of any size — <strong>4–6× faster than regular AI on day one, pulling further ahead by month 12</strong>. Tight Agile engineering loops — just-enough upfront design, test-first implementation, and continuous ~100-item review and refactoring — keep every business rule in one place, <strong>prevent AI slop, and untangle legacy spaghetti</strong>.</p>
+  <p><strong>Why 4–6×?</strong> One of our developers shipped ~53K finished lines, tests included, in five months: <strong>about 530 a day</strong>. A high historical benchmark for hand-written code is about 100 lines. Adjusted for two published AI studies, that's <strong>around 4–6×</strong> (modeled, not a lab trial). <a href="#speed-receipts" data-cta="jump_to_speed_receipts" data-location="header">Check the math ↓</a></p>
 </div>
 
 <!--CTA bar:-->
@@ -44,22 +44,28 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 
 <div class="dw-imagine-box">
   <h2>Imagine…</h2>
-  <p>Copilot, Devin, and Codex type the first draft fast — <strong>cleanup is needed by minute 10. Even when you ask for clean code and tests, they ignore half your rules and print slop as your product grows.</strong> Try shipping <strong>50K+ lines and thousands of tests</strong> with them without drowning in rewrites.</p>
-  <p><strong>Now imagine an agent you can actually trust while you sleep:</strong></p>
+  <p><strong>Copilot, Devin, and Codex</strong> type the first draft fast — <strong>cleanup is needed by minute 10. Even when you ask them for clean code and tests, they ignore half your rules and print slop as your product grows.</strong> Try shipping <strong>50K+ lines and thousands of tests</strong> with them without drowning in rewrites. <strong>Now imagine an agent you can actually trust while you sleep:</strong></p>
   <ul>
-    <li><strong>Never hit the maintenance cliff — ship 4–6× faster than regular AI on day one and keep pulling away at month 12</strong>, because DigitalWorker holds its delivery pace past 50K+ lines while regular AI agents drown in compounding cleanup (<strong>~53K lines by month five, including ~4,000 automated tests</strong>).</li>
-    <li><strong>Tell AI <em>what</em> to build — not <em>how</em> — and it follows real engineering standards to the end.</strong> With an <strong>optional upfront check, you can spot where AI is about to go wrong before it writes a line</strong> and steer key choices — with <strong>zero step-by-step hand-holding.</strong></li>
-    <li><strong>2+ years without opening a debugger once</strong> — in our own DigitalWorker-built (or DigitalWorker-cleaned) codebases, the code stays so modular and well-tested that DigitalWorker <strong>isolates and fixes every bug without us ever debugging code by hand.</strong></li>
-    <li><strong>Code clean enough that even AI won't break it</strong> — high test coverage protects what works, and <strong>you can actually explain the code you ship without reading it line-by-line.</strong></li>
-    <li><strong>Tests that actually catch bugs, not just run code</strong> — the Calculator demo scores <strong>92.9% mutation coverage</strong> on its domain logic (Stryker.NET) (<a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#recorded-demo-results-and-recovery" target="_blank" data-cta="mutation_score" data-location="imagine_section">see the measured result →</a>).</li>
-    <li><strong>You do not fear the tangled codebase everyone's afraid to touch</strong> — ticket by ticket, <strong>messy vibe-coded or legacy code turns into clean, tested software architecture without breaking what works</strong> (<strong>200–500 lines modernized a day at AI execution cost</strong> — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#default-ai-mess-vs-clean-code" target="_blank" data-cta="read_full_case" data-location="imagine_section">see 3 real-world Before &amp; After examples</a>).</li>
-    <li><strong>You work as an architect and product lead — never an AI babysitter.</strong> Hand off a complex feature and get it back solved, tested, reviewed, and refactored — close enough to ship in a day or two. In practice, that's a quick scan of the AI's plan before coding starts — you end up reading only <strong>about 5–10% of it, and changing even less</strong> — plus a brief check of the finished changes: how much changed and whether it's organized the way you'd expect. <strong>Minutes of your attention per feature, not hours of line-by-line review.</strong></li>
+    <li><strong><a href="#speed-math" data-cta="jump_to_speed_math" data-location="imagine">Ship 4–6× faster than regular AI on day one</a> and keep pulling away as cleanup slows other teams.</strong> Our greenfield codebase reached <strong>~53K lines by month five, including ~4,000 automated tests</strong>.</li>
+    <li><strong>AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#3-keeping-delivery-pace-and-fun-past-50k-loc" target="_blank" data-cta="blog" data-location="imagine">a constant delivery pace at month 11 and 50K+ lines</a>.</strong></li>
+    <li>You tell AI <em>what</em> to do — <em>not how</em> — and it actually follows your engineering rules through to the end. <strong>No hand-holding through every step.</strong></li>
+    <li><strong>You see where the AI is about to go wrong</strong> before it writes a line — <strong>and steer its design decisions upfront before confusion turns into wrong dependencies.</strong></li>
+    <li><strong>You never open a debugger (2+ years without attaching one once)</strong> — the code is so modular and well-tested that AI isolates and fixes 100% of bugs for you.</li>
+    <li><strong>Writing code by hand becomes purely optional</strong> — even if you love coding, telling AI what to change is faster than finding the file yourself.</li>
+    <li><strong>Code and architecture so clean that even AI can understand and change them without breaking things.</strong></li>
+    <li><strong>You can explain every line you ship</strong> — the codebase carries a domain model you can read, not a ball of mud only the AI understands.</li>
+    <li><strong>You stop fearing the legacy codebase everyone's afraid to touch</strong> — ticket by ticket, the worst tangle comes back as clean, tested architecture that's actually fun to work on, <strong>without breaking what works — 200–500 lines modernized a day at AI execution cost.</strong></li>
+    <li><strong>Test coverage so high that even AI can't break what was working before.</strong></li>
+    <li><strong>You do the work of an architect and a product manager — never a babysitter.</strong></li>
+    <li><strong>No bloated AI slop — beautiful, well-architected code, minimal duplication, close to 100% test coverage.</strong></li>
+    <li><strong>You create a ticket even for a complex feature — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, and reviewed</abbr></strong>, close enough to done that you ship to production in a day or two.</li>
   </ul>
-  <p>Same 40 hours a week. <strong>You don't get your evenings back by typing faster — you get them back when the machine stops needing you.</strong></p>
-  <p><strong>It's not imagination anymore — it's reality. DigitalWorker itself was built this way</strong> — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#2-verify-our-claims--no-account-or-setup-needed" target="_blank" data-cta="verify_claims" data-location="imagine_section">see the receipts and verify our claims →</a></p>
+  <p><strong>It's not imagination anymore — it's reality.</strong> DigitalWorker itself was built this way — <a href="#2-verify-our-claims--no-account-or-setup-needed" data-cta="jump_to_2_verify_our_claims_no_account_or_setup" data-location="imagine">see the receipts</a>.</p>
 </div>
 
 <!--4-Tile Proof Strip:-->
+<p><strong>Proven on real production systems — not toy demos:</strong> ~104K lines and ~6,300 automated tests across two production systems in one year — <strong>AI wrote the code and tests, virtually none by hand.</strong></p>
+
 <div class="dw-section-card">
   <div class="dw-card-media"><a href="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" target="_blank" aria-label="Enlarge: Proven on real production systems — 4-6x+ faster, ~104K LOC and ~6,300 tests, 2+ years without a debugger, under 5% duplication" data-cta="enlarge_10_four_tile_proof_strip" data-location="4_tile_proof_strip"><img src="./Sells-Sheet-Images/Infographics/10-four-tile-proof-strip.png" alt="Proven on real production systems: 4-6x+ faster delivery, ~104K LOC with ~6,300 automated tests, 2+ years debugger-free, and under 5% code duplication"></a></div>
   <div class="dw-card-cap"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" data-cta="verify_claims" data-location="proof_strip">Verify the production-rate math, controlled studies &amp; live demo repo &rarr;</a></div>

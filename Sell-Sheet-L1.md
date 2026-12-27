@@ -86,11 +86,13 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 <a id="developers-keep-reporting-the-same-pattern"></a>
 ### Developers keep reporting the same pattern
 
-<details open data-details-id="developers_keep_reporting_the_same_pattern" markdown="1"><summary><span class="dw-tag">Market evidence</span> Cost, messy architecture, review burden, and slower changes — in developers' own threads<span class="dw-chev"></span></summary>
+<details data-details-id="developers_keep_reporting_the_same_pattern" markdown="1"><summary><span class="dw-tag">Market evidence</span> Cost, messy architecture, review burden, and slower changes — in developers' own threads<span class="dw-chev"></span></summary>
 
 These threads are **market evidence, not controlled studies.** Across Reddit, Hacker News, and GitHub, developers independently report the same compounding costs: fragile architecture, review overload, slower changes, endless debugging, and rising token or subscription bills. *(Engagement counts are approximate and may change.)*
 
 #### Messy architecture, fragile code, and the maintenance cliff
+
+<div class="dw-table-scroll" markdown="1">
 
 | Discussion | What developers report | Popularity / recency |
 |---|---|---|
@@ -100,7 +102,11 @@ These threads are **market evidence, not controlled studies.** Across Reddit, Ha
 | <a href="https://www.reddit.com/r/webdev/comments/1vnx44m/has_anyone_actually_maintained_a_vibe_coded/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Has anyone actually maintained a vibe coded code-base</a> | Maintenance cliff: dependencies added because the model suggested them, inconsistent patterns, and decisions nobody can explain. | 268 upvotes / 130 comments; Aug 2026 |
 | <a href="https://www.reddit.com/r/ClaudeAI/comments/1vxtnrd/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Claude Code writes working code, but the architecture is often messy</a> | Working output with messy architecture; comments independently prescribe upfront design, modularization, and mechanical enforcement. | 23 upvotes / 48 comments; Aug 2026 |
 
+</div>
+
 #### Cost, token burn, and paying more
+
+<div class="dw-table-scroll" markdown="1">
 
 | Discussion | What developers report | Popularity / recency |
 |---|---|---|
@@ -109,7 +115,11 @@ These threads are **market evidence, not controlled studies.** Across Reddit, Ha
 | <a href="https://github.com/anthropics/claude-code/issues/38335" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Claude Max plan session limits exhausted abnormally fast since March 23, 2026</a> | Users report the same workload consuming 80–100% of quota in one go, with hundreds of confirmations. | 477+ thumbs-up; opened Mar 2026 |
 | <a href="https://www.reddit.com/r/ClaudeAI/comments/1vy5ayu/has_anyone_migrated_from_claude_max_x20_to_claude/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Has anyone migrated from Claude Max x20 to Claude Teams/Enterprise?</a> | Heavy user reports monthly token use spiking and pressure toward higher monthly spend. | 8 upvotes / 34 comments; Aug 2026 |
 
+</div>
+
 #### Slower delivery, review burden, and defect cleanup
+
+<div class="dw-table-scroll" markdown="1">
 
 | Discussion | What developers report | Popularity / recency |
 |---|---|---|
@@ -118,6 +128,8 @@ These threads are **market evidence, not controlled studies.** Across Reddit, Ha
 | <a href="https://news.ycombinator.com/item?id=47401734" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">Speed at the cost of quality: Study of use of Cursor AI in open source projects</a> | Study of Cursor AI on open-source repos: short-term speed gains traded off against rising code complexity and diminishing velocity. | 148 points / 81 comments; Mar 2026 |
 | <a href="https://news.ycombinator.com/item?id=41315138" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">I'm tired of fixing customers' AI generated code</a> | Evergreen cleanup thread: customers bring AI-generated code that looks plausible but needs expert repair. | 541 points / 330 comments; Aug 2024 |
 | <a href="https://www.reddit.com/r/dotnet/comments/1u7qal2/aigenerated_code_is_showing_up_in_prs_and_nobody/" target="_blank" data-cta="external_discussion_thread" data-location="developers_keep_reporting_the_same_pattern">AI-generated code is showing up in PRs and nobody can answer the most basic review question</a> | .NET developers cannot tell why files were touched; mismatched PR descriptions slow every merge. | 66 upvotes / 39 comments; Jun 2026 |
+
+</div>
 
 <details data-details-id="even_more_ai_slop_discussions" markdown="1"><summary><span class="dw-tag">More threads</span> 5 more developer discussions (comprehension debt, spaghetti code, scaling walls)<span class="dw-chev"></span></summary>
 

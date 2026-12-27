@@ -77,6 +77,9 @@
   border-radius: 10px;
   padding: 14px 16px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 .dw-cta-card--primary {
   background: #f0f6fc;
@@ -220,6 +223,40 @@
   width: 100%;
   margin: 0 auto;
   border-radius: 8px;
+}
+.dw-video-thumb {
+  position: relative;
+  display: block;
+  max-width: 820px;
+  margin: 0 auto;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.dw-video-thumb::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(13, 17, 23, 0.28) 0%, rgba(13, 17, 23, 0.04) 65%);
+  transition: background 0.18s ease;
+  pointer-events: none;
+}
+.dw-video-thumb::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 68px;
+  height: 48px;
+  transform: translate(-50%, -50%);
+  border-radius: 12px;
+  background: rgba(204, 0, 0, 0.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center / 28px 28px no-repeat;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.42);
+  transition: transform 0.18s ease, background-color 0.18s ease;
+  pointer-events: none;
+}
+.dw-video-thumb:hover::after {
+  transform: translate(-50%, -50%) scale(1.07);
+  background-color: #e60000;
 }
 .dw-card-cap {
   text-align: center;
@@ -396,9 +433,38 @@
 @media (max-width: 720px) {
   .dw-cta-grid {
     grid-template-columns: 1fr;
+    gap: 10px;
   }
   .dw-tag {
-    display: none;
+    font-size: 10.5px;
+    padding: 1px 7px;
+  }
+  .dw-hero-title {
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  .dw-hero-title h1 {
+    font-size: 22px !important;
+    line-height: 1.22 !important;
+  }
+  .dw-hero-callout {
+    padding: 11px 14px;
+    margin: 10px 0 12px;
+    font-size: 13.5px;
+    line-height: 1.48;
+  }
+  .dw-cta-card {
+    padding: 10px 12px;
+  }
+  .dw-cta-btn {
+    padding: 9px 12px;
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  .dw-video-thumb::after {
+    width: 54px;
+    height: 38px;
+    background-size: 22px 22px;
   }
 }
 </style>
@@ -546,14 +612,80 @@
     });
   }, true);
 
-  // Collapsed-region ("Show details") tracking: fires on open and close.
+  // Collapsed-region ("Show details") tracking: fires on user-initiated open and close.
   // 'toggle' does not bubble, but capture-phase listeners on document still see it.
+  // Per-element suppression (no timers): ignores only parse-time <details open> fires
+  // and the specific <details> elements opened programmatically by openDetailsForHash().
+  var domReady = false;
+  var suppressedOpen = typeof WeakSet === 'function' ? new WeakSet() : null;
+  function markSuppressedOpen(el) {
+    if (suppressedOpen) suppressedOpen.add(el);
+    else el.dataset.dwSuppressOpen = '1';
+  }
+  function consumeSuppressedOpen(el) {
+    if (suppressedOpen) {
+      if (!suppressedOpen.has(el)) return false;
+      suppressedOpen.delete(el);
+      return true;
+    }
+    if (el.dataset.dwSuppressOpen !== '1') return false;
+    delete el.dataset.dwSuppressOpen;
+    return true;
+  }
+  function openDetailsForHash() {
+    var rawHash = window.location.hash;
+    if (!rawHash || rawHash.length < 2) return;
+    var id = '';
+    try { id = decodeURIComponent(rawHash.slice(1)); } catch (e) { id = rawHash.slice(1); }
+    var target = document.getElementById(id);
+    if (!target) return;
+    var opened = false;
+    var node = target;
+    while (node && node !== document.body) {
+      if (node.tagName === 'DETAILS' && !node.open) {
+        markSuppressedOpen(node);
+        node.open = true;
+        opened = true;
+      }
+      node = node.parentElement;
+    }
+    if (!opened && (target.tagName === 'A' || /^H[2-6]$/.test(target.tagName))) {
+      var startEl = (target.tagName === 'A' && target.parentElement && target.parentElement.tagName === 'P' && !target.parentElement.textContent.trim())
+        ? target.parentElement
+        : target;
+      var sib = startEl.nextElementSibling;
+      for (var step = 0; step < 3 && sib; step++) {
+        if (sib.tagName === 'DETAILS') {
+          if (!sib.open) {
+            markSuppressedOpen(sib);
+            sib.open = true;
+            opened = true;
+          }
+          break;
+        }
+        if (/^H[2-6]$/.test(sib.tagName) || (sib.tagName === 'P' && sib.children.length === 1 && sib.firstElementChild.tagName === 'A' && !sib.textContent.trim())) {
+          sib = sib.nextElementSibling;
+          continue;
+        }
+        break;
+      }
+    }
+    if (opened && typeof target.scrollIntoView === 'function') {
+      target.scrollIntoView();
+    }
+  }
   function detailsSlug(text) {
     return text.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').replace(/_{2,}/g, '_').substring(0, 60);
   }
   document.addEventListener('toggle', function (e) {
+    if (!domReady) return;
     var d = e.target;
     if (!d || d.tagName !== 'DETAILS') return;
+    if (d.open) {
+      if (consumeSuppressedOpen(d)) return;
+    } else {
+      consumeSuppressedOpen(d);
+    }
     var summary = d.querySelector('summary');
     var text = summary ? summary.textContent.replace(/\s+/g, ' ').trim() : '';
     if (!text) return;
@@ -563,6 +695,7 @@
       details_text: text.substring(0, 120)
     });
   }, true);
+  window.addEventListener('hashchange', openDetailsForHash);
 
   var scrollThresholds = [25, 50, 75, 100];
   var scrollFired = {};
@@ -592,10 +725,17 @@
     });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', injectMailtoUtms);
-  } else {
+  function onDomReady() {
+    document.querySelectorAll('details[open]').forEach(markSuppressedOpen);
+    domReady = true;
     injectMailtoUtms();
+    openDetailsForHash();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', onDomReady);
+  } else {
+    onDomReady();
   }
 })();
 </script>

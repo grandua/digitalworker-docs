@@ -29,6 +29,24 @@ description: "Why regular AI delivery speed is fake from the first draft, and ho
 <p class="dw-hero-links"><a href="#get-digitalworker-agent" data-cta="jump_to_agent_setup" data-location="header">Install DW Agent</a> (~2 min, free trial, no card) · <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="header">Install DW Reviewer</a> (~1 min, read-only, free trial) · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="header">Run Encapsulate CLI</a> (free local .NET scan) · <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="header">Inspect live demo repo</a> · <a href="#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">Ask DigitalWorker for free</a></p>
 <p class="dw-hero-links"><strong>Written for:</strong> people using vibe-coding tools or AI coding agents such as Copilot, Devin, or Codex — tired of babysitting them and cleaning up their slop: developers, founders, product leaders. <strong>Or skip reading — <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" data-cta="watch_intro_video_youtube" data-location="header">watch our video</a> or <a href="#getting-started--four-ways-in" data-cta="ask_dw_directly" data-location="header">ask DigitalWorker directly for free</a></strong></p>
 
+<nav class="dw-toc-bar" aria-label="Jump to section">
+  <span class="dw-toc-bar__label">Jump to:</span>
+  <a href="#problem-youre-doing-ai-coding-slow" data-cta="jump_to_problem_youre_doing_ai_coding_slow" data-location="toc">The Problem</a>
+  <a href="#imagine" data-cta="jump_to_imagine" data-location="toc">Imagine</a>
+  <a href="#the-solution-what-we-claim-as-possible" data-cta="jump_to_the_solution_what_we_claim_as_possible" data-location="toc">The Solution</a>
+  <a href="#default-ai-mess-vs-clean-code" data-cta="jump_to_default_ai_mess_vs_clean_code" data-location="toc">Before &amp; After</a>
+  <a href="#two-products-one-engineering-standard" data-cta="jump_to_two_products_one_engineering_standard" data-location="toc">Reviewer vs Agent</a>
+  <a href="#how-digitalworker-compares" data-cta="jump_to_how_digitalworker_compares" data-location="toc">Comparison</a>
+  <a href="#2-verify-our-claims--no-account-or-setup-needed" data-cta="jump_to_2_verify_our_claims_no_account_or_setup" data-location="toc">Verify Claims</a>
+  <a href="#our-production-experience" data-cta="jump_to_our_production_experience" data-location="toc">Production Proof</a>
+  <a href="#why-its-different" data-cta="jump_to_why_its_different" data-location="toc">How It Works</a>
+  <a href="#self-filter-do-not-use-digitalworker-if" data-cta="jump_to_self_filter_do_not_use_digitalworker_if" data-location="toc">Self-filter</a>
+  <a href="#getting-started--four-ways-in" data-cta="jump_to_getting_started_four_ways_in" data-location="toc">Getting Started</a>
+  <a href="#done-for-you-delivery" data-cta="jump_to_done_for_you_delivery" data-location="toc">Done-for-You</a>
+  <a href="#payment-options" data-cta="jump_to_payment_options" data-location="toc">Payment</a>
+  <a href="#quick-answers" data-cta="jump_to_quick_answers" data-location="toc">Quick Answers</a>
+</nav>
+
 ---
 *Saving the world from spaghetti code.*
 
@@ -71,9 +89,6 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
     </div>
   </div>
 </div>
-
-
-<p class="f5"><strong>Jump to section:</strong> <a href="#problem-youre-doing-ai-coding-slow" data-cta="jump_to_problem_youre_doing_ai_coding_slow" data-location="toc">The Problem</a> · <a href="#the-solution-what-we-claim-as-possible" data-cta="jump_to_the_solution_what_we_claim_as_possible" data-location="toc">The Solution</a> · <a href="#default-ai-mess-vs-clean-code" data-cta="jump_to_default_ai_mess_vs_clean_code" data-location="toc">Before &amp; After Examples</a> · <a href="#how-digitalworker-compares" data-cta="jump_to_how_digitalworker_compares" data-location="toc">Comparison</a> · <a href="#imagine" data-cta="jump_to_imagine" data-location="toc">Imagine</a> · <a href="#2-verify-our-claims--no-account-or-setup-needed" data-cta="jump_to_2_verify_our_claims_no_account_or_setup" data-location="toc">Verify Claims</a> · <a href="#two-products-one-engineering-standard" data-cta="jump_to_two_products_one_engineering_standard" data-location="toc">Reviewer vs Agent</a> · <a href="#why-its-different" data-cta="jump_to_why_its_different" data-location="toc">How It Works</a> · <a href="#our-production-experience" data-cta="jump_to_our_production_experience" data-location="toc">Production Proof</a> · <a href="#self-filter-do-not-use-digitalworker-if" data-cta="jump_to_self_filter_do_not_use_digitalworker_if" data-location="toc">Self-filter</a> · <a href="#getting-started--four-ways-in" data-cta="jump_to_getting_started_four_ways_in" data-location="toc">Getting Started</a> · <a href="#done-for-you-delivery" data-cta="jump_to_done_for_you_delivery" data-location="toc">Done-for-You</a> · <a href="#payment-options" data-cta="jump_to_payment_options" data-location="toc">Payment</a> · <a href="#quick-answers" data-cta="jump_to_quick_answers" data-location="toc">Quick Answers</a></p>
 
 ## Problem: You're Doing AI Coding Slow!
 ***Why raw AI agents hit a wall — and the evidence behind DigitalWorker:***
@@ -174,6 +189,28 @@ These threads are **market evidence, not controlled studies.** Across Reddit, Ha
 
 [^7]: Gloaguen et al., ETH Zurich (2026), *Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?* (`arXiv:2602.11988`, https://arxiv.org/abs/2602.11988) — evaluated LLM-generated and developer-committed repository context files (`AGENTS.md`) across SWE-bench and real repositories; found context files do not generally improve task success rates while increasing inference cost by over 20% on average, with repository overviews unhelpful despite provider recommendations.
 
+<a id="imagine"></a>
+<div class="dw-imagine-box">
+  <h2>Imagine…</h2>
+  <p><strong>Copilot, Devin, and Codex</strong> type the first draft fast — <strong>cleanup is needed by minute 10. Even when you ask them for clean code and tests, they ignore half your rules and print slop as your product grows.</strong> Try shipping <strong>50K+ lines and thousands of tests</strong> with them without drowning in rewrites. <strong>Now imagine an agent you can actually trust while you sleep:</strong></p>
+  <ul>
+    <li><strong><a href="#speed-math" data-cta="jump_to_speed_math" data-location="imagine">Ship 4–6× faster than regular AI on day one</a> and keep pulling away as cleanup slows other teams.</strong> Our greenfield codebase reached <strong>~53K lines by month five, including ~4,000 automated tests</strong>.</li>
+    <li><strong>AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#3-keeping-delivery-pace-and-fun-past-50k-loc" target="_blank" data-cta="blog" data-location="imagine">a constant delivery pace at month 11 and 50K+ lines</a>.</strong></li>
+    <li>You tell AI <em>what</em> to do — <em>not how</em> — and it actually follows your engineering rules through to the end. <strong>No hand-holding through every step.</strong></li>
+    <li><strong>You see where the AI is about to go wrong</strong> before it writes a line — <strong>and steer its design decisions upfront before confusion turns into wrong dependencies.</strong></li>
+    <li><strong>You never open a debugger (2+ years without attaching one once)</strong> — the code is so modular and well-tested that AI isolates and fixes 100% of bugs for you.</li>
+    <li><strong>Writing code by hand becomes purely optional</strong> — even if you love coding, telling AI what to change is faster than finding the file yourself.</li>
+    <li><strong>Code and architecture so clean that even AI can understand and change them without breaking things.</strong></li>
+    <li><strong>You can explain every line you ship</strong> — the codebase carries a domain model you can read, not a ball of mud only the AI understands.</li>
+    <li><strong>You stop fearing the legacy codebase everyone's afraid to touch</strong> — ticket by ticket, the worst tangle comes back as clean, tested architecture that's actually fun to work on, <strong>without breaking what works — 200–500 lines modernized a day at AI execution cost.</strong></li>
+    <li><strong>Test coverage so high that even AI can't break what was working before.</strong></li>
+    <li><strong>You do the work of an architect and a product manager — never a babysitter.</strong></li>
+    <li><strong>No bloated AI slop — beautiful, well-architected code, minimal duplication, close to 100% test coverage.</strong></li>
+    <li><strong>You create a ticket even for a complex feature — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, and reviewed</abbr></strong>, close enough to done that you ship to production in a day or two.</li>
+  </ul>
+  <p><strong>It's not imagination anymore — it's reality.</strong> DigitalWorker itself was built this way — <a href="#2-verify-our-claims--no-account-or-setup-needed" data-cta="jump_to_2_verify_our_claims_no_account_or_setup" data-location="imagine">see the receipts</a>.</p>
+</div>
+
 ## The Solution: What we claim as possible
 - **Over 95% of business software isn't hard math — it's a code organization problem.** Less than 5% of typical commercial software involves genuinely novel, complex algorithms. **The other 95%+ is everyday business rules and processes that only become hard when everything is tangled together and depends on everything else** (<a href="https://agiledigitalworker.com/blog/2026/11/26/clean-code-almost-fixes-itself/#most-business-software-is-a-code-organization-problem-not-rocket-science" target="_blank" data-cta="blog" data-location="solution_section">see the industry studies</a>).
 - **Size stops being the question.** DigitalWorker builds software the way the industry has scaled complexity for decades — cleanly encapsulated, object by object. **There is no "too big for AI" anymore** — at any size of business problem.
@@ -219,15 +256,10 @@ These threads are **market evidence, not controlled studies.** Across Reddit, Ha
 
 <p class="f5"><small>Real-world production code as generated by default AI (left) and after DigitalWorker reviews and cleans it up (right) — short methods, no copy-pasted branching, and clear boundaries so future changes don't break unrelated features.</small></p>
 
-<!--Encapsulate CLI Sales Magnet:-->
-<div class="dw-section-card">
-  <div class="dw-card-title">Spot the AI-code encapsulation mess hiding in your C# repo in 10 seconds — free local CLI</div>
-  <div class="dw-card-media"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" target="_blank" aria-label="Enlarge: Encapsulate CLI output on dotnet/runtime HttpClient.cs" data-cta="enlarge_encapsulate_cli_output" data-location="encapsulate_cli_sales_magnet"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" alt="Encapsulate CLI running on dotnet/runtime HttpClient.cs and reporting Feature Envy findings"></a></div>
-  <div class="dw-card-cap">Run <strong>Encapsulate CLI</strong> locally to expose Feature Envy and Primitive Obsession — the broken-encapsulation smells that make AI code fight every change. Free for your own code and CI, zero accounts, zero uploads, no telemetry — nothing ever leaves your machine. <em>Built 100% by DigitalWorker Agent from one GitHub issue</em> (<a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="l1_cli_callout"><code>dotnet tool install -g DigitalWorker.EncapsulateCLI</code></a> · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="l1_cli_callout">install &amp; usage guide &rarr;</a>).</div>
-</div>
+<p class="dw-cli-inline"><strong>Working in C# / .NET?</strong> Spot Feature Envy &amp; Primitive Obsession in your own repo in 10 seconds with our free, zero-telemetry local tool (<a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="l1_cli_inline"><code>dotnet tool install -g DigitalWorker.EncapsulateCLI</code></a> · <a href="#encapsulate-cli-magnet" data-cta="encapsulate_cli" data-location="l1_cli_inline">see sample output below &rarr;</a>).</p>
 
 <a id="two-products-one-engineering-standard"></a>
-### How Do Reviewer and Agent Differ?
+## How Do Reviewer and Agent Differ?
 
 **Both share the same review engine — use either on its own:** **DigitalWorker Reviewer** audits pull requests you already created (with Copilot, Devin, or by hand), while **DigitalWorker Agent** writes and tests the code first, then runs that same review engine on its own work and fixes findings before opening the PR.
 
@@ -436,28 +468,6 @@ DigitalWorker ships two standalone GitHub apps built on the same ~100-item engin
 </div>
 </div>
 
-<a id="imagine"></a>
-<div class="dw-imagine-box">
-  <h2>Imagine…</h2>
-  <p><strong>Copilot, Devin, and Codex</strong> type the first draft fast — <strong>cleanup is needed by minute 10. Even when you ask them for clean code and tests, they ignore half your rules and print slop as your product grows.</strong> Try shipping <strong>50K+ lines and thousands of tests</strong> with them without drowning in rewrites. <strong>Now imagine an agent you can actually trust while you sleep:</strong></p>
-  <ul>
-    <li><strong><a href="#speed-math" data-cta="jump_to_speed_math" data-location="imagine">Ship 4–6× faster than regular AI on day one</a> and keep pulling away as cleanup slows other teams.</strong> Our greenfield codebase reached <strong>~53K lines by month five, including ~4,000 automated tests</strong>.</li>
-    <li><strong>AI solves your most complex business problems — and grows your solution without complexity limits, without slowing down: <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#3-keeping-delivery-pace-and-fun-past-50k-loc" target="_blank" data-cta="blog" data-location="imagine">a constant delivery pace at month 11 and 50K+ lines</a>.</strong></li>
-    <li>You tell AI <em>what</em> to do — <em>not how</em> — and it actually follows your engineering rules through to the end. <strong>No hand-holding through every step.</strong></li>
-    <li><strong>You see where the AI is about to go wrong</strong> before it writes a line — <strong>and steer its design decisions upfront before confusion turns into wrong dependencies.</strong></li>
-    <li><strong>You never open a debugger (2+ years without attaching one once)</strong> — the code is so modular and well-tested that AI isolates and fixes 100% of bugs for you.</li>
-    <li><strong>Writing code by hand becomes purely optional</strong> — even if you love coding, telling AI what to change is faster than finding the file yourself.</li>
-    <li><strong>Code and architecture so clean that even AI can understand and change them without breaking things.</strong></li>
-    <li><strong>You can explain every line you ship</strong> — the codebase carries a domain model you can read, not a ball of mud only the AI understands.</li>
-    <li><strong>You stop fearing the legacy codebase everyone's afraid to touch</strong> — ticket by ticket, the worst tangle comes back as clean, tested architecture that's actually fun to work on, <strong>without breaking what works — 200–500 lines modernized a day at AI execution cost.</strong></li>
-    <li><strong>Test coverage so high that even AI can't break what was working before.</strong></li>
-    <li><strong>You do the work of an architect and a product manager — never a babysitter.</strong></li>
-    <li><strong>No bloated AI slop — beautiful, well-architected code, minimal duplication, close to 100% test coverage.</strong></li>
-    <li><strong>You create a ticket even for a complex feature — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, and reviewed</abbr></strong>, close enough to done that you ship to production in a day or two.</li>
-  </ul>
-  <p><strong>It's not imagination anymore — it's reality.</strong> DigitalWorker itself was built this way — <a href="#2-verify-our-claims--no-account-or-setup-needed" data-cta="jump_to_2_verify_our_claims_no_account_or_setup" data-location="imagine">see the receipts</a>.</p>
-</div>
-
 ## You make the decisions that matter. Build software you're proud to put your name on.
 
 **Substantially fewer defects. Far less cleanup. More uninterrupted attention for the product you want to build.**
@@ -477,10 +487,10 @@ Your engineering competence sets the standard. DigitalWorker carries it through 
 **Human involvement on both: fast spot-reviews only.**
 
 <a id="2-verify-our-claims--no-account-or-setup-needed"></a>
-### Verify our claims — no account or setup needed
+## Verify our claims — no account or setup needed
 
 <a id="speed-math"></a>
-#### Where does 4–6× come from?
+### Where does 4–6× come from?
 
 One of our developers built two real production systems in one year using the process and the instruction engine DigitalWorker Agent now automates. **AI wrote the application code and tests — virtually none by hand.** We made design decisions, reviewed changes, and approved releases.
 
@@ -537,7 +547,15 @@ Our ~53,000-line system falls between the 10,000 and 100,000 rows. McConnell giv
 
 </details>
 
-#### Inspect the public demo
+### Our Production Experience
+
+**We've used the process DigitalWorker Agent now automates every day for 2 years.** With it, **we've completed several production projects**, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting; AI wrote the code and tests — virtually none by hand. **All of them run smoothly in production today.**
+
+In our own production work, **the greenfield codebase reached approximately 53,000 lines by month five, averaging over 10,000 lines per month, including the code for about 4,000 automated tests.** During the same 12-month period, **we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.**
+
+**The engineering results described here come from that daily production use.** Inspect real production diffs in <a href="#default-ai-mess-vs-clean-code" data-cta="jump_to_default_ai_mess_vs_clean_code" data-location="our_production_experience">From Default AI Mess to Clean Code</a>, see the process in action in the <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="demo_repo" data-location="production_proof">public demo repo</a> (including tests, pull requests, and fix history), or check <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#4-production-velocity--inspectable-receipts" target="_blank" data-cta="blog" data-location="production_proof">the full receipts (token economics and demo numbers)</a>.
+
+### Inspect the public demo
 
 Browse the <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="demo_repo" data-location="verify_claims">public source</a>, <a href="https://trello.com/b/6a03d01d53cf7bb95f8325dd/digital-worker-demo" target="_blank" data-cta="demo_board" data-location="verify_claims"><strong>source task cards</strong></a>, and <a href="https://github.com/grandua/Digital-Worker-Demo/pulls?q=is%3Apr+is%3Aclosed" target="_blank" data-cta="demo_prs" data-location="verify_claims">PR history</a>. **The demo applications were 100% generated by DigitalWorker from task cards on the Trello demo board** — the same process runs from GitHub Issues on your repo. **Human involvement consisted of fast spot-reviews and, for the Calculator, passing external review feedback into a fix card for autonomous remediation.**
 
@@ -652,8 +670,16 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
   </div>
 </div>
 
+<a id="encapsulate-cli-magnet"></a>
+<!--Encapsulate CLI Sales Magnet:-->
+<div class="dw-section-card">
+  <div class="dw-card-title">Spot the AI-code encapsulation mess hiding in your C# repo in 10 seconds — free local CLI</div>
+  <div class="dw-card-media"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" target="_blank" aria-label="Enlarge: Encapsulate CLI output on dotnet/runtime HttpClient.cs" data-cta="enlarge_encapsulate_cli_output" data-location="encapsulate_cli_sales_magnet"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/DigitalWorker-Agent/encapsulate-cli-output.png" alt="Encapsulate CLI running on dotnet/runtime HttpClient.cs and reporting Feature Envy findings"></a></div>
+  <div class="dw-card-cap">Run <strong>Encapsulate CLI</strong> locally to expose Feature Envy and Primitive Obsession — the broken-encapsulation smells that make AI code fight every change. Free for your own code and CI, zero accounts, zero uploads, no telemetry — nothing ever leaves your machine. <em>Built 100% by DigitalWorker Agent from one GitHub issue</em> (<a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="l1_cli_callout"><code>dotnet tool install -g DigitalWorker.EncapsulateCLI</code></a> · <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="l1_cli_callout">install &amp; usage guide &rarr;</a>).</div>
+</div>
+
 <a id="why-its-different"></a>
-### How Is DigitalWorker Different from Any Other AI Coding Agent or PR Reviewer?
+## How Is DigitalWorker Different from Any Other AI Coding Agent or PR Reviewer?
 
 - **A combination found nowhere else that we know of** — the AI follows a rigorous engineering process precisely instead of improvising, and applies the discipline a senior engineer would.
   <details data-details-id="a_combination_found_nowhere_else_that_we_know_details" markdown="1"><summary>Show details</summary>
@@ -810,13 +836,6 @@ If you read the code like a senior dev, you'll find: methods are short, paramete
 
   </details>
 
-### Our Production Experience
-
-**We've used the process DigitalWorker Agent now automates every day for 2 years.** With it, **we've completed several production projects**, each with many thousands of unit tests and AI-run code review and testing. They took very minimal prompting; AI wrote the code and tests — virtually none by hand. **All of them run smoothly in production today.**
-
-In our own production work, **the greenfield codebase reached approximately 53,000 lines by month five, averaging over 10,000 lines per month, including the code for about 4,000 automated tests.** During the same 12-month period, **we sustained approximately 85 commits per month for nearly a year on a commercial codebase of approximately 51,000 lines, at constant effort.**
-
-**The engineering results described here come from that daily production use.** Inspect real production diffs in <a href="#default-ai-mess-vs-clean-code" data-cta="jump_to_default_ai_mess_vs_clean_code" data-location="our_production_experience">From Default AI Mess to Clean Code</a>, see the process in action in the <a href="https://github.com/grandua/Digital-Worker-Demo" target="_blank" data-cta="demo_repo" data-location="production_proof">public demo repo</a> (including tests, pull requests, and fix history), or check <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#4-production-velocity--inspectable-receipts" target="_blank" data-cta="blog" data-location="production_proof">the full receipts (token economics and demo numbers)</a>.
 
 ## Self-filter: Do NOT use DigitalWorker If
 - You do not write, review, or pay for software
@@ -856,49 +875,57 @@ In our own production work, **the greenfield codebase reached approximately 53,0
 - **Not sure whether DigitalWorker fits your setup or how to begin?** <a href="mailto:info@agiledigitalworker.com?subject=DigitalWorker%20Setup%20Question%20%2F%20Meeting%20Request&body=Hi%20Agile%20Design%20team%2C%0A%0AI%27d%20like%20to%20check%20whether%20DigitalWorker%20fits%20our%20setup%20%28or%20schedule%20a%20quick%20call%20to%20discuss%29%3A%0A%0AWhat%20we%27re%20building%20%2F%20fixing%3A%0APreferred%20time%20or%20question%3A%0A%0AThanks%2C" data-cta="email_services" data-location="self_filter"><strong>1-click email to ask us or set up a meeting with us</strong></a>.
 
 <a id="getting-started--four-ways-in"></a>
-### Getting Started
+## Getting Started
 
 Choose your entry path below. **The Reviewer connects directly to GitHub (first review in minutes); the Agent offers a public demo and a private trial on your repo.**
 
 (**You don't need to read the docs first** — on a GitHub issue mentioning `@digitalworker` or a Trello card, **you can just ask DigitalWorker how something works**.)
 
-#### Get DigitalWorker Reviewer
+### Get DigitalWorker Reviewer
 
 <a id="1-watch-it-review-your-real-pull-requests--github-only-1-minute"></a>
 
 DigitalWorker is the first reviewer we know of that enforces full and proper Agile discipline and architecture in code — including Patterns of Enterprise Application Architecture such as Layers and OOP/Rich Domain Model, testability, and clean code without code smells.
 
-##### Watch it review your real <abbr title="PRs — proposed changes, packaged for review">pull requests</abbr> — GitHub only, ~1 minute
+#### Watch it review your real <abbr title="PRs — proposed changes, packaged for review">pull requests</abbr> — GitHub only, ~1 minute
 
 <a id="get-digitalworker-reviewer"></a>
 
 <a href="https://github.com/apps/digitalworker-reviewer/installations/new" target="_blank" data-cta="install_reviewer" data-location="getting_started"><strong>Install the DigitalWorker PR Reviewer GitHub App</strong></a> — every pull request gets an automatic read-only review by `digitalworker-reviewer[bot]` (architecture issues, code smells, inline comments), or comment **`@digitalworker review`** *(exact text, no extra words)* on any existing PR for results in minutes. **Nothing to configure except installing the GitHub App — uninstalls in one click. Includes free trial credit (no card required); usage beyond it is prepaid at model cost + 20% ($5 minimum top-up; work pauses at zero; nothing is ever charged automatically).**
 
+<details data-details-id="watch_reviewer_1min_quickstart_gif" markdown="1"><summary><span class="dw-tag">1-min GIF</span> Watch Reviewer quickstart walkthrough (install &rarr; <code>@digitalworker review</code> &rarr; <code>Score: C</code>)<span class="dw-chev"></span></summary>
+
 <div class="dw-section-card">
-  <div class="dw-card-media"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Reviewer 1-minute quickstart walkthrough" data-cta="enlarge_dw_reviewer_quickstart" data-location="get_digitalworker_reviewer"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" alt="7-step walkthrough: install DW Reviewer GitHub App, select repo, confirm in Installed GitHub Apps, comment @digitalworker review on PR #16, receive Score C summary and inline CRITICAL design finding"></a></div>
+  <div class="dw-card-media"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Reviewer 1-minute quickstart walkthrough" data-cta="enlarge_dw_reviewer_quickstart" data-location="get_digitalworker_reviewer"><img loading="lazy" src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/GitHub-Apps/Quickstart-Reviewer-Comment-To-Review/dw-reviewer-quickstart.gif" alt="7-step walkthrough: install DW Reviewer GitHub App, select repo, confirm in Installed GitHub Apps, comment @digitalworker review on PR #16, receive Score C summary and inline CRITICAL design finding"></a></div>
   <div class="dw-card-cap"><em>1-minute walkthrough (<a href="https://github.com/grandua/dw-public-reviews/pull/16" target="_blank" data-cta="view_pr_16" data-location="get_digitalworker_reviewer">PR #16 example</a>): install read-only App &rarr; pick repo &rarr; confirm in Installed GitHub Apps &rarr; comment <code>@digitalworker review</code> &rarr; bot ack &rarr; <code>Score: C</code> &amp; inline <code>CRITICAL</code> findings.</em></div>
 </div>
+
+</details>
 
 **Zero-install preview (≤5 min to first findings — works even if you aren't a repo admin):** see it review any public pull request for free — open an issue at <a href="https://github.com/grandua/dw-public-reviews/issues/new" target="_blank" data-cta="public_mirror_review" data-location="getting_started">grandua/dw-public-reviews</a> with **only** one public PR URL (`https://github.com/{owner}/{repo}/pull/{N}`) in the body, or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="getting_started"><strong>try a 1-click prefilled sample PR</strong></a>. You can also browse <a href="https://github.com/grandua/dw-public-reviews/issues?q=is%3Aclosed" target="_blank" data-cta="public_mirror_examples" data-location="getting_started">completed public mirror reviews</a>.
 
 Onboarding steps, org-wide install, and billing details: <a href="https://agiledigitalworker.com/user-guide/#onboarding---installing-the-pr-reviewer-on-your-repository" target="_blank" data-cta="user_guide" data-location="getting_started">User Guide</a>.
 
-#### Get DigitalWorker Agent
+### Get DigitalWorker Agent
 
 <a id="get-digitalworker-agent"></a>
 
 <a id="4-start-using-it-on-your-repo--github-issues"></a>
 
-##### Start using it on your repo
+#### Start using it on your repo
 
-###### GitHub Issues (Recommended for simpler onboarding)
+#### GitHub Issues (Recommended for simpler onboarding)
 
 <a href="https://github.com/apps/digitalworker-agent/installations/new" target="_blank" data-cta="install_agent" data-location="getting_started"><strong>Install the DigitalWorker Agent GitHub App</strong></a> on your repository (or test safely on a scratch repo or fork first), open an issue with your task and acceptance criteria, and mention `@digitalworker` — it works in its own isolated Git worktree, **never writes directly to `main`**, and delivers a tested, reviewed, refactored PR; **you decide what merges.**
 
+<details data-details-id="watch_agent_2min_quickstart_gif" markdown="1"><summary><span class="dw-tag">2-min GIF</span> Watch Agent quickstart walkthrough (install &rarr; Issue #27 &rarr; plan approval &rarr; PR #29)<span class="dw-chev"></span></summary>
+
 <div class="dw-section-card">
-  <div class="dw-card-media"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Agent 2-minute quickstart walkthrough" data-cta="enlarge_dw_agent_quickstart" data-location="4_start_using_it_on_your_repo_github_iss"><img src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" alt="8-step walkthrough: install DW Agent GitHub App, select repo, confirm DW Agent in Installed GitHub Apps, open Issue #27 with @digitalworker, review and approve upfront plan, verify 127/127 tests and dw-done label, merge PR #29, inspect clean domain code in Files changed"></a></div>
+  <div class="dw-card-media"><a href="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" target="_blank" aria-label="Enlarge: DigitalWorker Agent 2-minute quickstart walkthrough" data-cta="enlarge_dw_agent_quickstart" data-location="4_start_using_it_on_your_repo_github_iss"><img loading="lazy" src="https://raw.githubusercontent.com/grandua/digitalworker-docs/main/Sells-Sheet-Images/GitHub-Apps/Quickstart-Agent-Issue-To-PR/dw-agent-quickstart.gif" alt="8-step walkthrough: install DW Agent GitHub App, select repo, confirm DW Agent in Installed GitHub Apps, open Issue #27 with @digitalworker, review and approve upfront plan, verify 127/127 tests and dw-done label, merge PR #29, inspect clean domain code in Files changed"></a></div>
   <div class="dw-card-cap"><em>2-minute walkthrough (<a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" data-cta="view_issue_27" data-location="4_start_using_it_on_your_repo_github_iss">Issue #27</a> &rarr; <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" data-cta="view_pr_29" data-location="4_start_using_it_on_your_repo_github_iss">PR #29</a>): install App &rarr; confirm DW Agent in Installed GitHub Apps &rarr; mention <code>@digitalworker</code> &rarr; review &amp; approve plan &rarr; 127/127 tests &amp; <code>dw-done</code> &rarr; merge PR &amp; inspect clean code.</em></div>
 </div>
+
+</details>
 
 **Early in the run — before writing a line of code — it posts its plan and key design decisions for your review so you steer before it builds, not after.** **Includes free trial credit (covers a typical task, no card required); usage beyond it is prepaid at model cost + 20% ($5 minimum top-up; work pauses at zero; nothing is ever charged automatically).** **No Trello account, no local install, terminal, or per-developer setup required.**
 
@@ -908,23 +935,23 @@ Step-by-step onboarding, permissions, and trigger options: <a href="https://agil
 
 <a id="5-start-using-it-on-your-repo--trello--github"></a>
 
-###### Trello Board (Alternative)
+#### Trello Board (Alternative)
 
 Prefer a Kanban board? DigitalWorker also runs on a private Trello board. Requires a Trello account and a GitHub repository you can authorize (note: GitHub and Trello use separate prepaid credit pools). Steps: <a href="https://agiledigitalworker.com/user-guide/#1-onboarding-digitalworker-trello" target="_blank" data-cta="user_guide" data-location="getting_started">User Guide</a>.
 
 <a id="3-try-a-task-on-our-demo-repo--github-issues-email-or-trello"></a>
 
-##### Or watch it on our public demo repo — the Agent is already installed there
+#### Or watch it on our public demo repo — the Agent is already installed there
 
 **Open an issue on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="getting_started">public demo repository</a> with a bounded task, acceptance criteria, and `@digitalworker` in the description** — DigitalWorker delivers a tested PR right there in public. **Only a GitHub account needed: no Trello, no LLM key, no access to your repos.** Prefer Trello or email? <a href="https://agiledigitalworker.com/user-guide/#option-b-using-digitalworker-via-trello-board" target="_blank" data-cta="user_guide" data-location="getting_started">Details in the User Guide</a>.
 
-##### Or run Encapsulate CLI locally on your C# code — zero GitHub permissions
+#### Or run Encapsulate CLI locally on your C# code — zero GitHub permissions
 
 Install the free-to-use `.NET 10` Roslyn tool (`dotnet tool install -g DigitalWorker.EncapsulateCLI`) and run `encapsulate .` to detect Feature Envy and Primitive Obsession locally in seconds—zero accounts, zero uploads, no telemetry, no network calls; your source code never leaves your machine. Full usage, rules, and license: <a href="https://agiledigitalworker.com/user-guide/#encapsulate-cli" target="_blank" data-cta="encapsulate_cli" data-location="getting_started">User Guide (#encapsulate-cli)</a> · <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" data-cta="encapsulate_nuget" data-location="getting_started">NuGet package</a>.
 
 <a id="done-for-you-delivery"></a>
 
-### Done-for-You Diagnostic & Delivery
+## Done-for-You Diagnostic & Delivery
 
 Want an engineer running the DigitalWorker pipeline on your codebase instead of adopting a new tool yourself? **Working in a demo is not the same as ready for production.** We take on three core engagements:
 
@@ -937,11 +964,13 @@ Want an engineer running the DigitalWorker pipeline on your codebase instead of 
 <p><small>Want to inspect more systems built by our team? <a href="https://agiledesignlab.com/portfolio/" target="_blank" rel="noopener" data-cta="view_company_portfolio" data-location="services_section">See Agile Design llc case studies &rarr;</a></small></p>
 
 <a id="payment-options"></a>
-### Payment options (Self-Serve Agent & Reviewer)
+## Payment options (Self-Serve Agent & Reviewer)
 
 Both products include **free trial credit** (no card required). Beyond the trial, one payment link covers every self-serve purchase: <a href="https://buy.stripe.com/6oUaEPcAcaw2dbTbzk5J602" target="_blank" data-cta="payment_link" data-location="payment_section">top up your balance</a> ($5 minimum top-up). Usage costs **model cost plus 20%**, prepaid — **nothing is ever charged automatically; work pauses at zero.** In production, building &#126;104K clean lines and &#126;6,300 automated tests over one year cost roughly **$60/month — about $3 a workday — in AI inference on year-old models.** One prepaid pool serves both Reviewer and Agent under the same GitHub customer account (Trello boards use a separate balance pool). Full mechanics — business fields, personalized links, Trello balance: <a href="https://agiledigitalworker.com/user-guide/#trial-credit-and-paid-conversion" target="_blank" data-cta="user_guide" data-location="payment_section">User Guide</a>.
 
-### Quick answers
+## Quick answers
+
+### Product & Comparisons
 
 <details data-details-id="what_makes_digitalworker_agent_unique" markdown="1"><summary><strong>What makes DigitalWorker Agent unique?</strong></summary>
 
@@ -955,27 +984,21 @@ Raw coding agents (**Codex, Copilot, Devin**) generate code fast without enforci
 
 </details>
 
-<details data-details-id="what_permissions_and_data_retention_options_does_digitalwork" markdown="1"><summary><strong>What permissions and data retention options does DigitalWorker require?</strong></summary>
-
-**DigitalWorker Reviewer** is strictly read-only — it comments on pull requests and has no write access to your repository. **DigitalWorker Agent** works in its own isolated Git worktree and opens pull requests; it **never writes directly to `main`**, you control every merge, and either GitHub App uninstalls in one click. **Inference API Zero Data Retention (ZDR) is always on** (requests route through OpenRouter to ZDR-eligible endpoints only), and **task-level ZDR on DigitalWorker's side is built in** — during GitHub Issues onboarding, choose **ZDR** (see our [Privacy Policy](https://agiledigitalworker.com/privacy/) and [Terms of Service](https://agiledigitalworker.com/terms/)). Need repo-admin or CTO sign-off? <a href="mailto:?subject=Evaluating%20DigitalWorker%20(Read-only%20PR%20Review%20%2F%20Zero%20Data%20Retention)&body=Hi%2C%0A%0AI%27d%20like%20to%20evaluate%20DigitalWorker%20on%20a%20scratch%20repo%20or%20read-only%20PR%20review.%20Key%20security%20details%3A%0A-%20Reviewer%20GitHub%20App%20is%20read-only%20(comments%20only%2C%20zero%20write%20access).%0A-%20Agent%20works%20in%20an%20isolated%20branch%20and%20opens%20PRs%20only%20(never%20pushes%20to%20main).%0A-%20Built-in%20ZDR%3A%20inference%20API%20ZDR%20is%20always%20on%2C%20and%20task-level%20ZDR%20on%20DigitalWorker%27s%20host%20can%20be%20selected%20during%20onboarding.%0A-%20Free%20trial%20included%2C%20no%20card%2C%20nothing%20auto-charged%2C%201-click%20uninstall.%0A%0AFull%20technical%20case%3A%20https%3A%2F%2Fagiledigitalworker.com%2FSell-Sheet-L1%2F" data-cta="share_admin_email" data-location="quick_answers"><strong>Forward this 4-bullet summary to your team lead or CTO</strong></a>.
-
-</details>
-
-<details data-details-id="should_we_rescue_our_stalled_ai_legacy_codebase_or_rewrite_i" markdown="1"><summary><strong>Should we rescue our stalled AI/legacy codebase or rewrite it from scratch?</strong></summary>
-
-In most working products with real users, fixing in place beats a risky ground-up rewrite. We start with a **bounded architectural diagnostic** that maps what is **wrong, risky, urgent, and safe to wait**, then pin working flows with characterization tests and modernize the worst modules incrementally via tested, reviewed pull requests — shrinking the untouchable zone with every merge instead of halting delivery for months. See <a href="#done-for-you-delivery" data-cta="view_services_dfy" data-location="quick_answers">Done-for-You Diagnostic &amp; Delivery</a> or run the Agent self-serve on one painful module first.
-
-</details>
-
 <details data-details-id="why_should_a_person_choose_digitalworker_agent_over_its_comp" markdown="1"><summary><strong>Why should a person choose DigitalWorker Agent over its competitors?</strong></summary>
 
 Because quality doesn't decay as the codebase grows. Free-running coding agents produce code that slows you down and makes every later change riskier; DigitalWorker's enforced upfront design, test-first TDD, Clean Architecture, and ~100-item review and refactoring gates keep the code maintainable past the point where competitors' output turns into legacy — <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#five-symptoms-at-month-12" target="_blank" data-cta="blog" data-location="quick_answers">the month-12 evidence</a>.
 
 </details>
 
-<details data-details-id="why_does_ai_written_code_slow_down_and_fill_with_defects_aft" markdown="1"><summary><strong>Why does AI-written code slow down and fill with defects after a few months?</strong></summary>
+<details data-details-id="what_does_digitalworker_replace_or_augment" markdown="1"><summary><strong>What does DigitalWorker replace or augment?</strong></summary>
 
-It's not the model getting worse — it's the codebase compounding. Raw AI output piles up duplicated blocks and tangled dependencies, so every later change risks breaking three others, and every review, refactor, or attempt to understand the code gets slower for humans and AI alike. **DigitalWorker's enforced structure keeps each change inside small, tested blocks, so pace and quality don't decay** — the <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#five-symptoms-at-month-12" target="_blank" data-cta="blog" data-location="quick_answers">five month-12 symptoms</a> show what unmanaged AI code does instead.
+Any AI coding agents and copilots at any autonomy level; code review tools — local, CI, AI-driven or not; and operational procedures or checklists where AI automation kept skipping instructions. **Not replaced:** light human oversight on large or prompt-heavy work, and deterministic quality tools — static analysis, linters, security checks, NDepend/SonarQube.
+
+</details>
+
+<details data-details-id="should_i_install_both_digitalworker_agent_and_digitalworker" markdown="1"><summary><strong>Should I install both DigitalWorker Agent and DigitalWorker Reviewer, or just one?</strong></summary>
+
+It depends on who writes the code in your repository. If all or almost all of your code is generated by **DigitalWorker Agent**, installing **DW Reviewer** is not necessary — the Agent already runs the same ~100-item engineering review on its own work and fixes findings before opening the pull request, so adding the Reviewer on Agent PRs would just duplicate that pass. However, if a substantial share of your code is generated by **other AI coding agents** (such as Codex, Copilot, or Devin) or written by **human developers**, installing **both DW Agent and DW Reviewer** makes a lot of sense: DW Agent builds tested ticket-to-PR tasks while DW Reviewer automatically audits all other pull requests before merge. (Under the same GitHub account, both draw from one prepaid balance pool.)
 
 </details>
 
@@ -991,60 +1014,9 @@ We've used the process DigitalWorker Agent now automates every day for 2 years. 
 
 </details>
 
-<details data-details-id="does_digitalworker_modify_my_code_directly" markdown="1"><summary><strong>Does DigitalWorker modify my code directly?</strong></summary>
+<details data-details-id="why_does_ai_written_code_slow_down_and_fill_with_defects_aft" markdown="1"><summary><strong>Why does AI-written code slow down and fill with defects after a few months?</strong></summary>
 
-No. The Reviewer is read-only — it has no write access. The Agent works in its own Git worktree and delivers every change as a pull request — **never writes directly to `main`; you decide what merges; uninstall in one click.**
-
-</details>
-
-<details data-details-id="should_i_install_both_digitalworker_agent_and_digitalworker" markdown="1"><summary><strong>Should I install both DigitalWorker Agent and DigitalWorker Reviewer, or just one?</strong></summary>
-
-It depends on who writes the code in your repository. If all or almost all of your code is generated by **DigitalWorker Agent**, installing **DW Reviewer** is not necessary — the Agent already runs the same ~100-item engineering review on its own work and fixes findings before opening the pull request, so adding the Reviewer on Agent PRs would just duplicate that pass. However, if a substantial share of your code is generated by **other AI coding agents** (such as Codex, Copilot, or Devin) or written by **human developers**, installing **both DW Agent and DW Reviewer** makes a lot of sense: DW Agent builds tested ticket-to-PR tasks while DW Reviewer automatically audits all other pull requests before merge. (Under the same GitHub account, both draw from one prepaid balance pool.)
-
-</details>
-
-<details data-details-id="what_if_it_produces_slop_or_misses_the_task" markdown="1"><summary><strong>What if it produces slop or misses the task?</strong></summary>
-
-You see the plan and key design decisions before implementation, and its ~100-item checklist review and refactoring pass runs before the PR reaches you. The public demo even shows a real miss caught by external review and the autonomous fix — [judge it there](#2-verify-our-claims--no-account-or-setup-needed).
-
-</details>
-
-<details data-details-id="what_does_it_cost_after_the_free_trial" markdown="1"><summary><strong>What does it cost after the free trial?</strong></summary>
-
-Usage beyond the free trial credit is prepaid at model cost plus 20% ($5 minimum top-up), with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing under your GitHub customer account (Trello uses a separate pool) — fill in the business-name field at checkout for a business purchase, leave it blank for personal; see [payment options](#payment-options) for balance top-ups. **Work pauses at zero, nothing is ever charged automatically.**
-
-</details>
-
-<details data-details-id="do_i_need_local_setup_tokens_api_key_or_trello" markdown="1"><summary><strong>Do I need local setup, tokens, API key or Trello?</strong></summary>
-
-No — a GitHub App install and an issue are enough (or zero install at all for the free public PR mirror review). We provide managed model access; Trello is optional.
-
-</details>
-
-<details data-details-id="what_s_the_smallest_way_to_try_it" markdown="1"><summary><strong>What's the smallest way to try it?</strong></summary>
-
-Get a <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="quick_answers">free review of any public PR</a> — nothing to install (or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="quick_answers">try the 1-click demo PR</a>). Or run a task on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="quick_answers">public demo repo</a> — the Agent is already installed.
-
-</details>
-
-<details data-details-id="no_github_account_can_i_still_see_it_work" markdown="1"><summary><strong>No GitHub account — can I still see it work?</strong></summary>
-
-Yes — <a href="mailto:info@agiledigitalworker.com?subject=Public-Safe%20Task%20or%20Live%20Walkthrough" data-cta="email_services" data-location="quick_answers">email us a public-safe task or book a live walkthrough</a> — we drive our private 50K+ line codebase on the video call. Or let us create a new GitHub account with **DW Agent** or **DW Reviewer** pre-installed and transfer ownership to you — <a href="mailto:info@agiledigitalworker.com?subject=Turnkey%20GitHub%20Account%20Setup%20%28DW%20Agent%20or%20DW%20Reviewer%29&body=Hi%20Agile%20Design%20team%2C%0A%0APlease%20create%20a%20new%20GitHub%20account%20with%20DW%20Agent%20or%20DW%20Reviewer%20installed%20and%20transfer%20full%20ownership%20to%20me.%0A%0APreferred%20GitHub%20account%20name%3A%20%3CGitHubAccountName%3E%0APreferred%20repository%20name%3A%20%3CRepoName%3E%0A%0A%28I%20will%20replace%20the%20%3C...%3E%20placeholders%20above%20before%20sending.%29%0A%0AThanks%2C" data-cta="email_services" data-location="quick_answers"><strong>1-click email to request turnkey setup</strong></a>.
-
-</details>
-
-<details data-details-id="what_does_digitalworker_replace_or_augment" markdown="1"><summary><strong>What does DigitalWorker replace or augment?</strong></summary>
-
-Any AI coding agents and copilots at any autonomy level; code review tools — local, CI, AI-driven or not; and operational procedures or checklists where AI automation kept skipping instructions. **Not replaced:** light human oversight on large or prompt-heavy work, and deterministic quality tools — static analysis, linters, security checks, NDepend/SonarQube.
-
-</details>
-
-<details data-details-id="what_are_the_real_limits_and_trade_offs" markdown="1"><summary><strong>What are the real limits and trade-offs?</strong></summary>
-
-- **Light human checkpoints remain yours:** in our production use, that means reviewing roughly **5–10%** of the Agent's upfront plan and class design (and changing even less), doing a quick check of class structure and overall size in the final diff, and running a brief smoke end-to-end check after AI executes the full end-to-end test plan.
-- **Longer per-run wall time than chat-first coding:** a single run takes longer than a quick chat prompt because the agent executes upfront design, test-first implementation, ~100-item review, and refactoring before opening a PR — you pay minutes of machine time up front to avoid hours of human rework.
-- **Non-deterministic LLM judgment:** model judgment is not deterministic, which is why DigitalWorker pairs enforced checklists with deterministic compiler/test/coverage gates and bounded human checkpoints.
-- **No screenshot-based visual UX verification yet:** the agent works from code, tests, and text, it does not take rendered screenshots for self-verification yet (see [Current limitations](https://agiledigitalworker.com/user-guide/#current-limitations)).
+It's not the model getting worse — it's the codebase compounding. Raw AI output piles up duplicated blocks and tangled dependencies, so every later change risks breaking three others, and every review, refactor, or attempt to understand the code gets slower for humans and AI alike. **DigitalWorker's enforced structure keeps each change inside small, tested blocks, so pace and quality don't decay** — the <a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#five-symptoms-at-month-12" target="_blank" data-cta="blog" data-location="quick_answers">five month-12 symptoms</a> show what unmanaged AI code does instead.
 
 </details>
 
@@ -1072,9 +1044,69 @@ Static prose rules (`CLAUDE.md`, `AGENTS.md`) are advisory — ETH Zurich's `arX
 
 </details>
 
+### Security, Permissions & ZDR
+
+<details data-details-id="what_permissions_and_data_retention_options_does_digitalwork" markdown="1"><summary><strong>What permissions and data retention options does DigitalWorker require?</strong></summary>
+
+**DigitalWorker Reviewer** is strictly read-only — it comments on pull requests and has no write access to your repository. **DigitalWorker Agent** works in its own isolated Git worktree and opens pull requests; it **never writes directly to `main`**, you control every merge, and either GitHub App uninstalls in one click. **Inference API Zero Data Retention (ZDR) is always on** (requests route through OpenRouter to ZDR-eligible endpoints only), and **task-level ZDR on DigitalWorker's side is built in** — during GitHub Issues onboarding, choose **ZDR** (see our [Privacy Policy](https://agiledigitalworker.com/privacy/) and [Terms of Service](https://agiledigitalworker.com/terms/)). Need repo-admin or CTO sign-off? <a href="mailto:?subject=Evaluating%20DigitalWorker%20(Read-only%20PR%20Review%20%2F%20Zero%20Data%20Retention)&body=Hi%2C%0A%0AI%27d%20like%20to%20evaluate%20DigitalWorker%20on%20a%20scratch%20repo%20or%20read-only%20PR%20review.%20Key%20security%20details%3A%0A-%20Reviewer%20GitHub%20App%20is%20read-only%20(comments%20only%2C%20zero%20write%20access).%0A-%20Agent%20works%20in%20an%20isolated%20branch%20and%20opens%20PRs%20only%20(never%20pushes%20to%20main).%0A-%20Built-in%20ZDR%3A%20inference%20API%20ZDR%20is%20always%20on%2C%20and%20task-level%20ZDR%20on%20DigitalWorker%27s%20host%20can%20be%20selected%20during%20onboarding.%0A-%20Free%20trial%20included%2C%20no%20card%2C%20nothing%20auto-charged%2C%201-click%20uninstall.%0A%0AFull%20technical%20case%3A%20https%3A%2F%2Fagiledigitalworker.com%2FSell-Sheet-L1%2F" data-cta="share_admin_email" data-location="quick_answers"><strong>Forward this 4-bullet summary to your team lead or CTO</strong></a>.
+
+</details>
+
+<details data-details-id="does_digitalworker_modify_my_code_directly" markdown="1"><summary><strong>Does DigitalWorker modify my code directly?</strong></summary>
+
+No. The Reviewer is read-only — it has no write access. The Agent works in its own Git worktree and delivers every change as a pull request — **never writes directly to `main`; you decide what merges; uninstall in one click.**
+
+</details>
+
+<details data-details-id="what_if_it_produces_slop_or_misses_the_task" markdown="1"><summary><strong>What if it produces slop or misses the task?</strong></summary>
+
+You see the plan and key design decisions before implementation, and its ~100-item checklist review and refactoring pass runs before the PR reaches you. The public demo even shows a real miss caught by external review and the autonomous fix — [judge it there](#2-verify-our-claims--no-account-or-setup-needed).
+
+</details>
+
+### Pricing, Trial & Setup
+
+<details data-details-id="what_does_it_cost_after_the_free_trial" markdown="1"><summary><strong>What does it cost after the free trial?</strong></summary>
+
+Usage beyond the free trial credit is prepaid at model cost plus 20% ($5 minimum top-up), with applicable tax separate. One payment link serves Reviewer and Agent at identical pricing under your GitHub customer account (Trello uses a separate pool) — fill in the business-name field at checkout for a business purchase, leave it blank for personal; see [payment options](#payment-options) for balance top-ups. **Work pauses at zero, nothing is ever charged automatically.**
+
+</details>
+
 <details data-details-id="won_t_running_lots_of_prompts_across_multiple_sdlc_stages_bu" markdown="1"><summary><strong>Won't running lots of prompts across multiple SDLC stages burn way more tokens and cost a fortune?</strong></summary>
 
 In our 2 years of production use, it actually costs *significantly less* than raw AI coding — one of our developers delivered ~104K lines including tests in a year on three &#36;20/month plans without overages. Four reasons: (1) our adaptive engine adjusts how much work each prompt carries based on change size and complexity; (2) cost-effective models handle routine steps while frontier models are used sparingly and strategically; (3) upfront design and test-first TDD eliminate the expensive rework and re-prompting loops that burn most tokens; and (4) keeping duplication under 5% with small, cohesive classes avoids the massive code bloat that blows up context windows on every subsequent prompt.
+
+</details>
+
+<details data-details-id="do_i_need_local_setup_tokens_api_key_or_trello" markdown="1"><summary><strong>Do I need local setup, tokens, API key or Trello?</strong></summary>
+
+No — a GitHub App install and an issue are enough (or zero install at all for the free public PR mirror review). We provide managed model access; Trello is optional.
+
+</details>
+
+<details data-details-id="what_s_the_smallest_way_to_try_it" markdown="1"><summary><strong>What's the smallest way to try it?</strong></summary>
+
+Get a <a href="https://agiledigitalworker.com/user-guide/#free-public-review--no-install-mirror-review" target="_blank" data-cta="jump_to_mirror_review" data-location="quick_answers">free review of any public PR</a> — nothing to install (or <a href="https://github.com/grandua/dw-public-reviews/issues/new?title=Review%20demo%20PR%2029&body=https%3A%2F%2Fgithub.com%2Fgrandua%2FDigital-Worker-Demo%2Fpull%2F29" target="_blank" data-cta="public_mirror_sample" data-location="quick_answers">try the 1-click demo PR</a>). Or run a task on the <a href="https://github.com/grandua/Digital-Worker-Demo/issues" target="_blank" data-cta="demo_repo" data-location="quick_answers">public demo repo</a> — the Agent is already installed.
+
+</details>
+
+<details data-details-id="no_github_account_can_i_still_see_it_work" markdown="1"><summary><strong>No GitHub account — can I still see it work?</strong></summary>
+
+Yes — <a href="mailto:info@agiledigitalworker.com?subject=Public-Safe%20Task%20or%20Live%20Walkthrough" data-cta="email_services" data-location="quick_answers">email us a public-safe task or book a live walkthrough</a> — we drive our private 50K+ line codebase on the video call. Or let us create a new GitHub account with **DW Agent** or **DW Reviewer** pre-installed and transfer ownership to you — <a href="mailto:info@agiledigitalworker.com?subject=Turnkey%20GitHub%20Account%20Setup%20%28DW%20Agent%20or%20DW%20Reviewer%29&body=Hi%20Agile%20Design%20team%2C%0A%0APlease%20create%20a%20new%20GitHub%20account%20with%20DW%20Agent%20or%20DW%20Reviewer%20installed%20and%20transfer%20full%20ownership%20to%20me.%0A%0APreferred%20GitHub%20account%20name%3A%20%3CGitHubAccountName%3E%0APreferred%20repository%20name%3A%20%3CRepoName%3E%0A%0A%28I%20will%20replace%20the%20%3C...%3E%20placeholders%20above%20before%20sending.%29%0A%0AThanks%2C" data-cta="email_services" data-location="quick_answers"><strong>1-click email to request turnkey setup</strong></a>.
+
+</details>
+
+<details data-details-id="don_t_want_to_run_it_yourself" markdown="1"><summary><strong>Don't want to run it yourself?</strong></summary>
+
+Every engagement — greenfield build, **AI-generated slop cleanup**, or incremental legacy modernization — runs two ways: **self-serve** on your repo (a ticket in, a tested reviewed PR out) or **done-for-you**, where an engineer scopes the tickets, steers the agent, and signs off on delivery. Same enforced engineering standards either way — <a href="mailto:info@agiledigitalworker.com?subject=Done-for-you%20delivery" data-cta="email_services" data-location="quick_answers"><strong>contact us to scope an engagement</strong></a>.
+
+</details>
+
+### Legacy Code, Stacks & Limits
+
+<details data-details-id="should_we_rescue_our_stalled_ai_legacy_codebase_or_rewrite_i" markdown="1"><summary><strong>Should we rescue our stalled AI/legacy codebase or rewrite it from scratch?</strong></summary>
+
+In most working products with real users, fixing in place beats a risky ground-up rewrite. We start with a **bounded architectural diagnostic** that maps what is **wrong, risky, urgent, and safe to wait**, then pin working flows with characterization tests and modernize the worst modules incrementally via tested, reviewed pull requests — shrinking the untouchable zone with every merge instead of halting delivery for months. See <a href="#done-for-you-delivery" data-cta="view_services_dfy" data-location="quick_answers">Done-for-You Diagnostic &amp; Delivery</a> or run the Agent self-serve on one painful module first.
 
 </details>
 
@@ -1090,9 +1122,12 @@ DigitalWorker modernizes it piece by piece — **200–500 lines a day at AI tok
 
 </details>
 
-<details data-details-id="don_t_want_to_run_it_yourself" markdown="1"><summary><strong>Don't want to run it yourself?</strong></summary>
+<details data-details-id="what_are_the_real_limits_and_trade_offs" markdown="1"><summary><strong>What are the real limits and trade-offs?</strong></summary>
 
-Every engagement — greenfield build, **AI-generated slop cleanup**, or incremental legacy modernization — runs two ways: **self-serve** on your repo (a ticket in, a tested reviewed PR out) or **done-for-you**, where an engineer scopes the tickets, steers the agent, and signs off on delivery. Same enforced engineering standards either way — <a href="mailto:info@agiledigitalworker.com?subject=Done-for-you%20delivery" data-cta="email_services" data-location="quick_answers"><strong>contact us to scope an engagement</strong></a>.
+- **Light human checkpoints remain yours:** in our production use, that means reviewing roughly **5–10%** of the Agent's upfront plan and class design (and changing even less), doing a quick check of class structure and overall size in the final diff, and running a brief smoke end-to-end check after AI executes the full end-to-end test plan.
+- **Longer per-run wall time than chat-first coding:** a single run takes longer than a quick chat prompt because the agent executes upfront design, test-first implementation, ~100-item review, and refactoring before opening a PR — you pay minutes of machine time up front to avoid hours of human rework.
+- **Non-deterministic LLM judgment:** model judgment is not deterministic, which is why DigitalWorker pairs enforced checklists with deterministic compiler/test/coverage gates and bounded human checkpoints.
+- **No screenshot-based visual UX verification yet:** the agent works from code, tests, and text, it does not take rendered screenshots for self-verification yet (see [Current limitations](https://agiledigitalworker.com/user-guide/#current-limitations)).
 
 </details>
 
@@ -1113,7 +1148,6 @@ Out of the box: test-first development, pre-merge evidence, and run-time verific
 Not out of the box — but the DigitalWorker Instruction Engine can carry your custom operational instructions out of the box, and Agile Design llc can be engaged for stubborn cases in *your own* instruction sets — AI ignoring or gaming instructions it was never engineered to follow.
 
 </details>
-
 ---
 
 *Internals, method, and economics: <a href="https://agiledigitalworker.com/Engineering-Deep-Dive/#digitalworker--see-the-engineering-behind-the-result" target="_blank" data-cta="deep_dive" data-location="bottom_page">engineering deep dive</a>.* <!-- audience: dev, non-dev builder, business · ceiling: T1 narrative everywhere; T2/T3 in labeled technical compartments -->
@@ -1142,9 +1176,6 @@ Not out of the box — but the DigitalWorker Instruction Engine can carry your c
 [^6]: SlopCodeBench (arXiv:2603.24755) — benchmarking 15 coding agents on long-horizon iterative tasks where agents repeatedly extend their own solutions: quality degraded across checkpoints, with structural erosion rising in 77% of trajectories and verbosity in 75.5%. Compared to 473 open-source Python repositories, agent code was 2.3× more verbose and 2.0× more structurally eroded, and the human repositories degraded less often and by smaller margins across their git histories. https://www.arxiv.org/abs/2603.24755
 
 [^agent]: **These benefits describe the full DigitalWorker Agent. The Reviewer reviews existing pull requests; it does not implement changes.**
-
-
-**<big>Index</big>:** [The Problem](#problem-youre-doing-ai-coding-slow) · [The Solution](#the-solution-what-we-claim-as-possible) · [Before & After Examples](#default-ai-mess-vs-clean-code) · [Comparison](#how-digitalworker-compares) · [Imagine](#imagine) · [Verify Claims](#2-verify-our-claims--no-account-or-setup-needed) · [How Reviewer & Agent differ](#two-products-one-engineering-standard) · [How DigitalWorker is different](#why-its-different) · [Our Production Experience](#our-production-experience) · [Self-filter](#self-filter-do-not-use-digitalworker-if) · [Getting Started](#getting-started--four-ways-in) · [Done-for-You Delivery](#done-for-you-delivery) · [Payment](#payment-options) · [Quick answers](#quick-answers)
 
 <script type="application/ld+json">
 {

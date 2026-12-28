@@ -58,7 +58,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
     <li><strong>Test coverage so high</strong> that even AI can't break what was working before.</li>
     <li><strong>You do the work of an architect and a product manager</strong> — never a babysitter.</li>
     <li><strong>No bloated AI slop</strong> — beautiful, well-architected code, minimal duplication, close to 100% test coverage.</li>
-    <li><strong>You create a ticket even for a complex feature</strong> — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, and reviewed</abbr>, close enough to done that you ship to production in a day or two.</li>
+    <li><strong>You create a ticket even for a complex feature</strong> — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, reviewed and cleaned (refactored)</abbr>, close enough to done that you ship to production in a day or two.</li>
   </ul>
   <p><strong>It's not imagination anymore — it's reality.</strong> DigitalWorker itself was built this way — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#2-verify-our-claims--no-account-or-setup-needed" target="_blank" data-cta="jump_to_2_verify_our_claims_no_account_or_setup" data-location="imagine">see the receipts</a>.</p>
 </div>

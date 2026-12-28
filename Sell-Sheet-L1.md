@@ -208,7 +208,7 @@ These threads are **market evidence, not controlled studies.** Across Reddit, Ha
     <li><strong>Test coverage so high that even AI can't break what was working before.</strong></li>
     <li><strong>You do the work of an architect and a product manager — never a babysitter.</strong></li>
     <li><strong>No bloated AI slop — beautiful, well-architected code, minimal duplication, close to 100% test coverage.</strong></li>
-    <li><strong>You create a ticket even for a complex feature — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, and reviewed</abbr></strong>, close enough to done that you ship to production in a day or two.</li>
+    <li><strong>You create a ticket even for a complex feature — and get it back <abbr title="a ticket in, production-ready code out is known as a Software Factory">solved, tested, reviewed and refactored</abbr></strong>, close enough to done that you ship to production in a day or two.</li>
   </ul>
   <p><strong>It's not imagination anymore — it's reality.</strong> DigitalWorker itself was built this way — <a href="#2-verify-our-claims--no-account-or-setup-needed" data-cta="jump_to_2_verify_our_claims_no_account_or_setup" data-location="imagine">see the receipts</a>.</p>
 </div>

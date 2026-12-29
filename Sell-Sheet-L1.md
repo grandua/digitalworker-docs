@@ -58,7 +58,7 @@ Every AI output is a first draft — **ours becomes real code.** *No iterative p
 
 AI types **200–500 lines of code in 10–30 seconds** — work that takes a human 1–3 hours, up to **~360× faster typing**. Yet controlled studies put real-world AI delivery between **19% slower and 26% faster**.[^3] Congratulations on automating the only part that wasn't the bottleneck.
 
-**Where did the rest go?** Lost at review, debugging, integration, and rewrites. **Shipping software was never a typing, compiling, or algorithm contest** — it was always about architecture, design, and judgment. Raw AI typing speed is real; delivery speed is fake because cleanup starts with the first draft. Without enforced engineering guardrails — both upfront before coding and during deep architectural review and refactoring — debt keeps collecting the speed back. *Here is the full technical case for collecting the rest.*[^agent]
+**Where did the rest go?** Lost at review, debugging, integration, and rewrites. **Shipping software was never a typing, compiling, or algorithm contest** — it was always about architecture, design, and judgment. Raw AI typing speed is real; delivery speed is fake because cleanup is needed right after the first AI generation. Without enforced engineering guardrails — both upfront before coding and during deep architectural review and refactoring — debt keeps collecting the speed back. *Here is the full technical case for collecting the rest.*[^agent]
 
 <!--Overview Video:-->
 <div class="dw-section-card">
@@ -93,7 +93,7 @@ AI types **200–500 lines of code in 10–30 seconds** — work that takes a hu
 ## Problem: You're Doing AI Coding Slow!
 ***Why raw AI agents hit a wall — and the evidence behind DigitalWorker:***
 
-*The first AI draft looks quick. The cleanup starts almost immediately — and soon your codebase fights every change.* (<a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#five-symptoms-at-month-12" target="_blank" data-cta="blog" data-location="problem_section">the month-12 evidence</a>)
+*Without enforced architecture and encapsulation, every AI generation corrupts your codebase, wastes your time babysitting AI, or (most likely) both — until your codebase fights every change.* (<a href="https://agiledigitalworker.com/blog/2026/11/17/new-vibe-coding/#five-symptoms-at-month-12" target="_blank" data-cta="blog" data-location="problem_section">the month-12 evidence</a>)
 
 - **Current AI generates average code and architecture** — sloppy, disorganized, badly engineered — because it was trained on median human code — and most human code, public or private, ignores <abbr title="a design discipline where each part of the code carries its data and the rules that act on it together">object-oriented design</abbr> discipline, layering, and automated test coverage.
   - Most code out there is procedural, even when written in `class` files: data in one place, giant service procedures in another. **True object-oriented design** — encapsulating data and the behavior that acts on it in the same object — takes rare, expensive design skill under deadline pressure, and raw AI actively resists doing so.
@@ -578,7 +578,7 @@ Our ~53,000-line system falls between the 10,000 and 100,000 rows. McConnell giv
 
 **Check the high end.** Substitute 25,000 ÷ 240 (about 104.17 lines a day) for 100 in both calculations. Even starting at Steve McConnell’s highest historical rate, the ratios are **4.04× and 6.05×** (and **5.09×** vs. the 104.17 manual baseline). A lower starting rate raises the ratios by construction. A slower project may also involve harder work, so a larger ratio alone tells us little about delivery speed.
 
-**Why day one? Why would the lead grow?** Cleanup starts with the first draft; the commercial system sustained ~85 commits per month for nearly a year at constant effort, so if cleanup slows the other team, a steady pace widens the gap. The comparison uses project averages and doesn’t measure the gap on two specific dates. The key assumption is that a percentage change in task throughput translates into the same percentage change in lines of code. Tools, team experience and project size affect the result. [METR’s later update](https://metr.org/blog/2026-02-24-uplift-update/) suggests newer tools may save more time.
+**Why day one? Why would the lead grow?** Cleanup is needed right after the first AI generation; the commercial system sustained ~85 commits per month for nearly a year at constant effort, so if cleanup slows the other team, a steady pace widens the gap. The comparison uses project averages and doesn’t measure the gap on two specific dates. The key assumption is that a percentage change in task throughput translates into the same percentage change in lines of code. Tools, team experience and project size affect the result. [METR’s later update](https://metr.org/blog/2026-02-24-uplift-update/) suggests newer tools may save more time.
 
 </details>
 

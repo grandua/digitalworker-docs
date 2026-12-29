@@ -39,7 +39,7 @@ description: "Ship software 4–6× faster than regular AI on day one—and keep
 
 <!-- Raw AI is messy-->
 <blockquote class="dw-blockquote-primary">
-  <p style="margin: 0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, even frontier models on max thinking default to anti-Agile, architecturally incompetent code. As the mess compounds, every month burns more tokens, more review, and more debugging time — in a peer-reviewed study of 39 production codebases, messy code carried <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#fn:5" target="_blank" data-cta="view_research_paper" data-location="proof_strip_callout"><strong>15&times; more defects</strong></a>. Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads &rarr;</a></p>
+  <p style="margin: 0;"><strong>With regular AI, every generation corrupts your codebase, wastes your time babysitting AI, or (most likely) both.</strong> Even frontier models on max thinking default to messy code and architecture — making every next change slower and more expensive in tokens, review, and debugging. Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads &rarr;</a> · In a peer-reviewed study of 39 production codebases, messy code carried <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#fn:5" target="_blank" data-cta="view_research_paper" data-location="proof_strip_callout"><strong>15&times; more defects</strong></a>.</p>
 </blockquote>
 
 <div class="dw-imagine-box">
@@ -101,7 +101,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 
 ## Won't Bigger AI Models Fix This? No — Enforced AI Guardrails Will
 
-**Intelligence isn't the bottleneck — unguarded process is.** Even senior engineers write spaghetti without design, tests, and review; bigger models on max thinking just print it faster. See why frontier models and `AGENTS.md` files still fail in controlled benchmarks — and where existing AI tools stop short:
+**Intelligence isn't the bottleneck — missing architecture and engineering discipline is.** Even senior engineers write spaghetti without upfront design, tests, and architectural review; bigger models on max thinking just print it faster. See why frontier models and `AGENTS.md` files still fail in controlled benchmarks — and where existing AI tools stop short:
 
 <details data-details-id="research_tool_breakdown_why_slopcodebench_eth_zu" markdown="1"><summary><span class="dw-tag">Research</span> Research &amp; tool breakdown: why SlopCodeBench, ETH Zurich (AGENTS.md), CodeRabbit, Qodo &amp; linters fall short<span class="dw-chev"></span></summary>
 
@@ -135,7 +135,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 <div class="dw-section-card">
   <div class="dw-card-title">1. How Is 4–6× Faster <em>to Ship</em> Even Possible? (Production Pace vs. Published AI Benchmarks)</div>
 
-  <p><strong>4–6× faster <em>to ship</em> — not to type.</strong> AI already types 200–500 lines in 10–30 seconds (up to <strong>~360× faster</strong> than a human), yet controlled studies put real-world AI delivery between <strong>19% slower and 26% faster</strong> because <strong>99% of that typing speed vanishes into minute-10 cleanup, debugging, and re-prompting.</strong> Congratulations on automating the only part that wasn't the bottleneck. DigitalWorker doesn't type faster than Copilot or Codex — it just <strong>stops throwing away the 99%</strong>.</p>
+  <p><strong>4–6× faster <em>to ship</em> — not to type.</strong> AI already types 200–500 lines in 10–30 seconds (up to <strong>~360× faster</strong> than a human), yet controlled studies put real-world AI delivery between <strong>19% slower and 26% faster</strong> because <strong>99% of that typing speed vanishes into cleanup, debugging, and re-prompting.</strong> Congratulations on automating the only part that wasn't the bottleneck. DigitalWorker doesn't type faster than Copilot or Codex — it just <strong>stops throwing away the 99%</strong>.</p>
 
   <table style="display: table; width: 100%; border-collapse: collapse; margin: 12px 0;">
     <thead>
@@ -216,8 +216,8 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
       <div class="dw-card-cap"><strong>1. Why modularity scales:</strong> self-contained parts hiding data and rules keep changes local past 50K+ lines — modular car vs. tangled go-kart.</div>
     </div>
     <div>
-      <a href="./Sells-Sheet-Images/design-stamina-hypothesis.svg" target="_blank" aria-label="Enlarge: Design Stamina Hypothesis — cumulative features shipped over time (adapted from Martin Fowler)" data-cta="enlarge_design_stamina_hypothesis" data-location="proof_pillar_2"><img src="./Sells-Sheet-Images/design-stamina-hypothesis.svg" width="100%" alt="Cumulative features shipped over time: unguarded code falls off the maintenance cliff while good design pulls away linearly past the Design Payoff Line" style="display: block; border-radius: 6px; border: 1px solid #d0d7de;"></a>
-      <div class="dw-card-cap"><strong>2. Why the lead widens:</strong> unguarded code falls off the maintenance cliff; clean design pulls away linearly. <em>Adapted from <a href="https://martinfowler.com/bliki/DesignStaminaHypothesis.html" target="_blank" data-cta="fowler_reference" data-location="proof_pillar_2">Martin Fowler, Design Stamina Hypothesis</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#the-solution-what-we-claim-as-possible" target="_blank" data-cta="read_full_case" data-location="proof_pillar_2">see PoEAA Domain Model chart on L1 &rarr;</a></em></div>
+      <a href="./Sells-Sheet-Images/design-stamina-hypothesis.svg" target="_blank" aria-label="Enlarge: Design Stamina Hypothesis — cumulative features shipped over time (adapted from Martin Fowler)" data-cta="enlarge_design_stamina_hypothesis" data-location="proof_pillar_2"><img src="./Sells-Sheet-Images/design-stamina-hypothesis.svg" width="100%" alt="Cumulative features shipped over time: messy, unarchitected code falls off the maintenance cliff while good design pulls away linearly past the Design Payoff Line" style="display: block; border-radius: 6px; border: 1px solid #d0d7de;"></a>
+      <div class="dw-card-cap"><strong>2. Why the lead widens:</strong> messy, unarchitected code falls off the maintenance cliff; clean design pulls away linearly. <em>Adapted from <a href="https://martinfowler.com/bliki/DesignStaminaHypothesis.html" target="_blank" data-cta="fowler_reference" data-location="proof_pillar_2">Martin Fowler, Design Stamina Hypothesis</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#the-solution-what-we-claim-as-possible" target="_blank" data-cta="read_full_case" data-location="proof_pillar_2">see PoEAA Domain Model chart on L1 &rarr;</a></em></div>
     </div>
     <div>
       <a href="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" target="_blank" aria-label="Enlarge: Rich Domain Model of underwriting Core Domain Objects generated by DigitalWorker instruction sets" data-cta="enlarge_underwriting_model_core_class_diagram" data-location="proof_pillar_2"><img src="./Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" width="100%" alt="Class diagram of underwriting Core Domain Objects generated by DigitalWorker instruction sets. Note that data, UML associations, and domain behavior methods are together inside cohesive classes, unlike in Anemic Domain Models." style="display: block; border-radius: 6px; border: 1px solid #d0d7de;"></a>
@@ -247,7 +247,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
     <p style="margin: 0;"><strong>With clean boundaries, codebase size stops being a maintenance cliff</strong> — there is no "too big for AI" anymore. Raw AI is drowning in 40 tangled files, burning your tokens in fix loops to break what already worked.</p>
   </blockquote>
 
-  <div class="dw-card-cap" style="margin-top: 12px;"><strong>Don't take our word for it — test it on one real task today:</strong> every week on unguarded AI adds more spaghetti to untangle later. <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="proof_pillar_2"><strong>Install DW Agent (~2 min, free trial, no card, PR-only)</strong></a> or <a href="https://agiledigitalworker.com/free-pr-review/" target="_blank" data-cta="jump_to_mirror_review" data-location="proof_pillar_2"><strong>get a zero-install public PR review in minutes &rarr;</strong></a></div>
+  <div class="dw-card-cap" style="margin-top: 12px;"><strong>Don't take our word for it — test it on one real task today:</strong> every week on regular AI adds more spaghetti to untangle later. <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" data-cta="jump_to_agent_setup" data-location="proof_pillar_2"><strong>Install DW Agent (~2 min, free trial, no card, PR-only)</strong></a> or <a href="https://agiledigitalworker.com/free-pr-review/" target="_blank" data-cta="jump_to_mirror_review" data-location="proof_pillar_2"><strong>get a zero-install public PR review in minutes &rarr;</strong></a></div>
 
 </div>
 
@@ -316,7 +316,7 @@ Every AI output is a first draft — **ours becomes real code.** ***No iterative
 - AI **rebuilds features from scratch** instead of reusing what already exists?
 
 ### Compounding Cleanup & The Creeping Slowdown
-- First drafts that look quick, then cleanup starts almost immediately — and every review, refactor, or attempt to understand the code gets slower?
+- First drafts that look quick, yet cleanup is needed right after the first generation — and every review, refactor, or attempt to understand the code gets slower?
 - Telling AI to **stop repeating itself** fails on the next prompt?
 - **Bugs pile up faster than your product grows** — and every month, small changes take longer?
 
